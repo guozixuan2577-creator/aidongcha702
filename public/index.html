@@ -128,6 +128,7 @@
             <div class="segmented" role="tablist" aria-label="对话模式">
               <button class="segment active" data-mode="single" type="button">单个居民</button>
               <button class="segment" data-mode="town" type="button">小镇访谈</button>
+              <button id="clearChatBtn" class="ghost-button" type="button">清空对话</button>
             </div>
           </div>
 
@@ -209,10 +210,17 @@
                 <h3>生成报告</h3>
                 <p class="section-note">选择报告类型和数据源后，系统会调用后端大模型生成一份可直接阅读的洞察报告。</p>
               </div>
-              <button id="generateReportBtn" class="primary-button" type="button">生成报告</button>
+              <div class="button-row">
+                <button id="exportReportPdfBtn" class="ghost-button" type="button" disabled>导出 PDF</button>
+                <button id="generateReportBtn" class="primary-button" type="button">生成报告</button>
+              </div>
             </div>
 
             <div class="form-grid report-form-grid">
+              <label class="field wide">
+                <span>调研主题</span>
+                <input id="reportTopic" type="text" placeholder="例如：HOT70 目标用户收敛、涨价接受度、年轻潮流用户机会" />
+              </label>
               <label class="field">
                 <span>报告类型</span>
                 <select id="reportType">

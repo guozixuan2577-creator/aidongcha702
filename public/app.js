@@ -8,6 +8,8 @@ const state = {
   surveySummary: null,
   selectedResidentIds: new Set(),
   reportSelectedResidentIds: new Set(),
+  chatMessages: [],
+  lastReportPayload: null,
 };
 
 const $ = (selector) => document.querySelector(selector);
@@ -38,6 +40,7 @@ const els = {
   answerArea: $("#answerArea"),
   askBtn: $("#askBtn"),
   sampleBtn: $("#sampleBtn"),
+  clearChatBtn: $("#clearChatBtn"),
   userImportForm: $("#userImportForm"),
   projectForm: $("#projectForm"),
   importUserType: $("#importUserType"),
@@ -53,6 +56,7 @@ const els = {
   closeDetailBtn: $("#closeDetailBtn"),
   detailName: $("#detailName"),
   residentDetail: $("#residentDetail"),
+  reportTopic: $("#reportTopic"),
   reportType: $("#reportType"),
   reportUserScope: $("#reportUserScope"),
   includeKnowledgeSource: $("#includeKnowledgeSource"),
@@ -60,6 +64,7 @@ const els = {
   selectAllReportResidents: $("#selectAllReportResidents"),
   reportResidentList: $("#reportResidentList"),
   generateReportBtn: $("#generateReportBtn"),
+  exportReportPdfBtn: $("#exportReportPdfBtn"),
   reportStatus: $("#reportStatus"),
   reportResult: $("#reportResult"),
 };
@@ -74,12 +79,17 @@ function escapeHtml(value) {
 }
 
 async function api(path, options = {}) {
+  const method = (options.method || "GET").toUpperCase();
+  const headers =
+    method === "GET"
+      ? { ...(options.headers || {}) }
+      : {
+          "content-type": "application/json",
+          ...(options.headers || {}),
+        };
   const response = await fetch(path, {
     ...options,
-    headers: {
-      "content-type": "application/json",
-      ...(options.headers || {}),
-    },
+    headers,
   });
   const data = await response.json().catch(() => ({}));
   if (!response.ok) {
@@ -346,6 +356,35 @@ function renderModelRequired(payload) {
   `;
 }
 
+function renderChatMessages() {
+  if (!state.chatMessages.length) {
+    els.answerArea.innerHTML = `<p class="empty-state">这是一个可连续追问的对话框。输入问题后，后续提问会自动带上前文上下文。</p>`;
+    return;
+  }
+  els.answerArea.innerHTML = `
+    <div class="conversation-box">
+      ${state.chatMessages
+        .map(
+          (message) => `
+            <article class="chat-message ${message.role}">
+              <div class="chat-message-label">${message.role === "user" ? "你" : "AI"}</div>
+              <div class="chat-message-body">${message.html || escapeHtml(message.text || "").replaceAll("\n", "<br />")}</div>
+            </article>
+          `,
+        )
+        .join("")}
+    </div>
+  `;
+  els.answerArea.scrollIntoView({ block: "end", behavior: "smooth" });
+}
+
+function chatContextText() {
+  return state.chatMessages
+    .slice(-8)
+    .map((message) => `${message.role === "user" ? "User" : "Assistant"}: ${message.text || ""}`)
+    .join("\n");
+}
+
 function renderGeneratedReport(payload) {
   const sources = payload.data_sources || {};
   const sourceTags = [
@@ -355,12 +394,18 @@ function renderGeneratedReport(payload) {
     sources.survey_summary ? "包含问卷汇总" : "未包含问卷汇总",
   ];
   return `
-    <article class="answer-card report-card">
+    <article id="printableReport" class="answer-card report-card">
       <h3>${escapeHtml(payload.title || "用户洞察报告")}</h3>
       ${tags(sourceTags)}
+      ${payload.research_topic ? `<p class="report-topic"><strong>调研主题：</strong>${escapeHtml(payload.research_topic)}</p>` : ""}
       <p class="report-body">${escapeHtml(payload.report || "").replaceAll("\n", "<br />")}</p>
     </article>
   `;
+}
+
+function exportReportPdf() {
+  if (!state.lastReportPayload) return;
+  window.print();
 }
 
 function selectedReportResidentIds() {
@@ -368,8 +413,13 @@ function selectedReportResidentIds() {
 }
 
 async function generateReport() {
+  const researchTopic = els.reportTopic.value.trim();
   const includeUsers = els.reportUserScope.value !== "none";
   const selectedIds = els.reportUserScope.value === "selected" ? selectedReportResidentIds() : [];
+  if (!researchTopic) {
+    els.reportResult.innerHTML = `<p class="error-state">请先填写调研主题，报告会根据主题和报告类型一起生成。</p>`;
+    return;
+  }
   if (!includeUsers && !els.includeKnowledgeSource.checked && !els.includeSurveySource.checked) {
     els.reportResult.innerHTML = `<p class="error-state">请至少选择一个数据源：用户库、知识库或问卷汇总。</p>`;
     return;
@@ -386,6 +436,7 @@ async function generateReport() {
     const payload = await api("/api/generate-report", {
       method: "POST",
       body: JSON.stringify({
+        research_topic: researchTopic,
         report_type: els.reportType.value,
         include_users: includeUsers,
         selected_resident_ids: selectedIds,
@@ -393,9 +444,13 @@ async function generateReport() {
         include_survey: els.includeSurveySource.checked,
       }),
     });
+    state.lastReportPayload = payload;
     els.reportResult.innerHTML = renderGeneratedReport(payload);
+    els.exportReportPdfBtn.disabled = false;
     els.reportStatus.textContent = `已生成：${payload.generated_at || ""}`;
   } catch (error) {
+    state.lastReportPayload = null;
+    els.exportReportPdfBtn.disabled = true;
     els.reportStatus.textContent = "生成失败";
     els.reportResult.innerHTML =
       error.status === 428 && error.payload
@@ -413,18 +468,33 @@ function selectedResidentIds() {
 async function ask() {
   const question = els.questionInput.value.trim();
   if (!question) {
-    els.answerArea.innerHTML = `<p class="error-state">请先输入问题。</p>`;
+    state.chatMessages.push({ role: "assistant", text: "请先输入问题。", html: `<p class="error-state">请先输入问题。</p>` });
+    renderChatMessages();
     return;
   }
   if (state.chatMode === "town" && !state.selectedResidentIds.size && !els.includeSurveyPopulation.checked) {
-    els.answerArea.innerHTML = `<p class="error-state">请至少选择一个深访居民，或勾选定量问卷人口层。</p>`;
+    state.chatMessages.push({
+      role: "assistant",
+      text: "请至少选择一个深访居民，或勾选定量问卷人口层。",
+      html: `<p class="error-state">请至少选择一个深访居民，或勾选定量问卷人口层。</p>`,
+    });
+    renderChatMessages();
     return;
   }
+  state.chatMessages.push({ role: "user", text: question });
+  const conversationContext = chatContextText();
+  renderChatMessages();
   els.askBtn.disabled = true;
-  els.answerArea.innerHTML = `<p class="empty-state">正在读取深访记忆、证据、市场知识和问卷人口层...</p>`;
+  state.chatMessages.push({
+    role: "assistant",
+    text: "正在读取深访记忆、证据、市场知识和问卷人口层...",
+    html: `<p class="empty-state">正在读取深访记忆、证据、市场知识和问卷人口层...</p>`,
+  });
+  renderChatMessages();
   try {
     const body = {
       question,
+      context: conversationContext,
       output_language: els.languageSelect.value,
       coverage_mode: els.coverageMode.value,
       subjectivity_level: Number(els.subjectivityLevel.value || 50),
@@ -433,18 +503,28 @@ async function ask() {
     if (state.chatMode === "single") {
       body.respondent_id = els.residentSelect.value;
       const payload = await api("/api/ask-resident", { method: "POST", body: JSON.stringify(body) });
-      els.answerArea.innerHTML = renderSingleAnswer(payload);
+      state.chatMessages.pop();
+      state.chatMessages.push({ role: "assistant", text: payload.answer || payload.answer_title || "", html: renderSingleAnswer(payload) });
     } else {
       body.selected_resident_ids = selectedResidentIds();
       body.include_survey = els.includeSurveyPopulation.checked;
       const payload = await api("/api/ask-town", { method: "POST", body: JSON.stringify(body) });
-      els.answerArea.innerHTML = renderTownAnswer(payload);
+      state.chatMessages.pop();
+      state.chatMessages.push({ role: "assistant", text: payload.summary_answer || "", html: renderTownAnswer(payload) });
     }
+    renderChatMessages();
+    els.questionInput.value = "";
   } catch (error) {
-    els.answerArea.innerHTML =
-      error.status === 428 && error.payload
-        ? renderModelRequired(error.payload)
-        : `<p class="error-state">${escapeHtml(error.message)}</p>`;
+    state.chatMessages.pop();
+    state.chatMessages.push({
+      role: "assistant",
+      text: error.payload?.answer || error.message,
+      html:
+        error.status === 428 && error.payload
+          ? renderModelRequired(error.payload)
+          : `<p class="error-state">${escapeHtml(error.message)}</p>`,
+    });
+    renderChatMessages();
   } finally {
     els.askBtn.disabled = false;
   }
@@ -459,7 +539,22 @@ async function openResidentDetail(residentId) {
     els.detailName.textContent = detail.display_name || detail.respondent_id;
     els.residentDetail.innerHTML = renderResidentDetail(detail);
   } catch (error) {
-    els.residentDetail.innerHTML = `<p class="error-state">${escapeHtml(error.message)}</p>`;
+    const resident = state.residents.find((item) => item.respondent_id === residentId);
+    if (resident) {
+      els.detailName.textContent = residentTitle(resident);
+      els.residentDetail.innerHTML = renderResidentDetail({
+        respondent_id: resident.respondent_id,
+        display_name: resident.display_name,
+        current_phone_raw: resident.current_phone_raw,
+        base_profile: resident.profile || {},
+        life_context: resident.profile || {},
+        mobile_decision_model: resident.psychological_model || resident.profile || {},
+        representative_quotes: resident.representative_quotes || [],
+        evidence_coverage: resident.evidence_coverage || {},
+      });
+      return;
+    }
+    els.residentDetail.innerHTML = `<p class="error-state">${escapeHtml(error.message || "居民详情读取失败")}</p>`;
   }
 }
 
@@ -608,6 +703,10 @@ function bindEvents() {
   $$("[data-mode]").forEach((button) => button.addEventListener("click", () => setChatMode(button.dataset.mode)));
   els.refreshBtn.addEventListener("click", () => loadBasics().catch(showLoadError));
   els.askBtn.addEventListener("click", ask);
+  els.clearChatBtn.addEventListener("click", () => {
+    state.chatMessages = [];
+    renderChatMessages();
+  });
   els.sampleBtn.addEventListener("click", () => {
     els.questionInput.value = "如果 HOT70 涨价 5000 PKR，勾选的深访居民还会买吗？定量问卷人口层能提供什么支持？";
     els.questionInput.focus();
@@ -640,6 +739,7 @@ function bindEvents() {
     syncReportSelectAllState();
   });
   els.generateReportBtn.addEventListener("click", generateReport);
+  els.exportReportPdfBtn.addEventListener("click", exportReportPdf);
   els.userImportForm.addEventListener("submit", submitUserImport);
   els.projectForm.addEventListener("submit", submitProject);
   els.closeDetailBtn.addEventListener("click", () => els.residentDialog.close());

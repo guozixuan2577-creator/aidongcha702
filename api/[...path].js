@@ -177,6 +177,7 @@ export default async function handler(req, res) {
       const result = await askTown({
         state,
         question: body.question,
+        context: body.context || "",
         outputLanguage: body.output_language || "zh",
         coverageMode: body.coverage_mode || "broad",
         subjectivityLevel: body.subjectivity_level ?? 50,
