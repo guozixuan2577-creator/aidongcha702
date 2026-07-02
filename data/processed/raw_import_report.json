@@ -1,0 +1,484 @@
+{
+  "source_file": "C:\\Users\\zixuan.guo\\Desktop\\ai洞察\\用户库\\定性\\Discussion Guide & Notes For HOT 70 Pro -IDIs.xlsx",
+  "source_sheet": "Revised DG",
+  "source_sheet_path": "xl/worksheets/sheet4.xml",
+  "import_batch_id": "batch_20260622_101749",
+  "imported_at": "2026-06-22T10:17:51",
+  "respondent_count": 8,
+  "respondents": [
+    "Uzair\nHot 60 Pro",
+    "Bushra \nHot 60 Pro",
+    "Ahmad Butt\nHOT 60 Pro",
+    "Zain Ul Abideen\nVivo V60 LITE",
+    "Usman Bin Mateen \nInfnix Hot 60 pro",
+    "Ahmad\nSamsung A17",
+    "Sheroz\nSamsung Glaxy A17",
+    "Zaeem Mujahid\nGlaxy A16"
+  ],
+  "question_rows": 70,
+  "evidence_count": 560,
+  "empty_answers": 377,
+  "anomalous_rows": [
+    {
+      "row": 9,
+      "issue": "missing_question"
+    },
+    {
+      "row": 18,
+      "issue": "missing_question"
+    },
+    {
+      "row": 36,
+      "issue": "missing_question"
+    },
+    {
+      "row": 37,
+      "issue": "missing_question"
+    },
+    {
+      "row": 41,
+      "issue": "missing_question"
+    },
+    {
+      "row": 43,
+      "issue": "missing_question"
+    },
+    {
+      "row": 44,
+      "issue": "missing_question"
+    },
+    {
+      "row": 45,
+      "issue": "missing_question"
+    },
+    {
+      "row": 46,
+      "issue": "missing_question"
+    },
+    {
+      "row": 47,
+      "issue": "missing_question"
+    },
+    {
+      "row": 64,
+      "issue": "missing_question"
+    },
+    {
+      "row": 70,
+      "issue": "missing_question"
+    },
+    {
+      "row": 71,
+      "issue": "missing_question"
+    },
+    {
+      "row": 72,
+      "issue": "missing_question"
+    },
+    {
+      "row": 88,
+      "issue": "missing_question"
+    },
+    {
+      "row": 89,
+      "issue": "missing_question"
+    },
+    {
+      "row": 90,
+      "issue": "missing_question"
+    },
+    {
+      "row": 91,
+      "issue": "missing_question"
+    },
+    {
+      "row": 92,
+      "issue": "missing_question"
+    },
+    {
+      "row": 93,
+      "issue": "missing_question"
+    },
+    {
+      "row": 94,
+      "issue": "missing_question"
+    },
+    {
+      "row": 95,
+      "issue": "missing_question"
+    },
+    {
+      "row": 96,
+      "issue": "missing_question"
+    },
+    {
+      "row": 97,
+      "issue": "missing_question"
+    },
+    {
+      "row": 98,
+      "issue": "missing_question"
+    },
+    {
+      "row": 99,
+      "issue": "missing_question"
+    },
+    {
+      "row": 100,
+      "issue": "missing_question"
+    },
+    {
+      "row": 101,
+      "issue": "missing_question"
+    },
+    {
+      "row": 102,
+      "issue": "missing_question"
+    },
+    {
+      "row": 103,
+      "issue": "missing_question"
+    },
+    {
+      "row": 104,
+      "issue": "missing_question"
+    },
+    {
+      "row": 105,
+      "issue": "missing_question"
+    },
+    {
+      "row": 106,
+      "issue": "missing_question"
+    },
+    {
+      "row": 107,
+      "issue": "missing_question"
+    },
+    {
+      "row": 108,
+      "issue": "missing_question"
+    },
+    {
+      "row": 109,
+      "issue": "missing_question"
+    },
+    {
+      "row": 110,
+      "issue": "missing_question"
+    },
+    {
+      "row": 111,
+      "issue": "missing_question"
+    },
+    {
+      "row": 112,
+      "issue": "missing_question"
+    },
+    {
+      "row": 113,
+      "issue": "missing_question"
+    },
+    {
+      "row": 114,
+      "issue": "missing_question"
+    },
+    {
+      "row": 115,
+      "issue": "missing_question"
+    },
+    {
+      "row": 116,
+      "issue": "missing_question"
+    },
+    {
+      "row": 117,
+      "issue": "missing_question"
+    },
+    {
+      "row": 118,
+      "issue": "missing_question"
+    },
+    {
+      "row": 119,
+      "issue": "missing_question"
+    },
+    {
+      "row": 120,
+      "issue": "missing_question"
+    },
+    {
+      "row": 121,
+      "issue": "missing_question"
+    },
+    {
+      "row": 122,
+      "issue": "missing_question"
+    },
+    {
+      "row": 123,
+      "issue": "missing_question"
+    },
+    {
+      "row": 124,
+      "issue": "missing_question"
+    },
+    {
+      "row": 125,
+      "issue": "missing_question"
+    },
+    {
+      "row": 126,
+      "issue": "missing_question"
+    },
+    {
+      "row": 127,
+      "issue": "missing_question"
+    },
+    {
+      "row": 128,
+      "issue": "missing_question"
+    },
+    {
+      "row": 129,
+      "issue": "missing_question"
+    },
+    {
+      "row": 130,
+      "issue": "missing_question"
+    },
+    {
+      "row": 131,
+      "issue": "missing_question"
+    },
+    {
+      "row": 132,
+      "issue": "missing_question"
+    },
+    {
+      "row": 133,
+      "issue": "missing_question"
+    },
+    {
+      "row": 134,
+      "issue": "missing_question"
+    },
+    {
+      "row": 135,
+      "issue": "missing_question"
+    },
+    {
+      "row": 136,
+      "issue": "missing_question"
+    },
+    {
+      "row": 137,
+      "issue": "missing_question"
+    },
+    {
+      "row": 138,
+      "issue": "missing_question"
+    },
+    {
+      "row": 139,
+      "issue": "missing_question"
+    },
+    {
+      "row": 140,
+      "issue": "missing_question"
+    },
+    {
+      "row": 141,
+      "issue": "missing_question"
+    },
+    {
+      "row": 142,
+      "issue": "missing_question"
+    },
+    {
+      "row": 143,
+      "issue": "missing_question"
+    },
+    {
+      "row": 144,
+      "issue": "missing_question"
+    },
+    {
+      "row": 145,
+      "issue": "missing_question"
+    },
+    {
+      "row": 146,
+      "issue": "missing_question"
+    },
+    {
+      "row": 147,
+      "issue": "missing_question"
+    },
+    {
+      "row": 148,
+      "issue": "missing_question"
+    },
+    {
+      "row": 149,
+      "issue": "missing_question"
+    },
+    {
+      "row": 150,
+      "issue": "missing_question"
+    },
+    {
+      "row": 151,
+      "issue": "missing_question"
+    },
+    {
+      "row": 152,
+      "issue": "missing_question"
+    },
+    {
+      "row": 153,
+      "issue": "missing_question"
+    },
+    {
+      "row": 154,
+      "issue": "missing_question"
+    },
+    {
+      "row": 155,
+      "issue": "missing_question"
+    },
+    {
+      "row": 156,
+      "issue": "missing_question"
+    },
+    {
+      "row": 157,
+      "issue": "missing_question"
+    },
+    {
+      "row": 158,
+      "issue": "missing_question"
+    },
+    {
+      "row": 159,
+      "issue": "missing_question"
+    },
+    {
+      "row": 160,
+      "issue": "missing_question"
+    },
+    {
+      "row": 161,
+      "issue": "missing_question"
+    },
+    {
+      "row": 162,
+      "issue": "missing_question"
+    },
+    {
+      "row": 163,
+      "issue": "missing_question"
+    },
+    {
+      "row": 164,
+      "issue": "missing_question"
+    },
+    {
+      "row": 165,
+      "issue": "missing_question"
+    },
+    {
+      "row": 166,
+      "issue": "missing_question"
+    },
+    {
+      "row": 167,
+      "issue": "missing_question"
+    },
+    {
+      "row": 168,
+      "issue": "missing_question"
+    },
+    {
+      "row": 169,
+      "issue": "missing_question"
+    },
+    {
+      "row": 170,
+      "issue": "missing_question"
+    },
+    {
+      "row": 171,
+      "issue": "missing_question"
+    },
+    {
+      "row": 172,
+      "issue": "missing_question"
+    },
+    {
+      "row": 173,
+      "issue": "missing_question"
+    },
+    {
+      "row": 174,
+      "issue": "missing_question"
+    },
+    {
+      "row": 175,
+      "issue": "missing_question"
+    },
+    {
+      "row": 176,
+      "issue": "missing_question"
+    },
+    {
+      "row": 177,
+      "issue": "missing_question"
+    },
+    {
+      "row": 178,
+      "issue": "missing_question"
+    },
+    {
+      "row": 179,
+      "issue": "missing_question"
+    },
+    {
+      "row": 180,
+      "issue": "missing_question"
+    },
+    {
+      "row": 181,
+      "issue": "missing_question"
+    },
+    {
+      "row": 182,
+      "issue": "missing_question"
+    },
+    {
+      "row": 183,
+      "issue": "missing_question"
+    },
+    {
+      "row": 184,
+      "issue": "missing_question"
+    },
+    {
+      "row": 185,
+      "issue": "missing_question"
+    },
+    {
+      "row": 186,
+      "issue": "missing_question"
+    }
+  ],
+  "resident_profile_count": 8,
+  "market_chunk_count": 45,
+  "generated_files": [
+    "interview_evidence.json",
+    "residents.json",
+    "residents/*.json",
+    "market_knowledge.json",
+    "raw_import_report.json"
+  ]
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "project_id": "hot70",
+    "project_name": "HOT70",
+    "created_at": "2026-06-08",
+    "description": "Default HOT70 research project with 8 qualitative interview agents and the questionnaire population layer.",
+    "qualitative_user_count": 8,
+    "quantitative_user_count": 86,
+    "status": "active"
+  }
+]

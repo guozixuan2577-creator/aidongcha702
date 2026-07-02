@@ -1,0 +1,5485 @@
+[
+  {
+    "survey_user_id": "hot70_survey_001",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "OQPgLQK",
+    "respondent_hash": "q4DqMvd",
+    "submitted_at": "2026-06-08 08:59:18",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "18",
+    "age_bracket": "18 - 19YO",
+    "gender": "Female",
+    "education": "Bachelor's degree",
+    "job_state": "College/University student",
+    "household_income": "150,001-200,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Hot 60 PRO",
+    "current_price_band": "PKR 55,001 - PKR 60,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "Samsung",
+    "replacement_frequency": "1.5 to 2 years",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Google etc.）",
+      "Search Engine（Bing",
+      "Search Engine（Bing,Google etc.）"
+    ],
+    "non_celebrity_ad_platforms": [
+      "Facebook"
+    ],
+    "celebrity_ad_platforms": [],
+    "review_sources": [
+      "WhatMobile"
+    ],
+    "purchase_triggers": [
+      "Camera Problem",
+      "I wanted to upgrade from a feature phone to a smartphone",
+      "Not enough storage / RAM on my previous phone",
+      "Other"
+    ],
+    "benefit_priorities": [
+      "Colors",
+      "Fast charging",
+      "Good camera performance",
+      "Other",
+      "RAM",
+      "ROM"
+    ],
+    "pain_points": [
+      "Other"
+    ],
+    "top_features_now": [
+      "Camera quality (clear photos / smooth video)",
+      "Fast charging speed",
+      "Screen Display"
+    ],
+    "decision_factor_ranking": "Brand Name, Product Specifications, Price/Budget",
+    "ideal_features_text": "Camera quality (clear photos / smooth video), Screen Display, Fast charging speed",
+    "nps": "8",
+    "price_reaction_30_up": "Use my original budget to choose a different brand/model",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "60000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_002",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "jeM2AZQ",
+    "respondent_hash": "vGKBNxQ",
+    "submitted_at": "2026-06-08 13:40:36",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "34",
+    "age_bracket": "30 - 34YO",
+    "gender": "Male",
+    "education": "Bachelor's degree",
+    "job_state": "Junior white-collar manager (Manage<10 people)",
+    "household_income": "75,001-100,000 PKR",
+    "current_brand": "Samsung",
+    "current_model": "A17",
+    "current_price_band": "PKR 60,001 - PKR 65,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Consumer electronics or IT retail chain store (Afzal",
+      "Naeem electronics etc)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone"
+    ],
+    "benefit_priorities": [
+      "Fast processing speed",
+      "Fingerprint ID for phone unlock",
+      "Long-lasting battery",
+      "RAM",
+      "ROM"
+    ],
+    "pain_points": [
+      "Heat up effects the performance"
+    ],
+    "top_features_now": [
+      "Camera quality (clear photos / smooth video)",
+      "Fast charging speed",
+      "Processor performance / smooth multitasking"
+    ],
+    "decision_factor_ranking": "Product Specifications, Price/Budget, Brand Name",
+    "ideal_features_text": "Processor performance / smooth multitasking, Fast charging speed, Camera quality (clear photos / smooth video)",
+    "nps": "4",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "60000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_003",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "jeM2AXJ",
+    "respondent_hash": "NpdVLJW",
+    "submitted_at": "2026-06-08 13:42:55",
+    "decision_role": "I buy phones for myself and decide which product to purchase, but I take other people’s advice too",
+    "age": "33",
+    "age_bracket": "30 - 34YO",
+    "gender": "Male",
+    "education": "Some college but not graduate",
+    "job_state": "College/University student",
+    "household_income": "100,001-150,000 PKR",
+    "current_brand": "Samsung",
+    "current_model": "Vivo y 100",
+    "current_price_band": "PKR 50,000 - PKR 55,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "TECNO",
+    "replacement_frequency": "1 to 1.5 years",
+    "considered_brands": [
+      "Infinix",
+      "OnePlus",
+      "Samsung"
+    ],
+    "purchase_channels": [
+      "Recommendation from family/friend"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone",
+      "My previous phone has malfunctions / does not function well"
+    ],
+    "benefit_priorities": [
+      "Good camera performance",
+      "Long-lasting battery",
+      "RAM",
+      "ROM",
+      "Screen display"
+    ],
+    "pain_points": [
+      "5G network not supporting",
+      "Battery / poor battery life",
+      "Price too high / poor value for money"
+    ],
+    "top_features_now": [
+      "Reasonable price / good value for money",
+      "Screen Display"
+    ],
+    "decision_factor_ranking": "Brand Name, Price/Budget, Product Specifications",
+    "ideal_features_text": "Reasonable price / good value for money, Screen Display",
+    "nps": "2",
+    "price_reaction_30_up": "Wait for a price drop",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "45000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage",
+      "price_sensitive",
+      "trust_and_review_led"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_004",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "kbAxM6d",
+    "respondent_hash": "vGKBNxQ",
+    "submitted_at": "2026-06-08 14:03:12",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "33",
+    "age_bracket": "30 - 34YO",
+    "gender": "Female",
+    "education": "Some college but not graduate",
+    "job_state": "College/University student",
+    "household_income": "50,001-75,000 PKR",
+    "current_brand": "TECNO",
+    "current_model": "Spark 40 pro plus",
+    "current_price_band": "PKR 65,001 - PKR 70,000",
+    "current_phone_age": "1 - 1.5 year",
+    "next_budget_band": "PKR 80,001 - PKR 90,000",
+    "previous_brand": "TECNO",
+    "replacement_frequency": "2 to 3 years",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I did not have my own mobile phone before"
+    ],
+    "benefit_priorities": [
+      "Fast charging",
+      "Fingerprint ID for phone unlock",
+      "Good camera performance",
+      "Long-lasting battery",
+      "Screen display"
+    ],
+    "pain_points": [
+      "Apps start very slowly / tap takes long to respond"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Fast charging speed",
+      "Screen Display"
+    ],
+    "decision_factor_ranking": "Product Specifications, Brand Name, Price/Budget",
+    "ideal_features_text": "Battery life (lasts a full day without charging), Screen Display, Fast charging speed",
+    "nps": "4",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "75000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_005",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "LDGNZxz",
+    "respondent_hash": "NpdVLJW",
+    "submitted_at": "2026-06-08 14:20:29",
+    "decision_role": "I buy phones for myself and decide which product to purchase, but I take other people’s advice too",
+    "age": "17",
+    "age_bracket": "18 - 19YO",
+    "gender": "Male",
+    "education": "Some college but not graduate",
+    "job_state": "White-collar without subordinate (HR / Accountant / Designer / Game developer / Marketer...)",
+    "household_income": "250,001-300,000 PKR",
+    "current_brand": "vivo",
+    "current_model": "Infinix hot 60 pro",
+    "current_price_band": "PKR 60,001 - PKR 65,000",
+    "current_phone_age": "Within last 6 months",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "OnePlus",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Google etc.）",
+      "Recommendation from family/friend",
+      "Search Engine（Bing",
+      "Search Engine（Bing,Google etc.）"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "Not enough storage / RAM on my previous phone"
+    ],
+    "benefit_priorities": [
+      "Good camera performance",
+      "Long-lasting battery",
+      "RAM",
+      "ROM"
+    ],
+    "pain_points": [
+      "5G network not supporting",
+      "Battery / poor battery life"
+    ],
+    "top_features_now": [
+      "Reasonable price / good value for money",
+      "Screen Display"
+    ],
+    "decision_factor_ranking": "Price/Budget, Brand Name, Product Specifications",
+    "ideal_features_text": "Reasonable price / good value for money, Screen Display",
+    "nps": "5",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "55000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage",
+      "trust_and_review_led"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_006",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "xVQ1jxE",
+    "respondent_hash": "vGKBNxQ",
+    "submitted_at": "2026-06-08 14:29:12",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "20",
+    "age_bracket": "20 - 24YO",
+    "gender": "Male",
+    "education": "Bachelor's degree",
+    "job_state": "College/University student",
+    "household_income": "Don’t know/Refuse to answer",
+    "current_brand": "Samsung",
+    "current_model": "Samsung A26",
+    "current_price_band": "PKR 65,001 - PKR 70,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Samsung",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I wanted to upgrade from a feature phone to a smartphone"
+    ],
+    "benefit_priorities": [
+      "AI function",
+      "Durable",
+      "Fast processing speed",
+      "Good camera performance",
+      "Screen display"
+    ],
+    "pain_points": [
+      "Apps start very slowly / tap takes long to respond"
+    ],
+    "top_features_now": [
+      "Processor performance / smooth multitasking",
+      "Screen Display",
+      "Stable 5G signal / 5G Connectivity"
+    ],
+    "decision_factor_ranking": "Brand Name, Product Specifications, Price/Budget",
+    "ideal_features_text": "Stable 5G signal, Screen Display, Processor performance / smooth multitasking",
+    "nps": "4",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "75000",
+    "segment_tags": [
+      "camera_content",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_007",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "xVQ1Y2y",
+    "respondent_hash": "vGKBNxQ",
+    "submitted_at": "2026-06-08 14:44:58",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "28",
+    "age_bracket": "25 - 29YO",
+    "gender": "Male",
+    "education": "Bachelor's degree",
+    "job_state": "White-collar without subordinate (HR / Accountant / Designer / Game developer / Marketer...)",
+    "household_income": "Don’t know/Refuse to answer",
+    "current_brand": "Infinix",
+    "current_model": "Note 50",
+    "current_price_band": "PKR 65,001 - PKR 70,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "1.5 to 2 years",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I wanted to upgrade from a feature phone to a smartphone"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "AI function",
+      "Good camera performance",
+      "RAM",
+      "ROM"
+    ],
+    "pain_points": [
+      "Heat up effects the performance"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Processor performance / smooth multitasking",
+      "Screen Display"
+    ],
+    "decision_factor_ranking": "Price/Budget, Brand Name, Product Specifications",
+    "ideal_features_text": "Battery life (lasts a full day without charging), Processor performance / smooth multitasking, Screen Display",
+    "nps": "8",
+    "price_reaction_30_up": "Use my original budget to choose a different brand/model",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "85000",
+    "segment_tags": [
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_008",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "RW4azJP",
+    "respondent_hash": "NpdVLJW",
+    "submitted_at": "2026-06-08 14:56:00",
+    "decision_role": "I buy phones for myself and decide which product to purchase, but I take other people’s advice too",
+    "age": "28",
+    "age_bracket": "25 - 29YO",
+    "gender": "Male",
+    "education": "Some college but not graduate",
+    "job_state": "Sales (retail stuff / store promoter / insurance agent...)",
+    "household_income": "75,001-100,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Hot i",
+    "current_price_band": "PKR 60,001 - PKR 65,000",
+    "current_phone_age": "Within last 6 months",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "Less than 6 months",
+    "considered_brands": [
+      "Infinix",
+      "Oppo"
+    ],
+    "purchase_channels": [
+      "Google etc.）",
+      "Search Engine（Bing",
+      "Search Engine（Bing,Google etc.）"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I replace my phone regularly and it is time to replace this one"
+    ],
+    "benefit_priorities": [
+      "Good camera performance",
+      "Long-lasting battery",
+      "RAM",
+      "ROM",
+      "Screen display"
+    ],
+    "pain_points": [
+      "Apps start very slowly / tap takes long to respond"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Screen Display"
+    ],
+    "decision_factor_ranking": "Price/Budget, Brand Name, Product Specifications",
+    "ideal_features_text": "Screen Display, Battery life (lasts a full day without charging)",
+    "nps": "8",
+    "price_reaction_30_up": "Wait for a price drop",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "40000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage",
+      "price_sensitive"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_009",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "e5AlAOk",
+    "respondent_hash": "vGKBNxQ",
+    "submitted_at": "2026-06-08 15:01:06",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "33",
+    "age_bracket": "30 - 34YO",
+    "gender": "Male",
+    "education": "Secondary school/ High school",
+    "job_state": "White-collar without subordinate (HR / Accountant / Designer / Game developer / Marketer...)",
+    "household_income": "Don’t know/Refuse to answer",
+    "current_brand": "TECNO",
+    "current_model": "Tecno camon 30",
+    "current_price_band": "PKR 55,001 - PKR 60,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "TECNO",
+    "replacement_frequency": "1 to 1.5 years",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "Fast charging",
+      "Good camera performance",
+      "Good gaming experience",
+      "Stable operation"
+    ],
+    "pain_points": [
+      "Heat up effects the performance"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Camera quality (clear photos / smooth video)",
+      "Processor performance / smooth multitasking"
+    ],
+    "decision_factor_ranking": "Brand Name, Product Specifications, Price/Budget",
+    "ideal_features_text": "Processor performance / smooth multitasking, Camera quality (clear photos / smooth video), Battery life (lasts a full day without charging)",
+    "nps": "3",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "75000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_010",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "2jkyvoD",
+    "respondent_hash": "NpdVLJW",
+    "submitted_at": "2026-06-08 15:11:18",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "37",
+    "age_bracket": "35 - 39YO",
+    "gender": "Male",
+    "education": "Elementray school",
+    "job_state": "Sales (retail stuff / store promoter / insurance agent...)",
+    "household_income": "100,001-150,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Hot 60i",
+    "current_price_band": "PKR 55,001 - PKR 60,000",
+    "current_phone_age": "Within last 6 months",
+    "next_budget_band": "PKR 80,001 - PKR 90,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "Less than 6 months",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Consumer electronics or IT retail chain store (Afzal",
+      "Naeem electronics etc)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone"
+    ],
+    "benefit_priorities": [
+      "Fast charging",
+      "Good camera performance",
+      "RAM",
+      "ROM",
+      "Screen display"
+    ],
+    "pain_points": [
+      "Other"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Camera quality (clear photos / smooth video)",
+      "Screen Display"
+    ],
+    "decision_factor_ranking": "Brand Name, Product Specifications, Price/Budget",
+    "ideal_features_text": "Screen Display, Camera quality (clear photos / smooth video), Battery life (lasts a full day without charging)",
+    "nps": "10",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "55000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_011",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "J1RxV4z",
+    "respondent_hash": "vGKBNxQ",
+    "submitted_at": "2026-06-08 15:24:05",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "32",
+    "age_bracket": "30 - 34YO",
+    "gender": "Female",
+    "education": "Bachelor's degree",
+    "job_state": "White-collar without subordinate (HR / Accountant / Designer / Game developer / Marketer...)",
+    "household_income": "100,001-150,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Hot 60 Pro plus",
+    "current_price_band": "PKR 65,001 - PKR 70,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "1.5 to 2 years",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I replace my phone regularly and it is time to replace this one"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "Fast charging",
+      "Fingerprint ID for phone unlock",
+      "Good camera performance",
+      "Good gaming experience"
+    ],
+    "pain_points": [
+      "5G network not supporting",
+      "Camera quality",
+      "Heat up effects the performance"
+    ],
+    "top_features_now": [
+      "Processor performance / smooth multitasking",
+      "Screen Display",
+      "Stable 5G signal / 5G Connectivity"
+    ],
+    "decision_factor_ranking": "Brand Name, Price/Budget, Product Specifications",
+    "ideal_features_text": "Stable 5G signal, Processor performance / smooth multitasking, Screen Display",
+    "nps": "4",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "75000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_012",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "ArJGABz",
+    "respondent_hash": "vGKBNxQ",
+    "submitted_at": "2026-06-08 15:29:30",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "28",
+    "age_bracket": "25 - 29YO",
+    "gender": "Male",
+    "education": "Bachelor's degree",
+    "job_state": "White-collar without subordinate (HR / Accountant / Designer / Game developer / Marketer...)",
+    "household_income": "75,001-100,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Hot 60 pro plus",
+    "current_price_band": "PKR 65,001 - PKR 70,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I wanted to upgrade from a feature phone to a smartphone"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "AI function",
+      "Fast charging",
+      "Good camera performance",
+      "Good gaming experience"
+    ],
+    "pain_points": [
+      "Battery / poor battery life",
+      "Heat up effects the performance"
+    ],
+    "top_features_now": [
+      "Camera quality (clear photos / smooth video)",
+      "Fast charging speed",
+      "Stable 5G signal / 5G Connectivity"
+    ],
+    "decision_factor_ranking": "Brand Name, Product Specifications, Price/Budget",
+    "ideal_features_text": "Stable 5G signal, Fast charging speed, Camera quality (clear photos / smooth video)",
+    "nps": "3",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "55000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_013",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "peA1vbJ",
+    "respondent_hash": "vGKBNxQ",
+    "submitted_at": "2026-06-08 15:37:07",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "29",
+    "age_bracket": "30 - 34YO",
+    "gender": "Male",
+    "education": "Bachelor's degree",
+    "job_state": "White-collar without subordinate (HR / Accountant / Designer / Game developer / Marketer...)",
+    "household_income": "Don’t know/Refuse to answer",
+    "current_brand": "Infinix",
+    "current_model": "Note 50",
+    "current_price_band": "PKR 65,001 - PKR 70,000",
+    "current_phone_age": "1 - 1.5 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone"
+    ],
+    "benefit_priorities": [
+      "AI function",
+      "Fast charging",
+      "Fingerprint ID for phone unlock",
+      "Good camera performance",
+      "Good gaming experience",
+      "Stable operation"
+    ],
+    "pain_points": [
+      "5G network not supporting",
+      "Heat up effects the performance",
+      "Performance / lag / slows down over time"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Camera quality (clear photos / smooth video)",
+      "Fast charging speed"
+    ],
+    "decision_factor_ranking": "Product Specifications, Brand Name, Price/Budget",
+    "ideal_features_text": "Battery life (lasts a full day without charging), Fast charging speed, Camera quality (clear photos / smooth video)",
+    "nps": "2",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "70000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_014",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "4ak02zd",
+    "respondent_hash": "xXvyQyy",
+    "submitted_at": "2026-06-09 05:13:20",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "30",
+    "age_bracket": "30 - 34YO",
+    "gender": "Male",
+    "education": "Bachelor's degree",
+    "job_state": "Senior white-collar manager (manage > 50 people)",
+    "household_income": "100,001-150,000 PKR",
+    "current_brand": "vivo",
+    "current_model": "v60",
+    "current_price_band": "PKR 65,001 - PKR 70,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "Vivo",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Consumer electronics or IT retail chain store (Afzal",
+      "Naeem electronics etc)",
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "My previous phone is broken and I do not want to repair it"
+    ],
+    "benefit_priorities": [
+      "Fast processing speed",
+      "Good camera performance",
+      "Good gaming experience"
+    ],
+    "pain_points": [
+      "Other"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Processor performance / smooth multitasking",
+      "Reasonable price / good value for money"
+    ],
+    "decision_factor_ranking": "Price/Budget, Brand Name, Product Specifications",
+    "ideal_features_text": "Reasonable price / good value for money, Processor performance / smooth multitasking, Battery life (lasts a full day without charging)",
+    "nps": "9",
+    "price_reaction_30_up": "Wait for a price drop",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "55000",
+    "segment_tags": [
+      "camera_content",
+      "performance_storage",
+      "price_sensitive"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_015",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "aOxJJqZ",
+    "respondent_hash": "D4MDy6q",
+    "submitted_at": "2026-06-09 07:20:25",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "23",
+    "age_bracket": "20 - 24YO",
+    "gender": "Male",
+    "education": "Bachelor's degree",
+    "job_state": "Knowledge-based professional (Lawyer / Doctor / teacher / researher...)",
+    "household_income": "100,001-150,000 PKR",
+    "current_brand": "OPPO",
+    "current_model": "F29",
+    "current_price_band": "PKR 80,001 - PKR 90,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 80,001 - PKR 90,000",
+    "previous_brand": "Samsung",
+    "replacement_frequency": "1.5 to 2 years",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "Not enough storage / RAM on my previous phone"
+    ],
+    "benefit_priorities": [
+      "Fast charging",
+      "Fast processing speed",
+      "Good camera performance",
+      "Long-lasting battery",
+      "RAM",
+      "ROM"
+    ],
+    "pain_points": [
+      "Battery / poor battery life",
+      "Camera quality",
+      "Charging slow"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Camera quality (clear photos / smooth video)",
+      "Screen Display"
+    ],
+    "decision_factor_ranking": "Product Specifications, Price/Budget, Brand Name",
+    "ideal_features_text": "Camera quality (clear photos / smooth video), Battery life (lasts a full day without charging), Screen Display",
+    "nps": "10",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "80000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_016",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "o9B8bKV",
+    "respondent_hash": "xXvyQyy",
+    "submitted_at": "2026-06-09 08:16:23",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "24",
+    "age_bracket": "20 - 24YO",
+    "gender": "Male",
+    "education": "Bachelor's degree",
+    "job_state": "Mid-level white-collar manager (manage 10-50 people)",
+    "household_income": "100,001-150,000 PKR",
+    "current_brand": "OPPO",
+    "current_model": "a6pro",
+    "current_price_band": "PKR 60,001 - PKR 65,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "OPPO",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix",
+      "Oppo",
+      "Samsung"
+    ],
+    "purchase_channels": [
+      "Consumer electronics or IT retail chain store (Afzal",
+      "Naeem electronics etc)",
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "My previous phone is broken and I do not want to repair it"
+    ],
+    "benefit_priorities": [
+      "Fast charging",
+      "Good camera performance",
+      "Good gaming experience"
+    ],
+    "pain_points": [
+      "Other"
+    ],
+    "top_features_now": [
+      "Camera quality (clear photos / smooth video)",
+      "Processor performance / smooth multitasking",
+      "Unique / personalized design (stand-out appearance)"
+    ],
+    "decision_factor_ranking": "Price/Budget, Brand Name, Product Specifications",
+    "ideal_features_text": "Camera quality (clear photos / smooth video), Processor performance / smooth multitasking, Unique / personalized design (stand-out appearance)",
+    "nps": "8",
+    "price_reaction_30_up": "Wait for a price drop",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "100000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage",
+      "price_sensitive"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_017",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "jeM8JJ9",
+    "respondent_hash": "NpdVLJW",
+    "submitted_at": "2026-06-09 09:50:05",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "20",
+    "age_bracket": "20 - 24YO",
+    "gender": "Male",
+    "education": "Secondary school/ High school",
+    "job_state": "Junior white-collar manager (Manage<10 people)",
+    "household_income": "150,001-200,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Hot 60 pro+",
+    "current_price_band": "PKR 55,001 - PKR 60,000",
+    "current_phone_age": "Within last 6 months",
+    "next_budget_band": "PKR 80,001 - PKR 90,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "Less than 6 months",
+    "considered_brands": [
+      "Infinix",
+      "Oppo",
+      "Samsung"
+    ],
+    "purchase_channels": [
+      "Google etc.）",
+      "Search Engine（Bing",
+      "Search Engine（Bing,Google etc.）",
+      "Small independent stores/ mobile shops"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone",
+      "I want to keep up with trends / new models"
+    ],
+    "benefit_priorities": [
+      "Good camera performance",
+      "RAM",
+      "ROM",
+      "Screen display"
+    ],
+    "pain_points": [
+      "Performance / lag / slows down over time"
+    ],
+    "top_features_now": [
+      "Fast charging speed",
+      "Screen Display"
+    ],
+    "decision_factor_ranking": "Price/Budget, Product Specifications, Brand Name",
+    "ideal_features_text": "Screen Display, Fast charging speed",
+    "nps": "7",
+    "price_reaction_30_up": "Wait for a price drop",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "50000",
+    "segment_tags": [
+      "camera_content",
+      "novelty_trend",
+      "performance_storage",
+      "price_sensitive"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_018",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "vXB8KJ0",
+    "respondent_hash": "NpdVLJW",
+    "submitted_at": "2026-06-09 09:59:27",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "24",
+    "age_bracket": "20 - 24YO",
+    "gender": "Male",
+    "education": "Some college but not graduate",
+    "job_state": "Sales (retail stuff / store promoter / insurance agent...)",
+    "household_income": "450,001-500,000 PKR",
+    "current_brand": "Samsung",
+    "current_model": "A15",
+    "current_price_band": "PKR 55,001 - PKR 60,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "OPPO",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix",
+      "Oppo",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "Charging slow",
+      "Other"
+    ],
+    "benefit_priorities": [
+      "Long-lasting battery",
+      "RAM",
+      "ROM"
+    ],
+    "pain_points": [
+      "Battery / poor battery life"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Screen Display"
+    ],
+    "decision_factor_ranking": "Product Specifications, Brand Name, Price/Budget",
+    "ideal_features_text": "Battery life (lasts a full day without charging), Screen Display",
+    "nps": "4",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "100000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_019",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "8NkbWaY",
+    "respondent_hash": "vGKBNxQ",
+    "submitted_at": "2026-06-09 10:16:26",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "27",
+    "age_bracket": "25 - 29YO",
+    "gender": "Female",
+    "education": "House wife",
+    "job_state": "Housewife",
+    "household_income": "No income",
+    "current_brand": "Samsung",
+    "current_model": "A26",
+    "current_price_band": "PKR 70,001 - PKR 80,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Samsung",
+    "replacement_frequency": "1.5 to 2 years",
+    "considered_brands": [
+      "Infinix",
+      "Samsung"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "AI function",
+      "Fast processing speed",
+      "Good camera performance",
+      "Screen display"
+    ],
+    "pain_points": [
+      "Design / appearance not good looking",
+      "Heat up effects the performance",
+      "Performance / lag / slows down over time"
+    ],
+    "top_features_now": [
+      "Processor performance / smooth multitasking",
+      "Screen Display",
+      "Stable 5G signal / 5G Connectivity"
+    ],
+    "decision_factor_ranking": "Brand Name, Product Specifications, Price/Budget",
+    "ideal_features_text": "Screen Display, Processor performance / smooth multitasking, Stable 5G signal",
+    "nps": "4",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "75000",
+    "segment_tags": [
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_020",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "X5G6y1P",
+    "respondent_hash": "vGKBNxQ",
+    "submitted_at": "2026-06-09 10:22:31",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "30",
+    "age_bracket": "30 - 34YO",
+    "gender": "Male",
+    "education": "Master's degree",
+    "job_state": "Junior white-collar manager (Manage<10 people)",
+    "household_income": "Don’t know/Refuse to answer",
+    "current_brand": "Infinix",
+    "current_model": "Note edge",
+    "current_price_band": "PKR 70,001 - PKR 80,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 80,001 - PKR 90,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix",
+      "Samsung",
+      "iPhone"
+    ],
+    "purchase_channels": [
+      "Introduction of the promoter"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone",
+      "I replace my phone regularly and it is time to replace this one",
+      "My previous phone has malfunctions / does not function well"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "Fast charging",
+      "Fingerprint ID for phone unlock",
+      "Good camera performance",
+      "Long-lasting battery",
+      "With cloud storage"
+    ],
+    "pain_points": [
+      "Battery / poor battery life",
+      "Heat up effects the performance",
+      "Performance / lag / slows down over time",
+      "Price too high / poor value for money"
+    ],
+    "top_features_now": [
+      "Processor performance / smooth multitasking",
+      "Reasonable price / good value for money",
+      "Stable 5G signal / 5G Connectivity"
+    ],
+    "decision_factor_ranking": "Brand Name, Price/Budget, Product Specifications",
+    "ideal_features_text": "Reasonable price / good value for money, Processor performance / smooth multitasking, Stable 5G signal",
+    "nps": "1",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "75000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_021",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "1WKQ5YW",
+    "respondent_hash": "NpdVLJW",
+    "submitted_at": "2026-06-09 10:23:47",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "28",
+    "age_bracket": "25 - 29YO",
+    "gender": "Male",
+    "education": "Some college but not graduate",
+    "job_state": "small or startup business owner / entrepreneur (with < 10 employees, such as One-Person Business - online shop owner....)",
+    "household_income": "100,001-150,000 PKR",
+    "current_brand": "Samsung",
+    "current_model": "A32",
+    "current_price_band": "PKR 50,000 - PKR 55,000",
+    "current_phone_age": "1.5 - 2 years",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Huawie",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix",
+      "Samsung",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Recommendation from family/friend"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "My previous phone is broken and I do not want to repair it"
+    ],
+    "benefit_priorities": [
+      "Fast processing speed"
+    ],
+    "pain_points": [
+      "Battery / poor battery life"
+    ],
+    "top_features_now": [
+      "Fast charging speed",
+      "Processor performance / smooth multitasking"
+    ],
+    "decision_factor_ranking": "Price/Budget, Brand Name, Product Specifications",
+    "ideal_features_text": "Processor performance / smooth multitasking, Fast charging speed",
+    "nps": "5",
+    "price_reaction_30_up": "Wait for a price drop",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "60000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "price_sensitive",
+      "trust_and_review_led"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_022",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "Z9VbKpa",
+    "respondent_hash": "xXvyQyy",
+    "submitted_at": "2026-06-09 10:29:47",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "24",
+    "age_bracket": "20 - 24YO",
+    "gender": "Male",
+    "education": "Bachelor's degree",
+    "job_state": "Senior white-collar manager (manage > 50 people)",
+    "household_income": "100,001-150,000 PKR",
+    "current_brand": "OPPO",
+    "current_model": "a6pro",
+    "current_price_band": "PKR 55,001 - PKR 60,000",
+    "current_phone_age": "Within last 6 months",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "Vivo",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix",
+      "Oppo",
+      "Samsung"
+    ],
+    "purchase_channels": [
+      "Consumer electronics or IT retail chain store (Afzal",
+      "Naeem electronics etc)",
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "My previous phone is broken and I do not want to repair it",
+      "Not enough storage / RAM on my previous phone"
+    ],
+    "benefit_priorities": [
+      "Durable",
+      "Fast charging",
+      "Good camera performance",
+      "RAM",
+      "With cloud storage"
+    ],
+    "pain_points": [
+      "Battery / poor battery life",
+      "Camera quality",
+      "Charging slow"
+    ],
+    "top_features_now": [
+      "Camera quality (clear photos / smooth video)",
+      "Processor performance / smooth multitasking",
+      "Unique / personalized design (stand-out appearance)"
+    ],
+    "decision_factor_ranking": "Price/Budget, Product Specifications, Brand Name",
+    "ideal_features_text": "Processor performance / smooth multitasking, Camera quality (clear photos / smooth video), Unique / personalized design (stand-out appearance)",
+    "nps": "8",
+    "price_reaction_30_up": "Use my original budget to choose a different brand/model",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "70000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_023",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "Z9VbpDA",
+    "respondent_hash": "NpdVLJW",
+    "submitted_at": "2026-06-09 11:27:43",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "18",
+    "age_bracket": "18 - 19YO",
+    "gender": "Male",
+    "education": "Secondary school/ High school",
+    "job_state": "Unemployed / Out of work / Job seeker",
+    "household_income": "150,001-200,000 PKR",
+    "current_brand": "vivo",
+    "current_model": "Y07",
+    "current_price_band": "PKR 80,001 - PKR 90,000",
+    "current_phone_age": "Within last 6 months",
+    "next_budget_band": "PKR 80,001 - PKR 90,000",
+    "previous_brand": "Apple/iPhone",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix",
+      "Samsung",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Recommendation from family/friend"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "My previous phone is broken and I do not want to repair it"
+    ],
+    "benefit_priorities": [
+      "Good camera performance",
+      "Screen display"
+    ],
+    "pain_points": [
+      "Other"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Fast charging speed",
+      "Processor performance / smooth multitasking"
+    ],
+    "decision_factor_ranking": "Price/Budget, Brand Name, Product Specifications",
+    "ideal_features_text": "Fast charging speed, Battery life (lasts a full day without charging), Processor performance / smooth multitasking",
+    "nps": "7",
+    "price_reaction_30_up": "Use my original budget to choose a different brand/model",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "65000",
+    "segment_tags": [
+      "camera_content",
+      "performance_storage",
+      "trust_and_review_led"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_024",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "RW4q7Qj",
+    "respondent_hash": "dWvAWRd",
+    "submitted_at": "2026-06-09 11:28:33",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "33",
+    "age_bracket": "30 - 34YO",
+    "gender": "Male",
+    "education": "Bachelor's degree",
+    "job_state": "Junior white-collar manager (Manage<10 people)",
+    "household_income": "50,001-75,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Infinity note 60",
+    "current_price_band": "PKR 65,001 - PKR 70,000",
+    "current_phone_age": "1 - 1.5 year",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "1.5 to 2 years",
+    "considered_brands": [
+      "Infinix",
+      "Samsung"
+    ],
+    "purchase_channels": [
+      "Google etc.）",
+      "Search Engine（Bing",
+      "Search Engine（Bing,Google etc.）",
+      "The brand's official website/APP"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone",
+      "I wanted to upgrade from a feature phone to a smartphone",
+      "Not enough storage / RAM on my previous phone"
+    ],
+    "benefit_priorities": [
+      "Fast charging",
+      "Fast processing speed",
+      "User-friendly system"
+    ],
+    "pain_points": [
+      "Design / appearance not good looking",
+      "Performance / lag / slows down over time"
+    ],
+    "top_features_now": [
+      "Fast charging speed",
+      "Processor performance / smooth multitasking",
+      "Unique / personalized design (stand-out appearance)"
+    ],
+    "decision_factor_ranking": "Price/Budget, Product Specifications, Brand Name",
+    "ideal_features_text": "Processor performance / smooth multitasking, Unique / personalized design (stand-out appearance), Fast charging speed",
+    "nps": "7",
+    "price_reaction_30_up": "Wait for a price drop",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "65000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "performance_storage",
+      "price_sensitive"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_025",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "LDGL702",
+    "respondent_hash": "pbv7k11",
+    "submitted_at": "2026-06-09 11:56:15",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "23",
+    "age_bracket": "20 - 24YO",
+    "gender": "Male",
+    "education": "Secondary school/ High school",
+    "job_state": "Sales (retail stuff / store promoter / insurance agent...)",
+    "household_income": "50,001-75,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Note 50",
+    "current_price_band": "PKR 65,001 - PKR 70,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I want to try some new functions / features"
+    ],
+    "benefit_priorities": [
+      "Durable",
+      "Fingerprint ID for phone unlock",
+      "Good camera performance",
+      "RAM",
+      "ROM"
+    ],
+    "pain_points": [
+      "Battery / poor battery life",
+      "Charging slow",
+      "Heat up effects the performance"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Fast charging speed",
+      "Screen Display"
+    ],
+    "decision_factor_ranking": "Brand Name, Price/Budget, Product Specifications",
+    "ideal_features_text": "Battery life (lasts a full day without charging), Fast charging speed, Screen Display",
+    "nps": "7",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "70000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "novelty_trend",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_026",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "1WKo4JM",
+    "respondent_hash": "vGKBNxQ",
+    "submitted_at": "2026-06-09 12:00:22",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "35",
+    "age_bracket": "30 - 34YO",
+    "gender": "Female",
+    "education": "Master's degree",
+    "job_state": "Government official / civil servants",
+    "household_income": "Don’t know/Refuse to answer",
+    "current_brand": "Infinix",
+    "current_model": "Note 50",
+    "current_price_band": "PKR 65,001 - PKR 70,000",
+    "current_phone_age": "1 - 1.5 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "1 to 1.5 years",
+    "considered_brands": [
+      "Infinix",
+      "Samsung"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "AI function",
+      "Durable",
+      "Fast charging",
+      "Good camera performance"
+    ],
+    "pain_points": [
+      "5G network not supporting",
+      "Design / appearance not good looking",
+      "Price too high / poor value for money"
+    ],
+    "top_features_now": [
+      "Camera quality (clear photos / smooth video)",
+      "Fast charging speed",
+      "Stable 5G signal / 5G Connectivity"
+    ],
+    "decision_factor_ranking": "Brand Name, Product Specifications, Price/Budget",
+    "ideal_features_text": "Camera quality (clear photos / smooth video), Stable 5G signal, Fast charging speed",
+    "nps": "3",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "70000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_027",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "WJoVzWR",
+    "respondent_hash": "vGKBNxQ",
+    "submitted_at": "2026-06-09 12:07:41",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "30",
+    "age_bracket": "30 - 34YO",
+    "gender": "Male",
+    "education": "Some college but not graduate",
+    "job_state": "Skilled worker in the service industry (fitness coach / barber / chef / baby nanny / masseur / manucurist....)",
+    "household_income": "Don’t know/Refuse to answer",
+    "current_brand": "OPPO",
+    "current_model": "A95",
+    "current_price_band": "PKR 65,001 - PKR 70,000",
+    "current_phone_age": "1.5 - 2 years",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "OPPO",
+    "replacement_frequency": "1 to 1.5 years",
+    "considered_brands": [
+      "Infinix",
+      "Samsung"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "AI function",
+      "Fast charging",
+      "Good camera performance",
+      "Security and privacy"
+    ],
+    "pain_points": [
+      "5G network not supporting",
+      "Price too high / poor value for money"
+    ],
+    "top_features_now": [
+      "Fast charging speed",
+      "Screen Display",
+      "Stable 5G signal / 5G Connectivity"
+    ],
+    "decision_factor_ranking": "Price/Budget, Brand Name, Product Specifications",
+    "ideal_features_text": "Stable 5G signal, Screen Display, Fast charging speed",
+    "nps": "4",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "75000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_028",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "RW4y40Q",
+    "respondent_hash": "vGKBNxQ",
+    "submitted_at": "2026-06-09 12:18:54",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "28",
+    "age_bracket": "25 - 29YO",
+    "gender": "Male",
+    "education": "Some college but not graduate",
+    "job_state": "Junior white-collar manager (Manage<10 people)",
+    "household_income": "Don’t know/Refuse to answer",
+    "current_brand": "TECNO",
+    "current_model": "Camon 40",
+    "current_price_band": "PKR 65,001 - PKR 70,000",
+    "current_phone_age": "1 - 1.5 year",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I replace my phone regularly and it is time to replace this one"
+    ],
+    "benefit_priorities": [
+      "Good audio quality",
+      "Good camera performance",
+      "Good gaming experience",
+      "Screen display",
+      "Stable operation",
+      "User-friendly system"
+    ],
+    "pain_points": [
+      "Battery / poor battery life",
+      "Heat up effects the performance",
+      "Price too high / poor value for money"
+    ],
+    "top_features_now": [
+      "Camera quality (clear photos / smooth video)",
+      "Fast charging speed",
+      "Stable 5G signal / 5G Connectivity"
+    ],
+    "decision_factor_ranking": "Product Specifications, Brand Name, Price/Budget",
+    "ideal_features_text": "Stable 5G signal, Fast charging speed, Camera quality (clear photos / smooth video)",
+    "nps": "5",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "80000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_029",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "Qorlr6G",
+    "respondent_hash": "NpdVLJW",
+    "submitted_at": "2026-06-09 12:21:33",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "22",
+    "age_bracket": "20 - 24YO",
+    "gender": "Male",
+    "education": "Elementray school",
+    "job_state": "Unemployed / Out of work / Job seeker",
+    "household_income": "100,001-150,000 PKR",
+    "current_brand": "OPPO",
+    "current_model": "F15",
+    "current_price_band": "PKR 50,000 - PKR 55,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 80,001 - PKR 90,000",
+    "previous_brand": "Apple/iPhone",
+    "replacement_frequency": "1 to 1.5 years",
+    "considered_brands": [
+      "Infinix",
+      "Vivo",
+      "iPhone"
+    ],
+    "purchase_channels": [
+      "Small independent stores/ mobile shops"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "Other",
+      "Sale"
+    ],
+    "benefit_priorities": [
+      "Good camera performance",
+      "Long-lasting battery",
+      "Screen display"
+    ],
+    "pain_points": [
+      "Other"
+    ],
+    "top_features_now": [
+      "Camera quality (clear photos / smooth video)",
+      "Processor performance / smooth multitasking"
+    ],
+    "decision_factor_ranking": "Price/Budget, Brand Name, Product Specifications",
+    "ideal_features_text": "Processor performance / smooth multitasking, Camera quality (clear photos / smooth video)",
+    "nps": "4",
+    "price_reaction_30_up": "Use my original budget to choose a different brand/model",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "75000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_030",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "6DkERYk",
+    "respondent_hash": "dWvAWRd",
+    "submitted_at": "2026-06-09 12:27:53",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "24",
+    "age_bracket": "20 - 24YO",
+    "gender": "Male",
+    "education": "Master's degree",
+    "job_state": "Freelancer",
+    "household_income": "75,001-100,000 PKR",
+    "current_brand": "Samsung",
+    "current_model": "A32",
+    "current_price_band": "PKR 70,001 - PKR 80,000",
+    "current_phone_age": "1.5 - 2 years",
+    "next_budget_band": "PKR 80,001 - PKR 90,000",
+    "previous_brand": "Samsung",
+    "replacement_frequency": "1.5 to 2 years",
+    "considered_brands": [
+      "Infinix",
+      "Oppo",
+      "iPhone"
+    ],
+    "purchase_channels": [
+      "Broadcast/ Podcast",
+      "Introduction of the promoter"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I want to try some new functions / features"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "Fast charging",
+      "Fast processing speed"
+    ],
+    "pain_points": [
+      "Charging slow"
+    ],
+    "top_features_now": [
+      "Screen Display"
+    ],
+    "decision_factor_ranking": "Product Specifications, Brand Name, Price/Budget",
+    "ideal_features_text": "Screen Display",
+    "nps": "8",
+    "price_reaction_30_up": "Use my original budget to choose a different brand/model",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "75000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "connectivity_5g",
+      "novelty_trend"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_031",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "jeMAWGR",
+    "respondent_hash": "vGKBNxQ",
+    "submitted_at": "2026-06-09 12:30:30",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "33",
+    "age_bracket": "30 - 34YO",
+    "gender": "Male",
+    "education": "Bachelor's degree",
+    "job_state": "Senior white-collar manager (manage > 50 people)",
+    "household_income": "Don’t know/Refuse to answer",
+    "current_brand": "Infinix",
+    "current_model": "Zero 30",
+    "current_price_band": "PKR 60,001 - PKR 65,000",
+    "current_phone_age": "1 - 1.5 year",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "1 to 1.5 years",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I want to try some new functions / features"
+    ],
+    "benefit_priorities": [
+      "AI function",
+      "Fast charging",
+      "Fast processing speed",
+      "Good camera performance",
+      "Good gaming experience"
+    ],
+    "pain_points": [
+      "Battery / poor battery life",
+      "Camera quality",
+      "Heat up effects the performance"
+    ],
+    "top_features_now": [
+      "Camera quality (clear photos / smooth video)",
+      "Stable 5G signal / 5G Connectivity",
+      "Unique / personalized design (stand-out appearance)"
+    ],
+    "decision_factor_ranking": "Brand Name, Price/Budget, Product Specifications",
+    "ideal_features_text": "Camera quality (clear photos / smooth video), Unique / personalized design (stand-out appearance), Stable 5G signal",
+    "nps": "6",
+    "price_reaction_30_up": "Use my original budget to choose a different brand/model",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "80000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "novelty_trend",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_032",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "e5AWxrq",
+    "respondent_hash": "NpdVLJW",
+    "submitted_at": "2026-06-09 12:36:38",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "23",
+    "age_bracket": "20 - 24YO",
+    "gender": "Male",
+    "education": "Illiterate",
+    "job_state": "Agricultural / Forestry / Fishery Workers",
+    "household_income": "100,001-150,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "60i",
+    "current_price_band": "PKR 50,000 - PKR 55,000",
+    "current_phone_age": "Within last 6 months",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Vivo",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix",
+      "iPhone"
+    ],
+    "purchase_channels": [
+      "Recommendation from family/friend"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "My previous phone is broken and I do not want to repair it"
+    ],
+    "benefit_priorities": [
+      "Fast charging",
+      "Fast processing speed",
+      "Good camera performance",
+      "RAM",
+      "ROM"
+    ],
+    "pain_points": [
+      "Other"
+    ],
+    "top_features_now": [
+      "Camera quality (clear photos / smooth video)",
+      "Screen Display"
+    ],
+    "decision_factor_ranking": "Price/Budget, Brand Name, Product Specifications",
+    "ideal_features_text": "Screen Display, Camera quality (clear photos / smooth video)",
+    "nps": "7",
+    "price_reaction_30_up": "Wait for a price drop",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "70000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage",
+      "price_sensitive",
+      "trust_and_review_led"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_033",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "gbA6vjM",
+    "respondent_hash": "NpdJxqG",
+    "submitted_at": "2026-06-09 12:58:46",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "18",
+    "age_bracket": "18 - 19YO",
+    "gender": "Male",
+    "education": "Illiterate",
+    "job_state": "Transportation / Delivery Driver (ride-hailing driver / food delivery rider / courier / truck driver...)",
+    "household_income": "250,001-300,000 PKR",
+    "current_brand": "TECNO",
+    "current_model": "Not remember",
+    "current_price_band": "PKR 50,000 - PKR 55,000",
+    "current_phone_age": "Within last 6 months",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix",
+      "Oppo",
+      "Samsung"
+    ],
+    "purchase_channels": [
+      "Consumer electronics or IT retail chain store (Afzal",
+      "Naeem electronics etc)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "My previous phone is broken and cannot be repaired"
+    ],
+    "benefit_priorities": [
+      "Fast processing speed",
+      "Good camera performance",
+      "Long-lasting battery",
+      "Screen display"
+    ],
+    "pain_points": [
+      "Performance / lag / slows down over time"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)"
+    ],
+    "decision_factor_ranking": "Price/Budget, Product Specifications, Brand Name",
+    "ideal_features_text": "Battery life (lasts a full day without charging)",
+    "nps": "4",
+    "price_reaction_30_up": "Wait for a price drop",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "80000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage",
+      "price_sensitive"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_034",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "rDKMpRR",
+    "respondent_hash": "vGKBNxQ",
+    "submitted_at": "2026-06-09 13:15:29",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "32",
+    "age_bracket": "30 - 34YO",
+    "gender": "Male",
+    "education": "Bachelor's degree",
+    "job_state": "White-collar without subordinate (HR / Accountant / Designer / Game developer / Marketer...)",
+    "household_income": "75,001-100,000 PKR",
+    "current_brand": "Samsung",
+    "current_model": "A17",
+    "current_price_band": "PKR 65,001 - PKR 70,000",
+    "current_phone_age": "1 - 1.5 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Samsung",
+    "replacement_frequency": "1 to 1.5 years",
+    "considered_brands": [
+      "Infinix",
+      "Samsung"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone"
+    ],
+    "benefit_priorities": [
+      "AI function",
+      "Fast charging",
+      "Good audio quality",
+      "Good camera performance"
+    ],
+    "pain_points": [
+      "Charging slow",
+      "Performance / lag / slows down over time",
+      "Price too high / poor value for money"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Camera quality (clear photos / smooth video)",
+      "Unique / personalized design (stand-out appearance)"
+    ],
+    "decision_factor_ranking": "Brand Name, Product Specifications, Price/Budget",
+    "ideal_features_text": "Unique / personalized design (stand-out appearance), Battery life (lasts a full day without charging), Camera quality (clear photos / smooth video)",
+    "nps": "5",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "80000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_035",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "KpoKZeM",
+    "respondent_hash": "NpdJxqG",
+    "submitted_at": "2026-06-09 13:20:29",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "32",
+    "age_bracket": "30 - 34YO",
+    "gender": "Male",
+    "education": "Illiterate",
+    "job_state": "Factory / construction worker / general labor (electricians / plumbers / carpenters / construction porters...)",
+    "household_income": "150,001-200,000 PKR",
+    "current_brand": "Samsung",
+    "current_model": "S22 ultra",
+    "current_price_band": "PKR 80,001 - PKR 90,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 80,001 - PKR 90,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix",
+      "Samsung",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Introduction of the promoter",
+      "Mobile service operator store (e.g. Zong)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone"
+    ],
+    "benefit_priorities": [
+      "Fast processing speed",
+      "Good camera performance",
+      "Long-lasting battery",
+      "RAM",
+      "ROM",
+      "Screen display"
+    ],
+    "pain_points": [
+      "Other"
+    ],
+    "top_features_now": [
+      "Processor performance / smooth multitasking",
+      "Screen Display",
+      "Unique / personalized design (stand-out appearance)"
+    ],
+    "decision_factor_ranking": "Brand Name, Product Specifications, Price/Budget",
+    "ideal_features_text": "Unique / personalized design (stand-out appearance), Processor performance / smooth multitasking, Screen Display",
+    "nps": "8",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "60000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_036",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "jeMAY04",
+    "respondent_hash": "vGKBNxQ",
+    "submitted_at": "2026-06-09 13:21:29",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "28",
+    "age_bracket": "25 - 29YO",
+    "gender": "Male",
+    "education": "Some college but not graduate",
+    "job_state": "Full-time social media content creator (TikTok / Youtuber / Blogger / Vlogger...)",
+    "household_income": "Don’t know/Refuse to answer",
+    "current_brand": "OPPO",
+    "current_model": "A6k",
+    "current_price_band": "PKR 60,001 - PKR 65,000",
+    "current_phone_age": "Within last 6 months",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "OPPO",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Introduction of the promoter"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I want to keep up with trends / new models",
+      "I want to try some new functions / features"
+    ],
+    "benefit_priorities": [
+      "AI function",
+      "Durable",
+      "Good audio quality",
+      "Good camera performance",
+      "Screen display"
+    ],
+    "pain_points": [
+      "Apps start very slowly / tap takes long to respond",
+      "Camera quality",
+      "Price too high / poor value for money"
+    ],
+    "top_features_now": [
+      "Camera quality (clear photos / smooth video)",
+      "Screen Display",
+      "Stable 5G signal / 5G Connectivity"
+    ],
+    "decision_factor_ranking": "Product Specifications, Price/Budget, Brand Name",
+    "ideal_features_text": "Stable 5G signal, Screen Display, Camera quality (clear photos / smooth video)",
+    "nps": "4",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "70000",
+    "segment_tags": [
+      "camera_content",
+      "novelty_trend",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_037",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "KpoKNJz",
+    "respondent_hash": "NpdJxqG",
+    "submitted_at": "2026-06-09 13:24:40",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "38",
+    "age_bracket": "35 - 39YO",
+    "gender": "Male",
+    "education": "Illiterate",
+    "job_state": "Sales (retail stuff / store promoter / insurance agent...)",
+    "household_income": "75,001-100,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Hot 50 pro",
+    "current_price_band": "PKR 60,001 - PKR 65,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "Realme",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix",
+      "OnePlus",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "My previous phone is broken and I do not want to repair it"
+    ],
+    "benefit_priorities": [
+      "Good camera performance",
+      "Good gaming experience",
+      "Long-lasting battery",
+      "RAM",
+      "ROM",
+      "Screen display"
+    ],
+    "pain_points": [
+      "5G network not supporting",
+      "Battery / poor battery life",
+      "Charging slow"
+    ],
+    "top_features_now": [
+      "Camera quality (clear photos / smooth video)",
+      "Screen Display"
+    ],
+    "decision_factor_ranking": "Price/Budget, Product Specifications, Brand Name",
+    "ideal_features_text": "Screen Display, Camera quality (clear photos / smooth video)",
+    "nps": "6",
+    "price_reaction_30_up": "Use my original budget to choose a different brand/model",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "50000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_038",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "jeMArbY",
+    "respondent_hash": "NpdJxqG",
+    "submitted_at": "2026-06-09 13:30:57",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "18",
+    "age_bracket": "18 - 19YO",
+    "gender": "Male",
+    "education": "Elementray school",
+    "job_state": "Service staff (waiter / cashier / usher....)",
+    "household_income": "200,001-250,000 PKR",
+    "current_brand": "vivo",
+    "current_model": "Y200",
+    "current_price_band": "PKR 65,001 - PKR 70,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Apple/iPhone",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix",
+      "Oppo",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Mobile service operator store (e.g. Zong)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "My previous phone is broken and I do not want to repair it"
+    ],
+    "benefit_priorities": [
+      "Fast processing speed",
+      "Good camera performance",
+      "RAM",
+      "ROM",
+      "Screen display"
+    ],
+    "pain_points": [
+      "Battery / poor battery life"
+    ],
+    "top_features_now": [
+      "Processor performance / smooth multitasking",
+      "Screen Display"
+    ],
+    "decision_factor_ranking": "Price/Budget, Brand Name, Product Specifications",
+    "ideal_features_text": "Processor performance / smooth multitasking, Screen Display",
+    "nps": "8",
+    "price_reaction_30_up": "Wait for a price drop",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "70000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage",
+      "price_sensitive"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_039",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "NqV1NdB",
+    "respondent_hash": "dWvAWRd",
+    "submitted_at": "2026-06-09 13:35:54",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "19",
+    "age_bracket": "18 - 19YO",
+    "gender": "Male",
+    "education": "Secondary school/ High school",
+    "job_state": "College/University student",
+    "household_income": "50,001-75,000 PKR",
+    "current_brand": "vivo",
+    "current_model": "Y04",
+    "current_price_band": "PKR 50,000 - PKR 55,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Vivo",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Google etc.）",
+      "Influencers/KOL/Bloggers' recommendations on online media",
+      "Introduction of the promoter",
+      "Search Engine（Bing",
+      "Search Engine（Bing,Google etc.）"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I want to try some new functions / features"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "Fast charging",
+      "Fast processing speed",
+      "RAM",
+      "ROM",
+      "Security and privacy"
+    ],
+    "pain_points": [
+      "Other"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Camera quality (clear photos / smooth video)",
+      "Processor performance / smooth multitasking"
+    ],
+    "decision_factor_ranking": "Product Specifications, Brand Name, Price/Budget",
+    "ideal_features_text": "Camera quality (clear photos / smooth video), Battery life (lasts a full day without charging), Processor performance / smooth multitasking",
+    "nps": "10",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "75000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "connectivity_5g",
+      "novelty_trend",
+      "performance_storage",
+      "trust_and_review_led"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_040",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "Dq16R75",
+    "respondent_hash": "pbv7k11",
+    "submitted_at": "2026-06-09 13:38:15",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "42",
+    "age_bracket": "40 - 44YO",
+    "gender": "Male",
+    "education": "Secondary school/ High school",
+    "job_state": "Skilled worker in the service industry (fitness coach / barber / chef / baby nanny / masseur / manucurist....)",
+    "household_income": "75,001-100,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Note 40 pro",
+    "current_price_band": "PKR 70,001 - PKR 80,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "1 to 1.5 years",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I replace my phone regularly and it is time to replace this one"
+    ],
+    "benefit_priorities": [
+      "Durable",
+      "Good camera performance",
+      "RAM",
+      "With cloud storage"
+    ],
+    "pain_points": [
+      "5G network not supporting",
+      "Charging slow",
+      "Heat up effects the performance"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Fast charging speed",
+      "Reasonable price / good value for money"
+    ],
+    "decision_factor_ranking": "Brand Name, Price/Budget, Product Specifications",
+    "ideal_features_text": "Fast charging speed, Reasonable price / good value for money, Battery life (lasts a full day without charging)",
+    "nps": "7",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "70000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_041",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "7XDrkz2",
+    "respondent_hash": "pbv7k11",
+    "submitted_at": "2026-06-09 13:47:36",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "33",
+    "age_bracket": "30 - 34YO",
+    "gender": "Male",
+    "education": "Bachelor's degree",
+    "job_state": "Skilled worker in the service industry (fitness coach / barber / chef / baby nanny / masseur / manucurist....)",
+    "household_income": "75,001-100,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Note 50 pro",
+    "current_price_band": "PKR 70,001 - PKR 80,000",
+    "current_phone_age": "1 - 1.5 year",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Small independent stores/ mobile shops"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "Fast processing speed",
+      "Good camera performance",
+      "RAM",
+      "ROM"
+    ],
+    "pain_points": [
+      "Camera quality",
+      "Heat up effects the performance"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Camera quality (clear photos / smooth video)",
+      "Stable 5G signal / 5G Connectivity"
+    ],
+    "decision_factor_ranking": "Price/Budget, Brand Name, Product Specifications",
+    "ideal_features_text": "Stable 5G signal, Battery life (lasts a full day without charging), Camera quality (clear photos / smooth video)",
+    "nps": "6",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "65000",
+    "segment_tags": [
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_042",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "yXy5B8p",
+    "respondent_hash": "pbv7k11",
+    "submitted_at": "2026-06-09 13:55:24",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "32",
+    "age_bracket": "30 - 34YO",
+    "gender": "Male",
+    "education": "Secondary school/ High school",
+    "job_state": "Medium-to-large enterprise owner / entrepreneur (with more than 10 employees)",
+    "household_income": "75,001-100,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Hot 60 pro",
+    "current_price_band": "PKR 60,001 - PKR 65,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I replace my phone regularly and it is time to replace this one"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "Fast charging",
+      "Good camera performance",
+      "Long-lasting battery",
+      "RAM",
+      "ROM"
+    ],
+    "pain_points": [
+      "Charging slow",
+      "Design / appearance not good looking",
+      "Heat up effects the performance"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Stable 5G signal / 5G Connectivity",
+      "Unique / personalized design (stand-out appearance)"
+    ],
+    "decision_factor_ranking": "Brand Name, Price/Budget, Product Specifications",
+    "ideal_features_text": "Stable 5G signal, Unique / personalized design (stand-out appearance), Battery life (lasts a full day without charging)",
+    "nps": "5",
+    "price_reaction_30_up": "Wait for a price drop",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "60000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage",
+      "price_sensitive"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_043",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "q5B191d",
+    "respondent_hash": "NpdJxqG",
+    "submitted_at": "2026-06-09 13:55:27",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "26",
+    "age_bracket": "25 - 29YO",
+    "gender": "Male",
+    "education": "Elementray school",
+    "job_state": "Sales (retail stuff / store promoter / insurance agent...)",
+    "household_income": "100,001-150,000 PKR",
+    "current_brand": "TECNO",
+    "current_model": "Spark 50",
+    "current_price_band": "PKR 55,001 - PKR 60,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Apple/iPhone",
+    "replacement_frequency": "Less than 6 months",
+    "considered_brands": [
+      "Infinix",
+      "Oppo",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Mobile service operator store (e.g. Zong)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "My previous phone is broken and I do not want to repair it"
+    ],
+    "benefit_priorities": [
+      "Good camera performance",
+      "Good gaming experience",
+      "Long-lasting battery",
+      "Screen display"
+    ],
+    "pain_points": [
+      "Charging slow"
+    ],
+    "top_features_now": [
+      "Fast charging speed",
+      "Processor performance / smooth multitasking",
+      "Screen Display"
+    ],
+    "decision_factor_ranking": "Price/Budget, Brand Name, Product Specifications",
+    "ideal_features_text": "Screen Display, Fast charging speed, Processor performance / smooth multitasking",
+    "nps": "4",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "80000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_044",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "Eq17poX",
+    "respondent_hash": "vGKBNxQ",
+    "submitted_at": "2026-06-09 13:59:07",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "26",
+    "age_bracket": "25 - 29YO",
+    "gender": "Male",
+    "education": "Bachelor's degree",
+    "job_state": "Junior white-collar manager (Manage<10 people)",
+    "household_income": "Don’t know/Refuse to answer",
+    "current_brand": "Infinix",
+    "current_model": "Note 40",
+    "current_price_band": "PKR 60,001 - PKR 65,000",
+    "current_phone_age": "1 - 1.5 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "1 to 1.5 years",
+    "considered_brands": [
+      "Infinix",
+      "Samsung"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I replace my phone regularly and it is time to replace this one"
+    ],
+    "benefit_priorities": [
+      "AI function",
+      "Fast charging",
+      "Good camera performance",
+      "Security and privacy",
+      "Stable operation"
+    ],
+    "pain_points": [
+      "5G network not supporting",
+      "Battery / poor battery life",
+      "Design / appearance not good looking"
+    ],
+    "top_features_now": [
+      "Camera quality (clear photos / smooth video)",
+      "Processor performance / smooth multitasking",
+      "Stable 5G signal / 5G Connectivity"
+    ],
+    "decision_factor_ranking": "Brand Name, Price/Budget, Product Specifications",
+    "ideal_features_text": "Stable 5G signal, Camera quality (clear photos / smooth video), Processor performance / smooth multitasking",
+    "nps": "3",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "80000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_045",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "o9BL4vx",
+    "respondent_hash": "NpdJxqG",
+    "submitted_at": "2026-06-09 14:09:09",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "26",
+    "age_bracket": "25 - 29YO",
+    "gender": "Male",
+    "education": "Secondary school/ High school",
+    "job_state": "Sales (retail stuff / store promoter / insurance agent...)",
+    "household_income": "100,001-150,000 PKR",
+    "current_brand": "OPPO",
+    "current_model": "A3x",
+    "current_price_band": "PKR 70,001 - PKR 80,000",
+    "current_phone_age": "Within last 6 months",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "Less than 6 months",
+    "considered_brands": [
+      "Infinix",
+      "Oppo",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Recommendation from family/friend"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone"
+    ],
+    "benefit_priorities": [
+      "Fast processing speed",
+      "Good camera performance",
+      "Long-lasting battery",
+      "RAM",
+      "ROM"
+    ],
+    "pain_points": [
+      "Other"
+    ],
+    "top_features_now": [
+      "Fast charging speed",
+      "Processor performance / smooth multitasking"
+    ],
+    "decision_factor_ranking": "Brand Name, Product Specifications, Price/Budget",
+    "ideal_features_text": "Processor performance / smooth multitasking, Fast charging speed",
+    "nps": "8",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "80000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage",
+      "trust_and_review_led"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_046",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "7XDklO0",
+    "respondent_hash": "vGKBNxQ",
+    "submitted_at": "2026-06-09 14:17:27",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "34",
+    "age_bracket": "30 - 34YO",
+    "gender": "Male",
+    "education": "Bachelor's degree",
+    "job_state": "White-collar without subordinate (HR / Accountant / Designer / Game developer / Marketer...)",
+    "household_income": "Don’t know/Refuse to answer",
+    "current_brand": "TECNO",
+    "current_model": "Spark 40 pro plus",
+    "current_price_band": "PKR 60,001 - PKR 65,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "TECNO",
+    "replacement_frequency": "1 to 1.5 years",
+    "considered_brands": [
+      "Infinix",
+      "Samsung"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "Good audio quality",
+      "Good camera performance",
+      "Good gaming experience",
+      "Long-lasting battery"
+    ],
+    "pain_points": [
+      "Camera quality",
+      "Heat up effects the performance",
+      "Performance / lag / slows down over time"
+    ],
+    "top_features_now": [
+      "Camera quality (clear photos / smooth video)",
+      "Processor performance / smooth multitasking",
+      "Stable 5G signal / 5G Connectivity"
+    ],
+    "decision_factor_ranking": "Price/Budget, Brand Name, Product Specifications",
+    "ideal_features_text": "Processor performance / smooth multitasking, Stable 5G signal, Camera quality (clear photos / smooth video)",
+    "nps": "3",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "70000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_047",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "Ge1PvMp",
+    "respondent_hash": "NpdJxqG",
+    "submitted_at": "2026-06-09 14:18:02",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "28",
+    "age_bracket": "25 - 29YO",
+    "gender": "Male",
+    "education": "Elementray school",
+    "job_state": "Government official / civil servants",
+    "household_income": "150,001-200,000 PKR",
+    "current_brand": "OPPO",
+    "current_model": "A5",
+    "current_price_band": "PKR 80,001 - PKR 90,000",
+    "current_phone_age": "Within last 6 months",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "OPPO",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix",
+      "Oppo",
+      "Samsung",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Small independent stores/ mobile shops"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "Other",
+      "Sale"
+    ],
+    "benefit_priorities": [
+      "Good camera performance",
+      "Long-lasting battery",
+      "RAM",
+      "ROM",
+      "Screen display"
+    ],
+    "pain_points": [
+      "Other"
+    ],
+    "top_features_now": [
+      "Camera quality (clear photos / smooth video)",
+      "Fast charging speed",
+      "Screen Display"
+    ],
+    "decision_factor_ranking": "Brand Name, Price/Budget, Product Specifications",
+    "ideal_features_text": "Camera quality (clear photos / smooth video), Fast charging speed, Screen Display",
+    "nps": "8",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "80000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_048",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "1WKaW8b",
+    "respondent_hash": "dWvAWRd",
+    "submitted_at": "2026-06-09 14:26:03",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "26",
+    "age_bracket": "25 - 29YO",
+    "gender": "Male",
+    "education": "Some college but not graduate",
+    "job_state": "Street vendor (with<5 employees, such as small grocery shop / repair shop owner..)",
+    "household_income": "75,001-100,000 PKR",
+    "current_brand": "vivo",
+    "current_model": "V30e",
+    "current_price_band": "PKR 80,001 - PKR 90,000",
+    "current_phone_age": "1.5 - 2 years",
+    "next_budget_band": "PKR 80,001 - PKR 90,000",
+    "previous_brand": "Vivo",
+    "replacement_frequency": "2 to 3 years",
+    "considered_brands": [
+      "Infinix",
+      "Oppo",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Google etc.）",
+      "Imtiaz etc)",
+      "Metro",
+      "Search Engine（Bing",
+      "Search Engine（Bing,Google etc.）",
+      "Supermarket/ Superstore/Department Stores (Carrefour",
+      "The brand's official website/APP"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I want to try some new functions / features"
+    ],
+    "benefit_priorities": [
+      "Durable",
+      "Security and privacy"
+    ],
+    "pain_points": [
+      "Heat up effects the performance"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Camera quality (clear photos / smooth video)",
+      "Fast charging speed"
+    ],
+    "decision_factor_ranking": "Product Specifications, Brand Name, Price/Budget",
+    "ideal_features_text": "Camera quality (clear photos / smooth video), Battery life (lasts a full day without charging), Fast charging speed",
+    "nps": "6",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "78000",
+    "segment_tags": [
+      "novelty_trend",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_049",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "Dq1GAal",
+    "respondent_hash": "NpdVLJW",
+    "submitted_at": "2026-06-09 15:30:17",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "32",
+    "age_bracket": "30 - 34YO",
+    "gender": "Male",
+    "education": "Illiterate",
+    "job_state": "Sales (retail stuff / store promoter / insurance agent...)",
+    "household_income": "150,001-200,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Hot 30",
+    "current_price_band": "PKR 50,000 - PKR 55,000",
+    "current_phone_age": "1 - 1.5 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "Less than 6 months",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Small independent stores/ mobile shops"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "Good camera performance",
+      "Long-lasting battery",
+      "RAM",
+      "ROM"
+    ],
+    "pain_points": [
+      "Other"
+    ],
+    "top_features_now": [
+      "Processor performance / smooth multitasking",
+      "Screen Display",
+      "Stable 5G signal / 5G Connectivity"
+    ],
+    "decision_factor_ranking": "Brand Name, Product Specifications, Price/Budget",
+    "ideal_features_text": "Processor performance / smooth multitasking, Screen Display, Stable 5G signal",
+    "nps": "10",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "70000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_050",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "OQPNVXa",
+    "respondent_hash": "NpdVLJW",
+    "submitted_at": "2026-06-09 15:47:20",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "22",
+    "age_bracket": "20 - 24YO",
+    "gender": "Male",
+    "education": "Illiterate",
+    "job_state": "Unemployed / Out of work / Job seeker",
+    "household_income": "100,001-150,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Hot 60",
+    "current_price_band": "PKR 60,001 - PKR 65,000",
+    "current_phone_age": "1 - 1.5 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Huawei",
+    "replacement_frequency": "1 to 1.5 years",
+    "considered_brands": [
+      "Google pixel",
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "My previous phone is broken and I do not want to repair it"
+    ],
+    "benefit_priorities": [
+      "Fast charging",
+      "Fast processing speed",
+      "Good camera performance",
+      "RAM",
+      "ROM"
+    ],
+    "pain_points": [
+      "5G network not supporting",
+      "Camera quality"
+    ],
+    "top_features_now": [
+      "Reasonable price / good value for money"
+    ],
+    "decision_factor_ranking": "Price/Budget, Brand Name, Product Specifications",
+    "ideal_features_text": "Reasonable price / good value for money",
+    "nps": "7",
+    "price_reaction_30_up": "Wait for a price drop",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "60000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage",
+      "price_sensitive"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_051",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "q5Blqd2",
+    "respondent_hash": "dWvAWRd",
+    "submitted_at": "2026-06-09 16:14:13",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "22",
+    "age_bracket": "20 - 24YO",
+    "gender": "Male",
+    "education": "Secondary school/ High school",
+    "job_state": "College/University student",
+    "household_income": "75,001-100,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Note 60",
+    "current_price_band": "PKR 65,001 - PKR 70,000",
+    "current_phone_age": "1.5 - 2 years",
+    "next_budget_band": "PKR 80,001 - PKR 90,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "2 to 3 years",
+    "considered_brands": [
+      "Infinix",
+      "Oppo",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Recommendation from family/friend"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I want to try some new functions / features"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "AI function",
+      "Long-lasting battery",
+      "RAM",
+      "ROM",
+      "Screen display"
+    ],
+    "pain_points": [
+      "Heat up effects the performance"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Stable 5G signal / 5G Connectivity",
+      "Unique / personalized design (stand-out appearance)"
+    ],
+    "decision_factor_ranking": "Product Specifications, Price/Budget, Brand Name",
+    "ideal_features_text": "Stable 5G signal, Battery life (lasts a full day without charging), Unique / personalized design (stand-out appearance)",
+    "nps": "7",
+    "price_reaction_30_up": "Wait for a price drop",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "95000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "connectivity_5g",
+      "novelty_trend",
+      "performance_storage",
+      "price_sensitive",
+      "trust_and_review_led"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_052",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "jeMV459",
+    "respondent_hash": "NpdVLJW",
+    "submitted_at": "2026-06-09 16:19:03",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "20",
+    "age_bracket": "20 - 24YO",
+    "gender": "Male",
+    "education": "Some college but not graduate",
+    "job_state": "Factory / construction worker / general labor (electricians / plumbers / carpenters / construction porters...)",
+    "household_income": "150,001-200,000 PKR",
+    "current_brand": "OPPO",
+    "current_model": "A6 pro",
+    "current_price_band": "PKR 65,001 - PKR 70,000",
+    "current_phone_age": "Within last 6 months",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "Samsung",
+    "replacement_frequency": "Less than 6 months",
+    "considered_brands": [
+      "Infinix",
+      "Oppo",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Recommendation from family/friend"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone"
+    ],
+    "benefit_priorities": [
+      "Fast processing speed",
+      "Good camera performance",
+      "Long-lasting battery",
+      "RAM",
+      "ROM"
+    ],
+    "pain_points": [
+      "5G network not supporting"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Processor performance / smooth multitasking",
+      "Stable 5G signal / 5G Connectivity"
+    ],
+    "decision_factor_ranking": "Brand Name, Product Specifications, Price/Budget",
+    "ideal_features_text": "Processor performance / smooth multitasking, Stable 5G signal, Battery life (lasts a full day without charging)",
+    "nps": "6",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "70000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage",
+      "trust_and_review_led"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_053",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "9N1KADE",
+    "respondent_hash": "dWvAWRd",
+    "submitted_at": "2026-06-09 16:22:03",
+    "decision_role": "I buy phones for myself and decide which product to purchase, but I take other people’s advice too",
+    "age": "28",
+    "age_bracket": "25 - 29YO",
+    "gender": "Male",
+    "education": "Bachelor's degree",
+    "job_state": "Freelancer",
+    "household_income": "75,001-100,000 PKR",
+    "current_brand": "vivo",
+    "current_model": "V60",
+    "current_price_band": "PKR 80,001 - PKR 90,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 80,001 - PKR 90,000",
+    "previous_brand": "Vivo",
+    "replacement_frequency": "1.5 to 2 years",
+    "considered_brands": [
+      "Infinix",
+      "Redmi",
+      "Samsung",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Daraz etc.)",
+      "E-commerce Website/APP (Price Oye",
+      "Google etc.）",
+      "Imtiaz etc)",
+      "Metro",
+      "Search Engine（Bing",
+      "Search Engine（Bing,Google etc.）",
+      "Smartphone brand's store (an independent store that only sells phones of one brand)",
+      "Supermarket/ Superstore/Department Stores (Carrefour",
+      "The brand's official website/APP"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I want to keep up with trends / new models",
+      "I want to try some new functions / features"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "AI function",
+      "Convenient for office work",
+      "RAM",
+      "ROM",
+      "Security and privacy"
+    ],
+    "pain_points": [
+      "Design / appearance not good looking"
+    ],
+    "top_features_now": [
+      "Camera quality (clear photos / smooth video)",
+      "Processor performance / smooth multitasking",
+      "Unique / personalized design (stand-out appearance)"
+    ],
+    "decision_factor_ranking": "Product Specifications, Brand Name, Price/Budget",
+    "ideal_features_text": "Unique / personalized design (stand-out appearance), Processor performance / smooth multitasking, Camera quality (clear photos / smooth video)",
+    "nps": "9",
+    "price_reaction_30_up": "Use my original budget to choose a different brand/model",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "80000",
+    "segment_tags": [
+      "connectivity_5g",
+      "novelty_trend",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_054",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "M1O41gE",
+    "respondent_hash": "pbv7k11",
+    "submitted_at": "2026-06-09 17:11:17",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "34",
+    "age_bracket": "30 - 34YO",
+    "gender": "Male",
+    "education": "Bachelor's degree",
+    "job_state": "Mid-level white-collar manager (manage 10-50 people)",
+    "household_income": "75,001-100,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Hot 60 pro",
+    "current_price_band": "PKR 55,001 - PKR 60,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone"
+    ],
+    "benefit_priorities": [
+      "Fast charging",
+      "Good camera performance",
+      "RAM",
+      "ROM"
+    ],
+    "pain_points": [
+      "Battery / poor battery life",
+      "Charging slow",
+      "Heat up effects the performance"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Camera quality (clear photos / smooth video)",
+      "Reasonable price / good value for money"
+    ],
+    "decision_factor_ranking": "Product Specifications, Brand Name, Price/Budget",
+    "ideal_features_text": "Battery life (lasts a full day without charging), Reasonable price / good value for money, Camera quality (clear photos / smooth video)",
+    "nps": "6",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "70000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_055",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "J1R7QKd",
+    "respondent_hash": "xXvyQyy",
+    "submitted_at": "2026-06-10 08:16:00",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "29",
+    "age_bracket": "25 - 29YO",
+    "gender": "Male",
+    "education": "Some college but not graduate",
+    "job_state": "Senior white-collar manager (manage > 50 people)",
+    "household_income": "350,001-400,000 PKR",
+    "current_brand": "Samsung",
+    "current_model": "A32",
+    "current_price_band": "PKR 55,001 - PKR 60,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "hauawi",
+    "replacement_frequency": "1.5 to 2 years",
+    "considered_brands": [
+      "Infinix",
+      "Samsung",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Consumer electronics or IT retail chain store (Afzal",
+      "Naeem electronics etc)",
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "My previous phone is broken and I do not want to repair it"
+    ],
+    "benefit_priorities": [
+      "Fast processing speed",
+      "Long-lasting battery",
+      "RAM"
+    ],
+    "pain_points": [
+      "Battery / poor battery life",
+      "Charging slow",
+      "Other"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Processor performance / smooth multitasking",
+      "Reasonable price / good value for money"
+    ],
+    "decision_factor_ranking": "Product Specifications, Brand Name, Price/Budget",
+    "ideal_features_text": "Reasonable price / good value for money, Battery life (lasts a full day without charging), Processor performance / smooth multitasking",
+    "nps": "4",
+    "price_reaction_30_up": "Wait for a price drop",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "70000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "performance_storage",
+      "price_sensitive"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_056",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "Vpl2xLj",
+    "respondent_hash": "dWvAWRd",
+    "submitted_at": "2026-06-10 10:36:35",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "26",
+    "age_bracket": "25 - 29YO",
+    "gender": "Male",
+    "education": "Secondary school/ High school",
+    "job_state": "Sales (retail stuff / store promoter / insurance agent...)",
+    "household_income": "100,001-150,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "50 pro plus edge",
+    "current_price_band": "PKR 55,001 - PKR 60,000",
+    "current_phone_age": "1 - 1.5 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "2 to 3 years",
+    "considered_brands": [
+      "Infinix",
+      "Oppo",
+      "Samsung",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Google etc.）",
+      "Mobile service operator store (e.g. Zong)",
+      "Search Engine（Bing",
+      "Search Engine（Bing,Google etc.）",
+      "Video on Demand/Streaming Services/IPTV（Netflix",
+      "Video on Demand/Streaming Services/IPTV（Netflix, Youtube etc.）",
+      "Youtube etc.）"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone",
+      "I want to try some new functions / features",
+      "Not enough storage / RAM on my previous phone"
+    ],
+    "benefit_priorities": [
+      "Good camera performance",
+      "RAM",
+      "ROM"
+    ],
+    "pain_points": [
+      "Performance / lag / slows down over time"
+    ],
+    "top_features_now": [
+      "Processor performance / smooth multitasking"
+    ],
+    "decision_factor_ranking": "Product Specifications, Price/Budget, Brand Name",
+    "ideal_features_text": "Processor performance / smooth multitasking",
+    "nps": "7",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "70000",
+    "segment_tags": [
+      "camera_content",
+      "novelty_trend",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_057",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "RW4Ea19",
+    "respondent_hash": "vGKBNxQ",
+    "submitted_at": "2026-06-10 10:56:16",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "26",
+    "age_bracket": "25 - 29YO",
+    "gender": "Male",
+    "education": "Some college but not graduate",
+    "job_state": "Skilled worker in the service industry (fitness coach / barber / chef / baby nanny / masseur / manucurist....)",
+    "household_income": "50,001-75,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Note 50",
+    "current_price_band": "PKR 65,001 - PKR 70,000",
+    "current_phone_age": "1 - 1.5 year",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix",
+      "Samsung"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "AI function",
+      "Fast charging",
+      "Fast processing speed",
+      "Good camera performance"
+    ],
+    "pain_points": [
+      "5G network not supporting",
+      "Battery / poor battery life",
+      "Camera quality"
+    ],
+    "top_features_now": [
+      "Fast charging speed",
+      "Processor performance / smooth multitasking",
+      "Stable 5G signal / 5G Connectivity"
+    ],
+    "decision_factor_ranking": "Brand Name, Product Specifications, Price/Budget",
+    "ideal_features_text": "Stable 5G signal, Fast charging speed, Processor performance / smooth multitasking",
+    "nps": "4",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "55000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_058",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "laAJ9gV",
+    "respondent_hash": "vGKBNxQ",
+    "submitted_at": "2026-06-10 10:59:54",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "30",
+    "age_bracket": "30 - 34YO",
+    "gender": "Male",
+    "education": "Bachelor's degree",
+    "job_state": "Sales (retail stuff / store promoter / insurance agent...)",
+    "household_income": "Don’t know/Refuse to answer",
+    "current_brand": "Samsung",
+    "current_model": "A26",
+    "current_price_band": "PKR 65,001 - PKR 70,000",
+    "current_phone_age": "1 - 1.5 year",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "Samsung",
+    "replacement_frequency": "1.5 to 2 years",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I replace my phone regularly and it is time to replace this one"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "Durable",
+      "Fast charging",
+      "Good camera performance",
+      "Good gaming experience",
+      "Screen display"
+    ],
+    "pain_points": [
+      "Charging slow",
+      "Design / appearance not good looking",
+      "Heat up effects the performance"
+    ],
+    "top_features_now": [
+      "Processor performance / smooth multitasking",
+      "Screen Display",
+      "Stable 5G signal / 5G Connectivity"
+    ],
+    "decision_factor_ranking": "Brand Name, Product Specifications, Price/Budget",
+    "ideal_features_text": "Stable 5G signal, Screen Display, Processor performance / smooth multitasking",
+    "nps": "7",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "60000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_059",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "bZkbEy6",
+    "respondent_hash": "pbv7k11",
+    "submitted_at": "2026-06-10 11:00:09",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "34",
+    "age_bracket": "30 - 34YO",
+    "gender": "Male",
+    "education": "Secondary school/ High school",
+    "job_state": "Knowledge-based professional (Lawyer / Doctor / teacher / researher...)",
+    "household_income": "100,001-150,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Note 50",
+    "current_price_band": "PKR 70,001 - PKR 80,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Samsung",
+    "replacement_frequency": "1 to 1.5 years",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Mobile service operator store (e.g. Zong)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "My previous phone has malfunctions / does not function well"
+    ],
+    "benefit_priorities": [
+      "Good camera performance",
+      "Long-lasting battery",
+      "RAM",
+      "ROM"
+    ],
+    "pain_points": [
+      "Camera quality",
+      "Charging slow",
+      "Performance / lag / slows down over time"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Screen Display",
+      "Stable 5G signal / 5G Connectivity"
+    ],
+    "decision_factor_ranking": "Brand Name, Product Specifications, Price/Budget",
+    "ideal_features_text": "Battery life (lasts a full day without charging), Stable 5G signal, Screen Display",
+    "nps": "7",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "65000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_060",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "laAJXz5",
+    "respondent_hash": "pbv7k11",
+    "submitted_at": "2026-06-10 11:04:01",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "30",
+    "age_bracket": "30 - 34YO",
+    "gender": "Male",
+    "education": "Some college but not graduate",
+    "job_state": "Sales (retail stuff / store promoter / insurance agent...)",
+    "household_income": "75,001-100,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Hot 60 pro plus",
+    "current_price_band": "PKR 60,001 - PKR 65,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "1 to 1.5 years",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone",
+      "Not enough storage / RAM on my previous phone"
+    ],
+    "benefit_priorities": [
+      "Fast charging",
+      "Good audio quality",
+      "RAM",
+      "ROM",
+      "Screen display"
+    ],
+    "pain_points": [
+      "Charging slow",
+      "Heat up effects the performance",
+      "Price too high / poor value for money"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Fast charging speed",
+      "Screen Display"
+    ],
+    "decision_factor_ranking": "Brand Name, Price/Budget, Product Specifications",
+    "ideal_features_text": "Fast charging speed, Screen Display, Battery life (lasts a full day without charging)",
+    "nps": "8",
+    "price_reaction_30_up": "Use my original budget to choose a different brand/model",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "75000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_061",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "QorPQBX",
+    "respondent_hash": "vGKBNxQ",
+    "submitted_at": "2026-06-10 11:24:37",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "26",
+    "age_bracket": "25 - 29YO",
+    "gender": "Male",
+    "education": "Some college but not graduate",
+    "job_state": "Service staff (waiter / cashier / usher....)",
+    "household_income": "Don’t know/Refuse to answer",
+    "current_brand": "vivo",
+    "current_model": "Y21D",
+    "current_price_band": "PKR 55,001 - PKR 60,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "Vivo",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Consumer electronics or IT retail chain store (Afzal",
+      "Naeem electronics etc)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone"
+    ],
+    "benefit_priorities": [
+      "Good camera performance",
+      "Good gaming experience",
+      "Long-lasting battery",
+      "RAM",
+      "ROM"
+    ],
+    "pain_points": [
+      "Battery / poor battery life",
+      "Camera quality",
+      "Charging slow"
+    ],
+    "top_features_now": [
+      "Processor performance / smooth multitasking",
+      "Screen Display",
+      "Stable 5G signal / 5G Connectivity"
+    ],
+    "decision_factor_ranking": "Brand Name, Price/Budget, Product Specifications",
+    "ideal_features_text": "Stable 5G signal, Processor performance / smooth multitasking, Screen Display",
+    "nps": "3",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "60000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_062",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "2jkQ6WM",
+    "respondent_hash": "NpdVLJW",
+    "submitted_at": "2026-06-10 11:26:34",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "26",
+    "age_bracket": "25 - 29YO",
+    "gender": "Male",
+    "education": "Illiterate",
+    "job_state": "Sales (retail stuff / store promoter / insurance agent...)",
+    "household_income": "100,001-150,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Note 50 pro",
+    "current_price_band": "PKR 70,001 - PKR 80,000",
+    "current_phone_age": "Within last 6 months",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "TECNO",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix",
+      "Oppo",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Small independent stores/ mobile shops"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone"
+    ],
+    "benefit_priorities": [
+      "Fast processing speed",
+      "Good camera performance",
+      "Long-lasting battery"
+    ],
+    "pain_points": [
+      "Battery / poor battery life"
+    ],
+    "top_features_now": [
+      "Camera quality (clear photos / smooth video)",
+      "Processor performance / smooth multitasking",
+      "Screen Display"
+    ],
+    "decision_factor_ranking": "Brand Name, Product Specifications, Price/Budget",
+    "ideal_features_text": "Processor performance / smooth multitasking, Screen Display, Camera quality (clear photos / smooth video)",
+    "nps": "4",
+    "price_reaction_30_up": "Use my original budget to choose a different brand/model",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "70000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_063",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "1WKqLJM",
+    "respondent_hash": "NpdVLJW",
+    "submitted_at": "2026-06-10 11:32:57",
+    "decision_role": "I buy phones for myself and decide which product to purchase, but I take other people’s advice too",
+    "age": "37",
+    "age_bracket": "35 - 39YO",
+    "gender": "Male",
+    "education": "Elementray school",
+    "job_state": "Unemployed / Out of work / Job seeker",
+    "household_income": "100,001-150,000 PKR",
+    "current_brand": "TECNO",
+    "current_model": "Spark 50 pro",
+    "current_price_band": "PKR 50,000 - PKR 55,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "Realme",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix",
+      "Oppo",
+      "Tecno"
+    ],
+    "purchase_channels": [
+      "Small independent stores/ mobile shops"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "My previous phone is broken and I do not want to repair it"
+    ],
+    "benefit_priorities": [
+      "Fast charging",
+      "Fast processing speed",
+      "Good camera performance"
+    ],
+    "pain_points": [
+      "Charging slow"
+    ],
+    "top_features_now": [
+      "Fast charging speed",
+      "Reasonable price / good value for money",
+      "Screen Display"
+    ],
+    "decision_factor_ranking": "Brand Name, Price/Budget, Product Specifications",
+    "ideal_features_text": "Screen Display, Fast charging speed, Reasonable price / good value for money",
+    "nps": "3",
+    "price_reaction_30_up": "Wait for a price drop",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "50000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage",
+      "price_sensitive"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_064",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "peA8apy",
+    "respondent_hash": "NpdVLJW",
+    "submitted_at": "2026-06-10 11:42:06",
+    "decision_role": "I buy phones for myself and decide which product to purchase, but I take other people’s advice too",
+    "age": "26",
+    "age_bracket": "25 - 29YO",
+    "gender": "Male",
+    "education": "Illiterate",
+    "job_state": "Unemployed / Out of work / Job seeker",
+    "household_income": "No income",
+    "current_brand": "OPPO",
+    "current_model": "A05 pro",
+    "current_price_band": "PKR 50,000 - PKR 55,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Apple/iPhone",
+    "replacement_frequency": "1 to 1.5 years",
+    "considered_brands": [
+      "Infinix",
+      "Oppo",
+      "Samsung"
+    ],
+    "purchase_channels": [
+      "Small independent stores/ mobile shops"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "Battery issues",
+      "I need a PTA-approved phone",
+      "Other"
+    ],
+    "benefit_priorities": [
+      "Fast processing speed",
+      "Good camera performance",
+      "Long-lasting battery"
+    ],
+    "pain_points": [
+      "Camera quality",
+      "Performance / lag / slows down over time"
+    ],
+    "top_features_now": [
+      "Camera quality (clear photos / smooth video)",
+      "Fast charging speed",
+      "Processor performance / smooth multitasking"
+    ],
+    "decision_factor_ranking": "Brand Name, Product Specifications, Price/Budget",
+    "ideal_features_text": "Processor performance / smooth multitasking, Camera quality (clear photos / smooth video), Fast charging speed",
+    "nps": "5",
+    "price_reaction_30_up": "Wait for a price drop",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "60000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage",
+      "price_sensitive"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_065",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "LDGQ1gG",
+    "respondent_hash": "NpdJxqG",
+    "submitted_at": "2026-06-10 11:56:54",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "26",
+    "age_bracket": "25 - 29YO",
+    "gender": "Male",
+    "education": "Secondary school/ High school",
+    "job_state": "Knowledge-based professional (Lawyer / Doctor / teacher / researher...)",
+    "household_income": "150,001-200,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Infinix 60 pro plus",
+    "current_price_band": "PKR 60,001 - PKR 65,000",
+    "current_phone_age": "1 - 1.5 year",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "1 to 1.5 years",
+    "considered_brands": [
+      "Infinix",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone",
+      "My previous phone is broken and I do not want to repair it"
+    ],
+    "benefit_priorities": [
+      "Fast processing speed",
+      "Long-lasting battery",
+      "RAM"
+    ],
+    "pain_points": [
+      "5G network not supporting",
+      "Battery / poor battery life",
+      "Heat up effects the performance"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Fast charging speed",
+      "Processor performance / smooth multitasking"
+    ],
+    "decision_factor_ranking": "Brand Name, Price/Budget, Product Specifications",
+    "ideal_features_text": "Battery life (lasts a full day without charging), Fast charging speed, Processor performance / smooth multitasking",
+    "nps": "3",
+    "price_reaction_30_up": "Wait for a price drop",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "80000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "connectivity_5g",
+      "performance_storage",
+      "price_sensitive"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_066",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "WJov9aL",
+    "respondent_hash": "NpdVLJW",
+    "submitted_at": "2026-06-10 11:57:35",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "38",
+    "age_bracket": "35 - 39YO",
+    "gender": "Male",
+    "education": "Elementray school",
+    "job_state": "Sales (retail stuff / store promoter / insurance agent...)",
+    "household_income": "100,001-150,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Hot 60 pro",
+    "current_price_band": "PKR 65,001 - PKR 70,000",
+    "current_phone_age": "Within last 6 months",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "OPPO",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix",
+      "Oppo",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Consumer electronics or IT retail chain store (Afzal",
+      "Naeem electronics etc)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I replace my phone regularly and it is time to replace this one"
+    ],
+    "benefit_priorities": [
+      "Fast charging",
+      "Fast processing speed",
+      "Good camera performance",
+      "Screen display"
+    ],
+    "pain_points": [
+      "Other"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Processor performance / smooth multitasking",
+      "Reasonable price / good value for money"
+    ],
+    "decision_factor_ranking": "Brand Name, Product Specifications, Price/Budget",
+    "ideal_features_text": "Reasonable price / good value for money, Processor performance / smooth multitasking, Battery life (lasts a full day without charging)",
+    "nps": "9",
+    "price_reaction_30_up": "Wait for a price drop",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "70000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage",
+      "price_sensitive"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_067",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "ArJV7dW",
+    "respondent_hash": "pbv7k11",
+    "submitted_at": "2026-06-10 11:59:12",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "23",
+    "age_bracket": "20 - 24YO",
+    "gender": "Male",
+    "education": "Secondary school/ High school",
+    "job_state": "Service staff (waiter / cashier / usher....)",
+    "household_income": "50,001-75,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Zero 30",
+    "current_price_band": "PKR 70,001 - PKR 80,000",
+    "current_phone_age": "1 - 1.5 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "1 to 1.5 years",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone"
+    ],
+    "benefit_priorities": [
+      "Good camera performance",
+      "Good gaming experience",
+      "ROM",
+      "Stable operation"
+    ],
+    "pain_points": [
+      "Battery / poor battery life",
+      "Charging slow",
+      "Heat up effects the performance"
+    ],
+    "top_features_now": [
+      "Fast charging speed",
+      "Screen Display",
+      "Stable 5G signal / 5G Connectivity"
+    ],
+    "decision_factor_ranking": "Brand Name, Price/Budget, Product Specifications",
+    "ideal_features_text": "Fast charging speed, Screen Display, Stable 5G signal",
+    "nps": "7",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "70000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_068",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "8Nk0zQk",
+    "respondent_hash": "dWvAWRd",
+    "submitted_at": "2026-06-10 12:09:21",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "23",
+    "age_bracket": "20 - 24YO",
+    "gender": "Male",
+    "education": "Bachelor's degree",
+    "job_state": "Sales (retail stuff / store promoter / insurance agent...)",
+    "household_income": "100,001-150,000 PKR",
+    "current_brand": "Samsung",
+    "current_model": "A54",
+    "current_price_band": "PKR 80,001 - PKR 90,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 80,001 - PKR 90,000",
+    "previous_brand": "Samsung",
+    "replacement_frequency": "3 to 4 years",
+    "considered_brands": [
+      "Infinix",
+      "Samsung",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Consumer recommendations/reviews on online media/ websites (WhatMobile",
+      "GSM Arena etc.)",
+      "Google etc.）",
+      "Imtiaz etc)",
+      "Metro",
+      "Search Engine（Bing",
+      "Search Engine（Bing,Google etc.）",
+      "Supermarket/ Superstore/Department Stores (Carrefour"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [
+      "GSM Arena"
+    ],
+    "purchase_triggers": [
+      "I want to try some new functions / features",
+      "My previous phone is broken and I do not want to repair it"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "Durable",
+      "Long-lasting battery",
+      "RAM",
+      "ROM",
+      "Security and privacy"
+    ],
+    "pain_points": [
+      "Other"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Fast charging speed"
+    ],
+    "decision_factor_ranking": "Product Specifications, Brand Name, Price/Budget",
+    "ideal_features_text": "Battery life (lasts a full day without charging), Fast charging speed",
+    "nps": "5",
+    "price_reaction_30_up": "Wait for a price drop",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "80000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "connectivity_5g",
+      "novelty_trend",
+      "performance_storage",
+      "price_sensitive",
+      "trust_and_review_led"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_069",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "ArJVlBe",
+    "respondent_hash": "Npdb7W0",
+    "submitted_at": "2026-06-10 12:33:18",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "18",
+    "age_bracket": "18 - 19YO",
+    "gender": "Male",
+    "education": "Some college but not graduate",
+    "job_state": "Service staff (waiter / cashier / usher....)",
+    "household_income": "200,001-250,000 PKR",
+    "current_brand": "Samsung",
+    "current_model": "A56",
+    "current_price_band": "PKR 80,001 - PKR 90,000",
+    "current_phone_age": "Within last 6 months",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Samsung",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix",
+      "Samsung"
+    ],
+    "purchase_channels": [
+      "Small independent stores/ mobile shops"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone"
+    ],
+    "benefit_priorities": [
+      "Fast processing speed",
+      "Good camera performance",
+      "Long-lasting battery",
+      "Screen display"
+    ],
+    "pain_points": [
+      "Other"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Processor performance / smooth multitasking",
+      "Reasonable price / good value for money"
+    ],
+    "decision_factor_ranking": "Product Specifications, Brand Name, Price/Budget",
+    "ideal_features_text": "Processor performance / smooth multitasking, Battery life (lasts a full day without charging), Reasonable price / good value for money",
+    "nps": "8",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "70000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_070",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "9N1za7Q",
+    "respondent_hash": "pbv7k11",
+    "submitted_at": "2026-06-10 13:28:50",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "31",
+    "age_bracket": "30 - 34YO",
+    "gender": "Male",
+    "education": "Secondary school/ High school",
+    "job_state": "Skilled worker in the service industry (fitness coach / barber / chef / baby nanny / masseur / manucurist....)",
+    "household_income": "50,001-75,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Hot 60 Pro",
+    "current_price_band": "PKR 55,001 - PKR 60,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone"
+    ],
+    "benefit_priorities": [
+      "Convenient for office work",
+      "Good audio quality",
+      "Long-lasting battery",
+      "ROM"
+    ],
+    "pain_points": [
+      "Battery / poor battery life",
+      "Camera quality",
+      "Design / appearance not good looking",
+      "Performance / lag / slows down over time"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Screen Display",
+      "Unique / personalized design (stand-out appearance)"
+    ],
+    "decision_factor_ranking": "Brand Name, Price/Budget, Product Specifications",
+    "ideal_features_text": "Unique / personalized design (stand-out appearance), Screen Display, Battery life (lasts a full day without charging)",
+    "nps": "8",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "70000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_071",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "Kpoq9NM",
+    "respondent_hash": "NpdVLJW",
+    "submitted_at": "2026-06-10 14:07:33",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "22",
+    "age_bracket": "20 - 24YO",
+    "gender": "Male",
+    "education": "Secondary school/ High school",
+    "job_state": "Freelancer",
+    "household_income": "250,001-300,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Hot 60 pro",
+    "current_price_band": "PKR 55,001 - PKR 60,000",
+    "current_phone_age": "Within last 6 months",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "Less than 6 months",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "Not enough storage / RAM on my previous phone"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "Fast processing speed",
+      "ROM"
+    ],
+    "pain_points": [
+      "Heat up effects the performance"
+    ],
+    "top_features_now": [
+      "Camera quality (clear photos / smooth video)",
+      "Processor performance / smooth multitasking"
+    ],
+    "decision_factor_ranking": "Product Specifications, Brand Name, Price/Budget",
+    "ideal_features_text": "Processor performance / smooth multitasking, Camera quality (clear photos / smooth video)",
+    "nps": "9",
+    "price_reaction_30_up": "Wait for a price drop",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "70000",
+    "segment_tags": [
+      "connectivity_5g",
+      "performance_storage",
+      "price_sensitive"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_072",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "jeMO141",
+    "respondent_hash": "dWvAWRd",
+    "submitted_at": "2026-06-10 14:18:10",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "25",
+    "age_bracket": "25 - 29YO",
+    "gender": "Male",
+    "education": "Bachelor's degree",
+    "job_state": "Junior white-collar manager (Manage<10 people)",
+    "household_income": "50,001-75,000 PKR",
+    "current_brand": "Redmi",
+    "current_model": "Note 13",
+    "current_price_band": "PKR 65,001 - PKR 70,000",
+    "current_phone_age": "1 - 1.5 year",
+    "next_budget_band": "PKR 80,001 - PKR 90,000",
+    "previous_brand": "Xiaomi/ Redmi",
+    "replacement_frequency": "1.5 to 2 years",
+    "considered_brands": [
+      "Infinix",
+      "Redmi",
+      "Vivo",
+      "iPhone"
+    ],
+    "purchase_channels": [
+      "Facebook",
+      "Imtiaz etc)",
+      "Instagram",
+      "Metro",
+      "Non-celebrity advertisement（TV",
+      "Non-celebrity advertisement（TV,Facebook, TikTok, WhatsApp,Instagram,etc.）",
+      "Supermarket/ Superstore/Department Stores (Carrefour",
+      "TikTok",
+      "WhatsApp",
+      "etc.）"
+    ],
+    "non_celebrity_ad_platforms": [
+      "TikTok"
+    ],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "My previous phone is broken and I do not want to repair it"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "Durable",
+      "RAM",
+      "ROM",
+      "Security and privacy",
+      "With cloud storage"
+    ],
+    "pain_points": [
+      "Heat up effects the performance"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Processor performance / smooth multitasking",
+      "Screen Display"
+    ],
+    "decision_factor_ranking": "Brand Name, Price/Budget, Product Specifications",
+    "ideal_features_text": "Battery life (lasts a full day without charging), Screen Display, Processor performance / smooth multitasking",
+    "nps": "6",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "80000",
+    "segment_tags": [
+      "connectivity_5g",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_073",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "PREM9Be",
+    "respondent_hash": "vGKBNxQ",
+    "submitted_at": "2026-06-10 14:47:19",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "20",
+    "age_bracket": "20 - 24YO",
+    "gender": "Female",
+    "education": "Bachelor's degree",
+    "job_state": "College/University student",
+    "household_income": "Don’t know/Refuse to answer",
+    "current_brand": "Infinix",
+    "current_model": "Hot 60 pro plus",
+    "current_price_band": "PKR 65,001 - PKR 70,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix",
+      "Samsung",
+      "iPhone"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I am bored with my previous phone"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "AI function",
+      "Fast charging",
+      "Good camera performance",
+      "Good gaming experience"
+    ],
+    "pain_points": [
+      "Battery / poor battery life",
+      "Charging slow",
+      "Heat up effects the performance"
+    ],
+    "top_features_now": [
+      "Camera quality (clear photos / smooth video)",
+      "Processor performance / smooth multitasking",
+      "Stable 5G signal / 5G Connectivity"
+    ],
+    "decision_factor_ranking": "Brand Name, Price/Budget, Product Specifications",
+    "ideal_features_text": "Stable 5G signal, Processor performance / smooth multitasking, Camera quality (clear photos / smooth video)",
+    "nps": "3",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "50000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_074",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "e5A1R60",
+    "respondent_hash": "vGKBNxQ",
+    "submitted_at": "2026-06-10 14:53:52",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "25",
+    "age_bracket": "25 - 29YO",
+    "gender": "Male",
+    "education": "Bachelor's degree",
+    "job_state": "College/University student",
+    "household_income": "Don’t know/Refuse to answer",
+    "current_brand": "Samsung",
+    "current_model": "A17",
+    "current_price_band": "PKR 60,001 - PKR 65,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Samsung",
+    "replacement_frequency": "1 to 1.5 years",
+    "considered_brands": [
+      "Infinix",
+      "Samsung"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "My previous phone is broken and I do not want to repair it"
+    ],
+    "benefit_priorities": [
+      "Fast charging",
+      "Good camera performance",
+      "Good gaming experience",
+      "RAM",
+      "ROM",
+      "Screen display"
+    ],
+    "pain_points": [
+      "5G network not supporting",
+      "Camera quality",
+      "Heat up effects the performance"
+    ],
+    "top_features_now": [
+      "Fast charging speed",
+      "Processor performance / smooth multitasking",
+      "Stable 5G signal / 5G Connectivity"
+    ],
+    "decision_factor_ranking": "Brand Name, Price/Budget, Product Specifications",
+    "ideal_features_text": "Fast charging speed, Processor performance / smooth multitasking, Stable 5G signal",
+    "nps": "4",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "65000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_075",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "LDGAW12",
+    "respondent_hash": "NpdVLJW",
+    "submitted_at": "2026-06-10 14:56:28",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "19",
+    "age_bracket": "18 - 19YO",
+    "gender": "Male",
+    "education": "Secondary school/ High school",
+    "job_state": "Sales (retail stuff / store promoter / insurance agent...)",
+    "household_income": "200,001-250,000 PKR",
+    "current_brand": "vivo",
+    "current_model": "Y11 D",
+    "current_price_band": "PKR 55,001 - PKR 60,000",
+    "current_phone_age": "Within last 6 months",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Realme",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix",
+      "Oppo",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Small independent stores/ mobile shops"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I replace my phone regularly and it is time to replace this one"
+    ],
+    "benefit_priorities": [
+      "Fast processing speed",
+      "Good camera performance",
+      "Long-lasting battery",
+      "RAM",
+      "ROM"
+    ],
+    "pain_points": [
+      "Other"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Camera quality (clear photos / smooth video)",
+      "Processor performance / smooth multitasking"
+    ],
+    "decision_factor_ranking": "Brand Name, Product Specifications, Price/Budget",
+    "ideal_features_text": "Camera quality (clear photos / smooth video), Processor performance / smooth multitasking, Battery life (lasts a full day without charging)",
+    "nps": "10",
+    "price_reaction_30_up": "Use my original budget to choose a different brand/model",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "80000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_076",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "o9BrARV",
+    "respondent_hash": "vGKBNxQ",
+    "submitted_at": "2026-06-10 15:03:43",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "25",
+    "age_bracket": "25 - 29YO",
+    "gender": "Male",
+    "education": "Master's degree",
+    "job_state": "Mid-level white-collar manager (manage 10-50 people)",
+    "household_income": "100,001-150,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Note 40 Pro",
+    "current_price_band": "PKR 60,001 - PKR 65,000",
+    "current_phone_age": "1.5 - 2 years",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "1 to 1.5 years",
+    "considered_brands": [
+      "Infinix",
+      "Samsung"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "My previous phone is missing / lost"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "AI function",
+      "Fast charging",
+      "Fingerprint ID for phone unlock",
+      "Good camera performance",
+      "Good gaming experience"
+    ],
+    "pain_points": [
+      "5G network not supporting",
+      "Battery / poor battery life",
+      "Charging slow",
+      "Heat up effects the performance",
+      "Price too high / poor value for money"
+    ],
+    "top_features_now": [
+      "Camera quality (clear photos / smooth video)",
+      "Reasonable price / good value for money",
+      "Stable 5G signal / 5G Connectivity"
+    ],
+    "decision_factor_ranking": "Price/Budget, Brand Name, Product Specifications",
+    "ideal_features_text": "Stable 5G signal, Reasonable price / good value for money, Camera quality (clear photos / smooth video)",
+    "nps": "5",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "60000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_077",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "laAoLQN",
+    "respondent_hash": "vGKBNxQ",
+    "submitted_at": "2026-06-10 15:16:20",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "30",
+    "age_bracket": "30 - 34YO",
+    "gender": "Male",
+    "education": "Master's degree",
+    "job_state": "Government official / civil servants",
+    "household_income": "Don’t know/Refuse to answer",
+    "current_brand": "Samsung",
+    "current_model": "A26",
+    "current_price_band": "PKR 65,001 - PKR 70,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Samsung",
+    "replacement_frequency": "1 to 1.5 years",
+    "considered_brands": [
+      "Infinix",
+      "Samsung"
+    ],
+    "purchase_channels": [
+      "Introduction of the promoter",
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I replace my phone regularly and it is time to replace this one"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "AI function",
+      "Fast charging",
+      "Good camera performance",
+      "Good gaming experience"
+    ],
+    "pain_points": [
+      "5G network not supporting",
+      "Battery / poor battery life",
+      "Price too high / poor value for money"
+    ],
+    "top_features_now": [
+      "Camera quality (clear photos / smooth video)",
+      "Processor performance / smooth multitasking",
+      "Stable 5G signal / 5G Connectivity"
+    ],
+    "decision_factor_ranking": "Brand Name, Price/Budget, Product Specifications",
+    "ideal_features_text": "Stable 5G signal, Camera quality (clear photos / smooth video), Processor performance / smooth multitasking",
+    "nps": "4",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "70000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "connectivity_5g",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_078",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "o9BrVBP",
+    "respondent_hash": "dWvAWRd",
+    "submitted_at": "2026-06-10 15:24:41",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "20",
+    "age_bracket": "20 - 24YO",
+    "gender": "Male",
+    "education": "Master's degree",
+    "job_state": "small or startup business owner / entrepreneur (with < 10 employees, such as One-Person Business - online shop owner....)",
+    "household_income": "75,001-100,000 PKR",
+    "current_brand": "Samsung",
+    "current_model": "A34",
+    "current_price_band": "PKR 80,001 - PKR 90,000",
+    "current_phone_age": "1 - 1.5 year",
+    "next_budget_band": "PKR 80,001 - PKR 90,000",
+    "previous_brand": "Samsung",
+    "replacement_frequency": "1 to 1.5 years",
+    "considered_brands": [
+      "Infinix",
+      "Oppo",
+      "Samsung",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)",
+      "The brand's official website/APP",
+      "Video on Demand/Streaming Services/IPTV（Netflix",
+      "Video on Demand/Streaming Services/IPTV（Netflix, Youtube etc.）",
+      "Youtube etc.）"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I want to try some new functions / features",
+      "Not enough storage / RAM on my previous phone"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "Good camera performance",
+      "RAM",
+      "ROM"
+    ],
+    "pain_points": [
+      "Apps start very slowly / tap takes long to respond",
+      "Battery / poor battery life",
+      "Charging slow"
+    ],
+    "top_features_now": [
+      "Processor performance / smooth multitasking",
+      "Screen Display"
+    ],
+    "decision_factor_ranking": "Price/Budget, Brand Name, Product Specifications",
+    "ideal_features_text": "Processor performance / smooth multitasking, Screen Display",
+    "nps": "3",
+    "price_reaction_30_up": "Wait for a price drop",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "100000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "connectivity_5g",
+      "novelty_trend",
+      "performance_storage",
+      "price_sensitive"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_079",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "YjOEgZz",
+    "respondent_hash": "dWvAWRd",
+    "submitted_at": "2026-06-10 15:50:38",
+    "decision_role": "I buy phones for myself and decide which product to purchase, but I take other people’s advice too",
+    "age": "25",
+    "age_bracket": "25 - 29YO",
+    "gender": "Male",
+    "education": "Secondary school/ High school",
+    "job_state": "small or startup business owner / entrepreneur (with < 10 employees, such as One-Person Business - online shop owner....)",
+    "household_income": "75,001-100,000 PKR",
+    "current_brand": "Samsung",
+    "current_model": "A24",
+    "current_price_band": "PKR 65,001 - PKR 70,000",
+    "current_phone_age": "1.5 - 2 years",
+    "next_budget_band": "PKR 80,001 - PKR 90,000",
+    "previous_brand": "Samsung",
+    "replacement_frequency": "2 to 3 years",
+    "considered_brands": [
+      "Infinix",
+      "Oppo",
+      "Poco",
+      "Redmi",
+      "Samsung",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Consumer electronics or IT retail chain store (Afzal",
+      "Consumer electronics retailers' online store",
+      "Google etc.）",
+      "Naeem electronics etc)",
+      "Search Engine（Bing",
+      "Search Engine（Bing,Google etc.）"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I replace my phone regularly and it is time to replace this one"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "AI function",
+      "Fast processing speed"
+    ],
+    "pain_points": [
+      "Apps start very slowly / tap takes long to respond",
+      "Other"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Camera quality (clear photos / smooth video)",
+      "Processor performance / smooth multitasking"
+    ],
+    "decision_factor_ranking": "Product Specifications, Price/Budget, Brand Name",
+    "ideal_features_text": "Processor performance / smooth multitasking, Camera quality (clear photos / smooth video), Battery life (lasts a full day without charging)",
+    "nps": "6",
+    "price_reaction_30_up": "Use my original budget to choose a different brand/model",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "85000",
+    "segment_tags": [
+      "connectivity_5g"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_080",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "5Xk6Wyb",
+    "respondent_hash": "dWvAWRd",
+    "submitted_at": "2026-06-10 16:39:21",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "42",
+    "age_bracket": "40 - 44YO",
+    "gender": "Male",
+    "education": "Some college but not graduate",
+    "job_state": "small or startup business owner / entrepreneur (with < 10 employees, such as One-Person Business - online shop owner....)",
+    "household_income": "150,001-200,000 PKR",
+    "current_brand": "TECNO",
+    "current_model": "Spark 40 pro",
+    "current_price_band": "PKR 60,001 - PKR 65,000",
+    "current_phone_age": "1 - 1.5 year",
+    "next_budget_band": "PKR 80,001 - PKR 90,000",
+    "previous_brand": "TECNO",
+    "replacement_frequency": "2 to 3 years",
+    "considered_brands": [
+      "Infinix",
+      "Oppo",
+      "Tecno",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Facebook",
+      "Google etc.）",
+      "Instagram",
+      "Non-celebrity advertisement（TV",
+      "Non-celebrity advertisement（TV,Facebook, TikTok, WhatsApp,Instagram,etc.）",
+      "Search Engine（Bing",
+      "Search Engine（Bing,Google etc.）",
+      "Smartphone brand's store (an independent store that only sells phones of one brand)",
+      "TikTok",
+      "WhatsApp",
+      "etc.）"
+    ],
+    "non_celebrity_ad_platforms": [
+      "TikTok"
+    ],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I want to keep up with trends / new models"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "Fast processing speed",
+      "Long-lasting battery",
+      "Navigation and location (GPS)",
+      "RAM",
+      "ROM",
+      "Support external smart devices"
+    ],
+    "pain_points": [
+      "Apps start very slowly / tap takes long to respond"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Processor performance / smooth multitasking",
+      "Stable 5G signal / 5G Connectivity"
+    ],
+    "decision_factor_ranking": "Product Specifications, Price/Budget, Brand Name",
+    "ideal_features_text": "Processor performance / smooth multitasking, Stable 5G signal, Battery life (lasts a full day without charging)",
+    "nps": "7",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "95000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "connectivity_5g",
+      "novelty_trend",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_081",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "QorggDY",
+    "respondent_hash": "dWvAWRd",
+    "submitted_at": "2026-06-10 16:44:14",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "43",
+    "age_bracket": "40 - 44YO",
+    "gender": "Male",
+    "education": "Some college but not graduate",
+    "job_state": "small or startup business owner / entrepreneur (with < 10 employees, such as One-Person Business - online shop owner....)",
+    "household_income": "100,001-150,000 PKR",
+    "current_brand": "Samsung",
+    "current_model": "S22",
+    "current_price_band": "PKR 80,001 - PKR 90,000",
+    "current_phone_age": "1 - 1.5 year",
+    "next_budget_band": "PKR 80,001 - PKR 90,000",
+    "previous_brand": "Samsung",
+    "replacement_frequency": "1.5 to 2 years",
+    "considered_brands": [
+      "Infinix",
+      "Samsung",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Daraz etc.)",
+      "E-commerce Website/APP (Price Oye",
+      "Google etc.）",
+      "Search Engine（Bing",
+      "Search Engine（Bing,Google etc.）",
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I need a PTA-approved phone"
+    ],
+    "benefit_priorities": [
+      "Fast processing speed",
+      "Good camera performance",
+      "Good gaming experience",
+      "Long-lasting battery"
+    ],
+    "pain_points": [
+      "Other"
+    ],
+    "top_features_now": [
+      "Camera quality (clear photos / smooth video)",
+      "Processor performance / smooth multitasking",
+      "Screen Display"
+    ],
+    "decision_factor_ranking": "Product Specifications, Price/Budget, Brand Name",
+    "ideal_features_text": "Camera quality (clear photos / smooth video), Screen Display, Processor performance / smooth multitasking",
+    "nps": "10",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "90000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_082",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "4ajX4xO",
+    "respondent_hash": "dWvAWRd",
+    "submitted_at": "2026-06-10 16:51:50",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "21",
+    "age_bracket": "20 - 24YO",
+    "gender": "Male",
+    "education": "Secondary school/ High school",
+    "job_state": "Skilled worker in the service industry (fitness coach / barber / chef / baby nanny / masseur / manucurist....)",
+    "household_income": "50,001-75,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Zero 30",
+    "current_price_band": "PKR 65,001 - PKR 70,000",
+    "current_phone_age": "1.5 - 2 years",
+    "next_budget_band": "PKR 80,001 - PKR 90,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "2 to 3 years",
+    "considered_brands": [
+      "Infinix",
+      "OnePlus",
+      "Oppo",
+      "Tecno",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Google etc.）",
+      "Recommendation from family/friend",
+      "Search Engine（Bing",
+      "Search Engine（Bing,Google etc.）",
+      "The brand's official website/APP"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "I want to keep up with trends / new models",
+      "I want to try some new functions / features"
+    ],
+    "benefit_priorities": [
+      "AI function",
+      "Cooling system",
+      "Durable",
+      "Good camera performance",
+      "Long-lasting battery",
+      "Other",
+      "RAM",
+      "ROM"
+    ],
+    "pain_points": [
+      "Heat up effects the performance"
+    ],
+    "top_features_now": [
+      "Camera quality (clear photos / smooth video)",
+      "Processor performance / smooth multitasking",
+      "Reasonable price / good value for money"
+    ],
+    "decision_factor_ranking": "Price/Budget, Product Specifications, Brand Name",
+    "ideal_features_text": "Processor performance / smooth multitasking, Camera quality (clear photos / smooth video), Reasonable price / good value for money",
+    "nps": "8",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "80000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "novelty_trend",
+      "performance_storage",
+      "trust_and_review_led"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_083",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "0VPrVjZ",
+    "respondent_hash": "dWvAWRd",
+    "submitted_at": "2026-06-10 16:56:19",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "24",
+    "age_bracket": "20 - 24YO",
+    "gender": "Male",
+    "education": "Some college but not graduate",
+    "job_state": "Service staff (waiter / cashier / usher....)",
+    "household_income": "25,001 - 50,000 PKR",
+    "current_brand": "Redmi",
+    "current_model": "Note 10 pro",
+    "current_price_band": "PKR 55,001 - PKR 60,000",
+    "current_phone_age": "1.5 - 2 years",
+    "next_budget_band": "PKR 80,001 - PKR 90,000",
+    "previous_brand": "Xiaomi/ Redmi",
+    "replacement_frequency": "2 to 3 years",
+    "considered_brands": [
+      "Infinix",
+      "Oppo",
+      "Tecno",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Google etc.）",
+      "Search Engine（Bing",
+      "Search Engine（Bing,Google etc.）",
+      "Smartphone brand's store (an independent store that only sells phones of one brand)",
+      "The brand's official website/APP"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "My previous phone is broken and cannot be repaired"
+    ],
+    "benefit_priorities": [
+      "5G Connectivity/ smooth signals",
+      "Board quality",
+      "Durable",
+      "Other",
+      "RAM",
+      "ROM",
+      "quality components"
+    ],
+    "pain_points": [
+      "5G network not supporting",
+      "Heat up effects the performance",
+      "Other"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Reasonable price / good value for money",
+      "Unique / personalized design (stand-out appearance)"
+    ],
+    "decision_factor_ranking": "Price/Budget, Product Specifications, Brand Name",
+    "ideal_features_text": "Battery life (lasts a full day without charging), Reasonable price / good value for money, Unique / personalized design (stand-out appearance)",
+    "nps": "3",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "70000",
+    "segment_tags": [
+      "connectivity_5g",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_084",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "bZOV6yZ",
+    "respondent_hash": "NpdVLJW",
+    "submitted_at": "2026-06-10 18:18:40",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "22",
+    "age_bracket": "20 - 24YO",
+    "gender": "Male",
+    "education": "Secondary school/ High school",
+    "job_state": "Freelancer",
+    "household_income": "150,001-200,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "40 pro",
+    "current_price_band": "PKR 50,000 - PKR 55,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 70,001 - PKR80,000",
+    "previous_brand": "Vivo",
+    "replacement_frequency": "1 to 1.5 years",
+    "considered_brands": [
+      "Infinix",
+      "Oppo",
+      "Vivo"
+    ],
+    "purchase_channels": [
+      "Small independent stores/ mobile shops"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "My previous phone is broken and I do not want to repair it"
+    ],
+    "benefit_priorities": [
+      "Fast processing speed",
+      "Good camera performance",
+      "Long-lasting battery",
+      "RAM",
+      "ROM"
+    ],
+    "pain_points": [
+      "Performance / lag / slows down over time"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Processor performance / smooth multitasking",
+      "Unique / personalized design (stand-out appearance)"
+    ],
+    "decision_factor_ranking": "Product Specifications, Brand Name, Price/Budget",
+    "ideal_features_text": "Processor performance / smooth multitasking, Battery life (lasts a full day without charging), Unique / personalized design (stand-out appearance)",
+    "nps": "5",
+    "price_reaction_30_up": "Wait for a price drop",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "70000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage",
+      "price_sensitive"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_085",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "1WEAWrL",
+    "respondent_hash": "pbv7k11",
+    "submitted_at": "2026-06-10 20:05:40",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "25",
+    "age_bracket": "25 - 29YO",
+    "gender": "Male",
+    "education": "Secondary school/ High school",
+    "job_state": "Sales (retail stuff / store promoter / insurance agent...)",
+    "household_income": "75,001-100,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Hot 60 pro plus",
+    "current_price_band": "PKR 55,001 - PKR 60,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "6 months to 1 year",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Smartphone brand's store (an independent store that only sells phones of one brand)"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "My previous phone is broken and cannot be repaired"
+    ],
+    "benefit_priorities": [
+      "Fast charging",
+      "Good gaming experience",
+      "RAM",
+      "ROM"
+    ],
+    "pain_points": [
+      "Apps start very slowly / tap takes long to respond",
+      "Battery / poor battery life",
+      "Camera quality"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Camera quality (clear photos / smooth video)",
+      "Fast charging speed"
+    ],
+    "decision_factor_ranking": "Brand Name, Price/Budget, Product Specifications",
+    "ideal_features_text": "Battery life (lasts a full day without charging), Fast charging speed, Camera quality (clear photos / smooth video)",
+    "nps": "7",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "B. Still use my original budget to buy a higher-spec phone → Demand-driven",
+    "fair_market_price_pkr": "75000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage"
+    ]
+  },
+  {
+    "survey_user_id": "hot70_survey_086",
+    "project_id": "hot70",
+    "source": "questionnaire_complete_sheet",
+    "submission_id": "OQ0Da4R",
+    "respondent_hash": "pbv7k11",
+    "submitted_at": "2026-06-10 20:09:42",
+    "decision_role": "I buy phones for myself and decide which product to purchase",
+    "age": "32",
+    "age_bracket": "30 - 34YO",
+    "gender": "Male",
+    "education": "Secondary school/ High school",
+    "job_state": "Skilled worker in the service industry (fitness coach / barber / chef / baby nanny / masseur / manucurist....)",
+    "household_income": "100,001-150,000 PKR",
+    "current_brand": "Infinix",
+    "current_model": "Hot 60 pro",
+    "current_price_band": "PKR 55,001 - PKR 60,000",
+    "current_phone_age": "6 months to 1 year",
+    "next_budget_band": "PKR 60,001- PKR 70,000",
+    "previous_brand": "Infinix",
+    "replacement_frequency": "1 to 1.5 years",
+    "considered_brands": [
+      "Infinix"
+    ],
+    "purchase_channels": [
+      "Imtiaz etc)",
+      "Metro",
+      "Supermarket/ Superstore/Department Stores (Carrefour"
+    ],
+    "non_celebrity_ad_platforms": [],
+    "celebrity_ad_platforms": [],
+    "review_sources": [],
+    "purchase_triggers": [
+      "My previous phone is missing / lost"
+    ],
+    "benefit_priorities": [
+      "Fast charging",
+      "ROM",
+      "Screen display"
+    ],
+    "pain_points": [
+      "Battery / poor battery life",
+      "Camera quality",
+      "Design / appearance not good looking"
+    ],
+    "top_features_now": [
+      "Battery life (lasts a full day without charging)",
+      "Fast charging speed",
+      "Unique / personalized design (stand-out appearance)"
+    ],
+    "decision_factor_ranking": "Brand Name, Price/Budget, Product Specifications",
+    "ideal_features_text": "Fast charging speed, Battery life (lasts a full day without charging), Unique / personalized design (stand-out appearance)",
+    "nps": "7",
+    "price_reaction_30_up": "Still find a way to buy it (because it perfectly matches my needs)",
+    "price_reaction_30_down": "A. Buy it directly, save the money for other things → Price-sensitive",
+    "fair_market_price_pkr": "65000",
+    "segment_tags": [
+      "battery_fast_charge",
+      "camera_content",
+      "performance_storage"
+    ]
+  }
+]

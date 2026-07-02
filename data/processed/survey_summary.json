@@ -1,0 +1,566 @@
+{
+  "source_file": "C:\\Users\\zixuan.guo\\Desktop\\ai洞察\\用户库\\定量\\MKT Research - Questionnaire sent 11062026.xlsx",
+  "source_sheet": "Complete",
+  "project_id": "hot70",
+  "generated_at": "2026-06-25T22:19:23",
+  "survey_user_count": 86,
+  "privacy_note": "Name, Mobile Number, and interviewer fields are intentionally excluded.",
+  "distributions": {
+    "current_brand": [
+      {
+        "label": "Infinix",
+        "count": 39,
+        "percent": 0.453
+      },
+      {
+        "label": "Samsung",
+        "count": 18,
+        "percent": 0.209
+      },
+      {
+        "label": "OPPO",
+        "count": 10,
+        "percent": 0.116
+      },
+      {
+        "label": "vivo",
+        "count": 9,
+        "percent": 0.105
+      },
+      {
+        "label": "TECNO",
+        "count": 8,
+        "percent": 0.093
+      },
+      {
+        "label": "Redmi",
+        "count": 2,
+        "percent": 0.023
+      }
+    ],
+    "current_price_band": [
+      {
+        "label": "PKR 65,001 - PKR 70,000",
+        "count": 24,
+        "percent": 0.279
+      },
+      {
+        "label": "PKR 55,001 - PKR 60,000",
+        "count": 17,
+        "percent": 0.198
+      },
+      {
+        "label": "PKR 60,001 - PKR 65,000",
+        "count": 16,
+        "percent": 0.186
+      },
+      {
+        "label": "PKR 50,000 - PKR 55,000",
+        "count": 10,
+        "percent": 0.116
+      },
+      {
+        "label": "PKR 80,001 - PKR 90,000",
+        "count": 10,
+        "percent": 0.116
+      },
+      {
+        "label": "PKR 70,001 - PKR 80,000",
+        "count": 9,
+        "percent": 0.105
+      }
+    ],
+    "next_budget_band": [
+      {
+        "label": "PKR 70,001 - PKR80,000",
+        "count": 36,
+        "percent": 0.419
+      },
+      {
+        "label": "PKR 60,001- PKR 70,000",
+        "count": 30,
+        "percent": 0.349
+      },
+      {
+        "label": "PKR 80,001 - PKR 90,000",
+        "count": 20,
+        "percent": 0.233
+      }
+    ],
+    "age_bracket": [
+      {
+        "label": "30 - 34YO",
+        "count": 25,
+        "percent": 0.291
+      },
+      {
+        "label": "25 - 29YO",
+        "count": 25,
+        "percent": 0.291
+      },
+      {
+        "label": "20 - 24YO",
+        "count": 21,
+        "percent": 0.244
+      },
+      {
+        "label": "18 - 19YO",
+        "count": 8,
+        "percent": 0.093
+      },
+      {
+        "label": "35 - 39YO",
+        "count": 4,
+        "percent": 0.047
+      },
+      {
+        "label": "40 - 44YO",
+        "count": 3,
+        "percent": 0.035
+      }
+    ],
+    "gender": [
+      {
+        "label": "Male",
+        "count": 80,
+        "percent": 0.93
+      },
+      {
+        "label": "Female",
+        "count": 6,
+        "percent": 0.07
+      }
+    ],
+    "job_state": [
+      {
+        "label": "Sales (retail stuff / store promoter / insurance agent...)",
+        "count": 16,
+        "percent": 0.186
+      },
+      {
+        "label": "College/University student",
+        "count": 8,
+        "percent": 0.093
+      },
+      {
+        "label": "White-collar without subordinate (HR / Accountant / Designer / Game developer / Marketer...)",
+        "count": 8,
+        "percent": 0.093
+      },
+      {
+        "label": "Junior white-collar manager (Manage<10 people)",
+        "count": 7,
+        "percent": 0.081
+      },
+      {
+        "label": "Skilled worker in the service industry (fitness coach / barber / chef / baby nanny / masseur / manucurist....)",
+        "count": 7,
+        "percent": 0.081
+      },
+      {
+        "label": "small or startup business owner / entrepreneur (with < 10 employees, such as One-Person Business - online shop owner....)",
+        "count": 5,
+        "percent": 0.058
+      },
+      {
+        "label": "Unemployed / Out of work / Job seeker",
+        "count": 5,
+        "percent": 0.058
+      },
+      {
+        "label": "Service staff (waiter / cashier / usher....)",
+        "count": 5,
+        "percent": 0.058
+      },
+      {
+        "label": "Senior white-collar manager (manage > 50 people)",
+        "count": 4,
+        "percent": 0.047
+      },
+      {
+        "label": "Freelancer",
+        "count": 4,
+        "percent": 0.047
+      },
+      {
+        "label": "Knowledge-based professional (Lawyer / Doctor / teacher / researher...)",
+        "count": 3,
+        "percent": 0.035
+      },
+      {
+        "label": "Mid-level white-collar manager (manage 10-50 people)",
+        "count": 3,
+        "percent": 0.035
+      }
+    ],
+    "considered_brands": [
+      {
+        "label": "Infinix",
+        "count": 86,
+        "percent": 1.0
+      },
+      {
+        "label": "Samsung",
+        "count": 31,
+        "percent": 0.36
+      },
+      {
+        "label": "Vivo",
+        "count": 31,
+        "percent": 0.36
+      },
+      {
+        "label": "Oppo",
+        "count": 26,
+        "percent": 0.302
+      },
+      {
+        "label": "iPhone",
+        "count": 6,
+        "percent": 0.07
+      },
+      {
+        "label": "Tecno",
+        "count": 4,
+        "percent": 0.047
+      },
+      {
+        "label": "OnePlus",
+        "count": 3,
+        "percent": 0.035
+      },
+      {
+        "label": "Redmi",
+        "count": 3,
+        "percent": 0.035
+      },
+      {
+        "label": "Google pixel",
+        "count": 1,
+        "percent": 0.012
+      },
+      {
+        "label": "Poco",
+        "count": 1,
+        "percent": 0.012
+      }
+    ],
+    "purchase_channels": [
+      {
+        "label": "Smartphone brand's store (an independent store that only sells phones of one brand)",
+        "count": 44,
+        "percent": 0.512
+      },
+      {
+        "label": "Google etc.）",
+        "count": 15,
+        "percent": 0.174
+      },
+      {
+        "label": "Search Engine（Bing",
+        "count": 15,
+        "percent": 0.174
+      },
+      {
+        "label": "Search Engine（Bing,Google etc.）",
+        "count": 15,
+        "percent": 0.174
+      },
+      {
+        "label": "Small independent stores/ mobile shops",
+        "count": 11,
+        "percent": 0.128
+      },
+      {
+        "label": "Consumer electronics or IT retail chain store (Afzal",
+        "count": 10,
+        "percent": 0.116
+      },
+      {
+        "label": "Naeem electronics etc)",
+        "count": 10,
+        "percent": 0.116
+      },
+      {
+        "label": "Recommendation from family/friend",
+        "count": 9,
+        "percent": 0.105
+      },
+      {
+        "label": "Introduction of the promoter",
+        "count": 6,
+        "percent": 0.07
+      },
+      {
+        "label": "The brand's official website/APP",
+        "count": 6,
+        "percent": 0.07
+      },
+      {
+        "label": "Mobile service operator store (e.g. Zong)",
+        "count": 5,
+        "percent": 0.058
+      },
+      {
+        "label": "Imtiaz etc)",
+        "count": 5,
+        "percent": 0.058
+      }
+    ],
+    "purchase_triggers": [
+      {
+        "label": "I am bored with my previous phone",
+        "count": 29,
+        "percent": 0.337
+      },
+      {
+        "label": "My previous phone is broken and I do not want to repair it",
+        "count": 17,
+        "percent": 0.198
+      },
+      {
+        "label": "I replace my phone regularly and it is time to replace this one",
+        "count": 12,
+        "percent": 0.14
+      },
+      {
+        "label": "I want to try some new functions / features",
+        "count": 12,
+        "percent": 0.14
+      },
+      {
+        "label": "Not enough storage / RAM on my previous phone",
+        "count": 9,
+        "percent": 0.105
+      },
+      {
+        "label": "I wanted to upgrade from a feature phone to a smartphone",
+        "count": 5,
+        "percent": 0.058
+      },
+      {
+        "label": "Other",
+        "count": 5,
+        "percent": 0.058
+      },
+      {
+        "label": "I want to keep up with trends / new models",
+        "count": 5,
+        "percent": 0.058
+      },
+      {
+        "label": "My previous phone has malfunctions / does not function well",
+        "count": 3,
+        "percent": 0.035
+      },
+      {
+        "label": "My previous phone is broken and cannot be repaired",
+        "count": 3,
+        "percent": 0.035
+      },
+      {
+        "label": "Sale",
+        "count": 2,
+        "percent": 0.023
+      },
+      {
+        "label": "I need a PTA-approved phone",
+        "count": 2,
+        "percent": 0.023
+      }
+    ],
+    "benefit_priorities": [
+      {
+        "label": "Good camera performance",
+        "count": 65,
+        "percent": 0.756
+      },
+      {
+        "label": "RAM",
+        "count": 44,
+        "percent": 0.512
+      },
+      {
+        "label": "ROM",
+        "count": 44,
+        "percent": 0.512
+      },
+      {
+        "label": "Fast charging",
+        "count": 34,
+        "percent": 0.395
+      },
+      {
+        "label": "Long-lasting battery",
+        "count": 34,
+        "percent": 0.395
+      },
+      {
+        "label": "Fast processing speed",
+        "count": 32,
+        "percent": 0.372
+      },
+      {
+        "label": "5G Connectivity/ smooth signals",
+        "count": 28,
+        "percent": 0.326
+      },
+      {
+        "label": "Screen display",
+        "count": 24,
+        "percent": 0.279
+      },
+      {
+        "label": "Good gaming experience",
+        "count": 20,
+        "percent": 0.233
+      },
+      {
+        "label": "AI function",
+        "count": 19,
+        "percent": 0.221
+      },
+      {
+        "label": "Durable",
+        "count": 12,
+        "percent": 0.14
+      },
+      {
+        "label": "Fingerprint ID for phone unlock",
+        "count": 7,
+        "percent": 0.081
+      }
+    ],
+    "pain_points": [
+      {
+        "label": "Heat up effects the performance",
+        "count": 29,
+        "percent": 0.337
+      },
+      {
+        "label": "Battery / poor battery life",
+        "count": 28,
+        "percent": 0.326
+      },
+      {
+        "label": "Other",
+        "count": 20,
+        "percent": 0.233
+      },
+      {
+        "label": "Charging slow",
+        "count": 20,
+        "percent": 0.233
+      },
+      {
+        "label": "5G network not supporting",
+        "count": 17,
+        "percent": 0.198
+      },
+      {
+        "label": "Camera quality",
+        "count": 16,
+        "percent": 0.186
+      },
+      {
+        "label": "Performance / lag / slows down over time",
+        "count": 13,
+        "percent": 0.151
+      },
+      {
+        "label": "Price too high / poor value for money",
+        "count": 10,
+        "percent": 0.116
+      },
+      {
+        "label": "Design / appearance not good looking",
+        "count": 9,
+        "percent": 0.105
+      },
+      {
+        "label": "Apps start very slowly / tap takes long to respond",
+        "count": 8,
+        "percent": 0.093
+      }
+    ],
+    "top_features_now": [
+      {
+        "label": "Processor performance / smooth multitasking",
+        "count": 46,
+        "percent": 0.535
+      },
+      {
+        "label": "Battery life (lasts a full day without charging)",
+        "count": 37,
+        "percent": 0.43
+      },
+      {
+        "label": "Camera quality (clear photos / smooth video)",
+        "count": 36,
+        "percent": 0.419
+      },
+      {
+        "label": "Screen Display",
+        "count": 35,
+        "percent": 0.407
+      },
+      {
+        "label": "Fast charging speed",
+        "count": 28,
+        "percent": 0.326
+      },
+      {
+        "label": "Stable 5G signal / 5G Connectivity",
+        "count": 27,
+        "percent": 0.314
+      },
+      {
+        "label": "Reasonable price / good value for money",
+        "count": 14,
+        "percent": 0.163
+      },
+      {
+        "label": "Unique / personalized design (stand-out appearance)",
+        "count": 13,
+        "percent": 0.151
+      }
+    ],
+    "segment_tags": [
+      {
+        "label": "performance_storage",
+        "count": 83,
+        "percent": 0.965
+      },
+      {
+        "label": "battery_fast_charge",
+        "count": 71,
+        "percent": 0.826
+      },
+      {
+        "label": "camera_content",
+        "count": 68,
+        "percent": 0.791
+      },
+      {
+        "label": "connectivity_5g",
+        "count": 38,
+        "percent": 0.442
+      },
+      {
+        "label": "price_sensitive",
+        "count": 22,
+        "percent": 0.256
+      },
+      {
+        "label": "novelty_trend",
+        "count": 14,
+        "percent": 0.163
+      },
+      {
+        "label": "trust_and_review_led",
+        "count": 11,
+        "percent": 0.128
+      }
+    ]
+  }
+}

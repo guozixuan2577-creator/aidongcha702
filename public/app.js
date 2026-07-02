@@ -1,0 +1,656 @@
+const state = {
+  activeView: "dashboard",
+  manageMode: "user",
+  chatMode: "single",
+  residents: [],
+  overview: null,
+  projects: [],
+  surveySummary: null,
+  selectedResidentIds: new Set(),
+  reportSelectedResidentIds: new Set(),
+};
+
+const $ = (selector) => document.querySelector(selector);
+const $$ = (selector) => [...document.querySelectorAll(selector)];
+
+const els = {
+  appShell: $(".app-shell"),
+  sidebarToggle: $("#sidebarToggle"),
+  healthBadge: $("#healthBadge"),
+  overviewGrid: $("#overviewGrid"),
+  surveyInsights: $("#surveyInsights"),
+  projectList: $("#projectList"),
+  projectCount: $("#projectCount"),
+  managementProjectList: $("#managementProjectList"),
+  refreshBtn: $("#refreshBtn"),
+  residentSelect: $("#residentSelect"),
+  residentList: $("#residentList"),
+  residentCount: $("#residentCount"),
+  participantPanel: $("#townParticipantPanel"),
+  participantList: $("#participantList"),
+  selectAllResidents: $("#selectAllResidents"),
+  includeSurveyPopulation: $("#includeSurveyPopulation"),
+  questionInput: $("#questionInput"),
+  languageSelect: $("#languageSelect"),
+  coverageMode: $("#coverageMode"),
+  subjectivityLevel: $("#subjectivityLevel"),
+  subjectivityValue: $("#subjectivityValue"),
+  answerArea: $("#answerArea"),
+  askBtn: $("#askBtn"),
+  sampleBtn: $("#sampleBtn"),
+  userImportForm: $("#userImportForm"),
+  projectForm: $("#projectForm"),
+  importUserType: $("#importUserType"),
+  importProjectId: $("#importProjectId"),
+  importDisplayName: $("#importDisplayName"),
+  importFile: $("#importFile"),
+  importMaterialText: $("#importMaterialText"),
+  importStatus: $("#importStatus"),
+  projectNameInput: $("#projectNameInput"),
+  projectDescriptionInput: $("#projectDescriptionInput"),
+  projectStatus: $("#projectStatus"),
+  residentDialog: $("#residentDialog"),
+  closeDetailBtn: $("#closeDetailBtn"),
+  detailName: $("#detailName"),
+  residentDetail: $("#residentDetail"),
+  reportType: $("#reportType"),
+  reportUserScope: $("#reportUserScope"),
+  includeKnowledgeSource: $("#includeKnowledgeSource"),
+  includeSurveySource: $("#includeSurveySource"),
+  selectAllReportResidents: $("#selectAllReportResidents"),
+  reportResidentList: $("#reportResidentList"),
+  generateReportBtn: $("#generateReportBtn"),
+  reportStatus: $("#reportStatus"),
+  reportResult: $("#reportResult"),
+};
+
+function escapeHtml(value) {
+  return String(value ?? "")
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#039;");
+}
+
+async function api(path, options = {}) {
+  const response = await fetch(path, {
+    ...options,
+    headers: {
+      "content-type": "application/json",
+      ...(options.headers || {}),
+    },
+  });
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok) {
+    const error = new Error(data.message || data.answer || data.error || "Request failed");
+    error.status = response.status;
+    error.payload = data;
+    throw error;
+  }
+  return data;
+}
+
+function compactText(value, fallback = "暂无明确证据") {
+  if (Array.isArray(value)) return value.filter(Boolean).slice(0, 6).join(" / ") || fallback;
+  return value || fallback;
+}
+
+function tags(items, limit = 7) {
+  const values = (items || []).filter(Boolean).slice(0, limit);
+  if (!values.length) return "";
+  return `<ul class="tag-list">${values.map((item) => `<li class="tag">${escapeHtml(item)}</li>`).join("")}</ul>`;
+}
+
+function renderMetric(value, label) {
+  return `<div class="metric"><strong>${escapeHtml(value)}</strong><span>${escapeHtml(label)}</span></div>`;
+}
+
+function formatPercent(value) {
+  const number = Number(value);
+  if (!Number.isFinite(number)) return "";
+  return `${Math.round(number * 100)}%`;
+}
+
+function distributionTags(items, limit = 6) {
+  return tags(
+    (items || []).slice(0, limit).map((item) => {
+      const percent = formatPercent(item.percent);
+      return `${item.label} ${item.count}${percent ? ` (${percent})` : ""}`;
+    }),
+    limit,
+  );
+}
+
+function renderDashboard() {
+  const overview = state.overview || {};
+  els.overviewGrid.innerHTML = [
+    renderMetric(overview.deep_resident_count || 0, "深访居民"),
+    renderMetric(overview.survey_population_count || 0, "问卷人口"),
+    renderMetric(overview.research_project_count || 0, "调研项目"),
+    renderMetric(overview.valid_evidence_count || 0, "可用深访证据"),
+    renderMetric(overview.market_knowledge_count || 0, "市场知识"),
+    renderMetric(overview.material_totals?.qualitative || 0, "定性素材"),
+    renderMetric(overview.material_totals?.quantitative || 0, "定量素材"),
+    renderMetric((overview.current_research_rounds || []).join(" / ") || "暂无", "当前轮次"),
+  ].join("");
+  renderProjects();
+  renderSurveyInsights();
+}
+
+function renderProjects() {
+  const projects = state.projects || [];
+  els.projectCount.textContent = `${projects.length} 项`;
+  const html = projects
+    .map(
+      (project) => `
+        <article class="project-card">
+          <h3>${escapeHtml(project.project_name || project.project_id)}</h3>
+          <p>${escapeHtml(project.description || "暂无备注")}</p>
+          ${tags([
+            `定性 ${project.qualitative_user_count || 0}`,
+            `定量 ${project.quantitative_user_count || 0}`,
+            project.status || "active",
+          ])}
+        </article>
+      `,
+    )
+    .join("");
+  els.projectList.innerHTML = html || `<p class="empty-state">暂无调研项目</p>`;
+  els.managementProjectList.innerHTML = html || `<p class="empty-state">暂无调研项目</p>`;
+  els.importProjectId.innerHTML = projects
+    .map((project) => `<option value="${escapeHtml(project.project_id)}">${escapeHtml(project.project_name || project.project_id)}</option>`)
+    .join("");
+}
+
+function renderSurveyInsights() {
+  const distributions = state.surveySummary?.distributions || state.overview?.survey_distributions || {};
+  const blocks = [
+    ["现用品牌", distributions.current_brand],
+    ["下次预算", distributions.next_budget_band],
+    ["考虑品牌", distributions.considered_brands],
+    ["功能偏好", distributions.benefit_priorities],
+    ["当前痛点", distributions.pain_points],
+    ["人群标签", distributions.segment_tags],
+  ];
+  els.surveyInsights.innerHTML = blocks
+    .map(
+      ([title, items]) => `
+        <div class="insight-block">
+          <h3>${escapeHtml(title)}</h3>
+          ${distributionTags(items)}
+        </div>
+      `,
+    )
+    .join("");
+}
+
+function residentTitle(resident) {
+  return String(resident.display_name || resident.respondent_id || "").replace(/\s+/g, " ").trim();
+}
+
+function syncSelectAllState() {
+  const total = state.residents.length;
+  const selected = state.selectedResidentIds.size;
+  els.selectAllResidents.checked = total > 0 && selected === total;
+  els.selectAllResidents.indeterminate = selected > 0 && selected < total;
+}
+
+function renderParticipantList() {
+  els.participantList.innerHTML = state.residents
+    .map(
+      (resident) => `
+        <label class="check-row">
+          <input class="participant-check" type="checkbox" value="${escapeHtml(resident.respondent_id)}" ${
+            state.selectedResidentIds.has(resident.respondent_id) ? "checked" : ""
+          } />
+          <span>${escapeHtml(residentTitle(resident))}</span>
+        </label>
+      `,
+    )
+    .join("");
+  syncSelectAllState();
+}
+
+function syncReportSelectAllState() {
+  const total = state.residents.length;
+  const selected = state.reportSelectedResidentIds.size;
+  els.selectAllReportResidents.checked = total > 0 && selected === total;
+  els.selectAllReportResidents.indeterminate = selected > 0 && selected < total;
+}
+
+function renderReportResidentList() {
+  els.reportResidentList.innerHTML = state.residents
+    .map(
+      (resident) => `
+        <label class="check-row">
+          <input class="report-resident-check" type="checkbox" value="${escapeHtml(resident.respondent_id)}" ${
+            state.reportSelectedResidentIds.has(resident.respondent_id) ? "checked" : ""
+          } />
+          <span>${escapeHtml(residentTitle(resident))}</span>
+        </label>
+      `,
+    )
+    .join("");
+  syncReportSelectAllState();
+}
+
+function renderResidents() {
+  els.residentCount.textContent = `${state.residents.length} 人`;
+  els.residentSelect.innerHTML = state.residents
+    .map((resident) => `<option value="${escapeHtml(resident.respondent_id)}">${escapeHtml(residentTitle(resident))}</option>`)
+    .join("");
+
+  els.residentList.innerHTML = state.residents
+    .map((resident) => {
+      const profile = resident.profile || {};
+      const featureText = [
+        ...(profile.valued_features || []).slice(0, 3),
+        ...(profile.phone_usage_scenario || []).slice(0, 2),
+      ].join(" / ");
+      return `
+        <button class="resident-card" type="button" data-resident-id="${escapeHtml(resident.respondent_id)}">
+          <h3>${escapeHtml(residentTitle(resident))}</h3>
+          <p>${escapeHtml(resident.current_phone_raw || "当前手机未知")}</p>
+          <p>${escapeHtml(featureText || "查看居民详情")}</p>
+          ${tags([
+            profile.occupation_or_role,
+            profile.city_or_area,
+            profile.price_sensitivity ? `价格: ${profile.price_sensitivity}` : "",
+            `${resident.evidence_count || 0} 条证据`,
+          ])}
+        </button>
+      `;
+    })
+    .join("");
+  renderParticipantList();
+  renderReportResidentList();
+}
+
+function renderBasis(items) {
+  const values = (items || []).filter(Boolean).slice(0, 4);
+  if (!values.length) return "";
+  return `<ul class="basis-list">${values.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>`;
+}
+
+function renderSurveyContext(context) {
+  if (!context?.highlights?.length) return "";
+  return `
+    <article class="answer-card">
+      <h3>定量问卷人口层</h3>
+      <div class="answer-meta">
+        <span class="status-pill ready">${escapeHtml(context.population_count || 0)} 个 survey-only 居民</span>
+        <span class="status-pill">${escapeHtml(context.evidence_level || "survey_only_aggregate")}</span>
+      </div>
+      ${renderBasis(context.highlights)}
+    </article>
+  `;
+}
+
+function renderSingleAnswer(payload) {
+  return `
+    <article class="answer-card">
+      <h3>${escapeHtml(payload.answer_title || "居民回答")}</h3>
+      <div class="answer-meta">
+        <span class="status-pill ready">${escapeHtml(payload.display_name || payload.resident_id || "居民")}</span>
+        <span class="status-pill">decision: ${escapeHtml(payload.decision || "conditional")}</span>
+        <span class="status-pill">relevance: ${escapeHtml(payload.relevance_score ?? "-")}</span>
+        <span class="status-pill">confidence: ${escapeHtml(payload.confidence_label || "-")}</span>
+        <span class="status-pill">${escapeHtml(payload.coverage_mode || "broad")}</span>
+      </div>
+      <p>${escapeHtml(payload.answer || "").replaceAll("\n", "<br />")}</p>
+      ${renderBasis(payload.supporting_basis)}
+    </article>
+  `;
+}
+
+function renderTownAnswer(payload) {
+  const groups = payload.resident_groups || {};
+  const groupCards = [
+    ["更可能接受", groups.accepted],
+    ["犹豫或有条件", groups.hesitant],
+    ["更可能拒绝", groups.rejected],
+    ["证据不足", groups.insufficient],
+  ]
+    .map(
+      ([title, names]) => `
+        <div class="insight-block">
+          <h3>${escapeHtml(title)}</h3>
+          <p>${escapeHtml((names || []).join(" / ") || "无")}</p>
+        </div>
+      `,
+    )
+    .join("");
+  return `
+    ${renderSurveyContext(payload.survey_context)}
+    <article class="answer-card">
+      <h3>小镇访谈摘要</h3>
+      <div class="answer-meta">
+        <span class="status-pill">已访谈 ${escapeHtml(payload.selected_resident_count ?? "-")} 个深访居民</span>
+        <span class="status-pill">${payload.survey_included ? "已包含定量问卷" : "未包含定量问卷"}</span>
+      </div>
+      <p>${escapeHtml(payload.summary_answer || "暂无摘要").replaceAll("\n", "<br />")}</p>
+      <div class="insight-grid">${groupCards}</div>
+    </article>
+    ${(payload.resident_answers || []).map(renderSingleAnswer).join("")}
+  `;
+}
+
+function renderModelRequired(payload) {
+  return `
+    <article class="answer-card">
+      <h3>${escapeHtml(payload.answer_title || "需要配置大模型")}</h3>
+      <p>${escapeHtml(payload.answer || "请配置大模型 API Key。")}</p>
+      ${renderBasis(payload.supporting_basis)}
+    </article>
+  `;
+}
+
+function renderGeneratedReport(payload) {
+  const sources = payload.data_sources || {};
+  const sourceTags = [
+    payload.report_type_label || payload.report_type,
+    sources.user_library ? `用户库 ${sources.selected_resident_count || 0} 人` : "未使用用户库",
+    sources.knowledge_library ? "已链接知识库" : "未链接知识库",
+    sources.survey_summary ? "包含问卷汇总" : "未包含问卷汇总",
+  ];
+  return `
+    <article class="answer-card report-card">
+      <h3>${escapeHtml(payload.title || "用户洞察报告")}</h3>
+      ${tags(sourceTags)}
+      <p class="report-body">${escapeHtml(payload.report || "").replaceAll("\n", "<br />")}</p>
+    </article>
+  `;
+}
+
+function selectedReportResidentIds() {
+  return [...state.reportSelectedResidentIds];
+}
+
+async function generateReport() {
+  const includeUsers = els.reportUserScope.value !== "none";
+  const selectedIds = els.reportUserScope.value === "selected" ? selectedReportResidentIds() : [];
+  if (!includeUsers && !els.includeKnowledgeSource.checked && !els.includeSurveySource.checked) {
+    els.reportResult.innerHTML = `<p class="error-state">请至少选择一个数据源：用户库、知识库或问卷汇总。</p>`;
+    return;
+  }
+  if (els.reportUserScope.value === "selected" && !selectedIds.length) {
+    els.reportResult.innerHTML = `<p class="error-state">请选择至少一个用户样本，或把用户库范围改为“全部深访用户”。</p>`;
+    return;
+  }
+
+  els.generateReportBtn.disabled = true;
+  els.reportStatus.textContent = "正在生成报告...";
+  els.reportResult.innerHTML = `<p class="empty-state">正在读取用户库、知识库和问卷汇总，并生成报告...</p>`;
+  try {
+    const payload = await api("/api/generate-report", {
+      method: "POST",
+      body: JSON.stringify({
+        report_type: els.reportType.value,
+        include_users: includeUsers,
+        selected_resident_ids: selectedIds,
+        include_knowledge: els.includeKnowledgeSource.checked,
+        include_survey: els.includeSurveySource.checked,
+      }),
+    });
+    els.reportResult.innerHTML = renderGeneratedReport(payload);
+    els.reportStatus.textContent = `已生成：${payload.generated_at || ""}`;
+  } catch (error) {
+    els.reportStatus.textContent = "生成失败";
+    els.reportResult.innerHTML =
+      error.status === 428 && error.payload
+        ? renderModelRequired(error.payload)
+        : `<p class="error-state">${escapeHtml(error.message)}</p>`;
+  } finally {
+    els.generateReportBtn.disabled = false;
+  }
+}
+
+function selectedResidentIds() {
+  return [...state.selectedResidentIds];
+}
+
+async function ask() {
+  const question = els.questionInput.value.trim();
+  if (!question) {
+    els.answerArea.innerHTML = `<p class="error-state">请先输入问题。</p>`;
+    return;
+  }
+  if (state.chatMode === "town" && !state.selectedResidentIds.size && !els.includeSurveyPopulation.checked) {
+    els.answerArea.innerHTML = `<p class="error-state">请至少选择一个深访居民，或勾选定量问卷人口层。</p>`;
+    return;
+  }
+  els.askBtn.disabled = true;
+  els.answerArea.innerHTML = `<p class="empty-state">正在读取深访记忆、证据、市场知识和问卷人口层...</p>`;
+  try {
+    const body = {
+      question,
+      output_language: els.languageSelect.value,
+      coverage_mode: els.coverageMode.value,
+      subjectivity_level: Number(els.subjectivityLevel.value || 50),
+      debug: false,
+    };
+    if (state.chatMode === "single") {
+      body.respondent_id = els.residentSelect.value;
+      const payload = await api("/api/ask-resident", { method: "POST", body: JSON.stringify(body) });
+      els.answerArea.innerHTML = renderSingleAnswer(payload);
+    } else {
+      body.selected_resident_ids = selectedResidentIds();
+      body.include_survey = els.includeSurveyPopulation.checked;
+      const payload = await api("/api/ask-town", { method: "POST", body: JSON.stringify(body) });
+      els.answerArea.innerHTML = renderTownAnswer(payload);
+    }
+  } catch (error) {
+    els.answerArea.innerHTML =
+      error.status === 428 && error.payload
+        ? renderModelRequired(error.payload)
+        : `<p class="error-state">${escapeHtml(error.message)}</p>`;
+  } finally {
+    els.askBtn.disabled = false;
+  }
+}
+
+async function openResidentDetail(residentId) {
+  els.detailName.textContent = "读取中";
+  els.residentDetail.innerHTML = `<p class="empty-state">正在读取居民详情...</p>`;
+  els.residentDialog.showModal();
+  try {
+    const detail = await api(`/api/residents/${encodeURIComponent(residentId)}`);
+    els.detailName.textContent = detail.display_name || detail.respondent_id;
+    els.residentDetail.innerHTML = renderResidentDetail(detail);
+  } catch (error) {
+    els.residentDetail.innerHTML = `<p class="error-state">${escapeHtml(error.message)}</p>`;
+  }
+}
+
+function textBlock(title, value, full = false) {
+  return `
+    <div class="detail-block ${full ? "full" : ""}">
+      <h3>${escapeHtml(title)}</h3>
+      <p>${escapeHtml(compactText(value))}</p>
+    </div>
+  `;
+}
+
+function renderResidentDetail(detail) {
+  const base = detail.base_profile || {};
+  const life = detail.life_context || {};
+  const decision = detail.mobile_decision_model || {};
+  const quotes = detail.representative_quotes || [];
+  return [
+    textBlock("基础画像", [base.occupation_or_role, base.city_or_area, detail.current_phone_raw].filter(Boolean).join(" / ")),
+    textBlock("生活背景", life.daily_routine || base.family_context || base.future_goal),
+    textBlock("购机判断", [
+      ...(decision.valued_features || []),
+      decision.price_sensitivity ? `价格敏感: ${decision.price_sensitivity}` : "",
+      ...(decision.trust_sources || []).map((item) => `信任来源: ${item}`),
+    ]),
+    textBlock("代表性证据", quotes.map((item) => item.quote_display_text || item.supporting_quote || item.quote || item).slice(0, 4), true),
+    textBlock("证据覆盖", JSON.stringify(detail.evidence_coverage || {}, null, 2), true),
+    textBlock("不要推断超过", decision.do_not_infer_beyond || base.do_not_infer_beyond, true),
+  ].join("");
+}
+
+async function readSelectedFiles() {
+  const files = [...(els.importFile.files || [])];
+  const items = [];
+  for (const [index, file] of files.entries()) {
+    items.push({
+      display_name: file.name.replace(/\.[^.]+$/, "") || `批量素材 ${index + 1}`,
+      source_filename: file.name,
+      material_text: await file.text(),
+    });
+  }
+  return items;
+}
+
+async function submitUserImport(event) {
+  event.preventDefault();
+  els.importStatus.textContent = "正在批量导入并自动处理...";
+  try {
+    const fileItems = await readSelectedFiles();
+    const manualText = els.importMaterialText.value.trim();
+    const manualItems = manualText ? [{ display_name: els.importDisplayName.value || "手动输入素材", material_text: manualText }] : [];
+    const items = [...fileItems, ...manualItems];
+    if (!items.length) {
+      els.importStatus.textContent = "请上传文件或粘贴素材文本。";
+      return;
+    }
+    const payload = await api("/api/import-user", {
+      method: "POST",
+      body: JSON.stringify({
+        user_type: els.importUserType.value,
+        project_id: els.importProjectId.value,
+        display_name: els.importDisplayName.value,
+        items,
+      }),
+    });
+    els.importStatus.textContent = `已处理 ${payload.imported_count} 条：新增 agent ${payload.qualitative_agents_created} 个，问卷记录 ${payload.survey_records_created} 条`;
+    els.userImportForm.reset();
+    await loadBasics();
+  } catch (error) {
+    els.importStatus.textContent = error.message;
+  }
+}
+
+async function submitProject(event) {
+  event.preventDefault();
+  els.projectStatus.textContent = "正在新增...";
+  try {
+    const payload = await api("/api/research-projects", {
+      method: "POST",
+      body: JSON.stringify({
+        project_name: els.projectNameInput.value,
+        description: els.projectDescriptionInput.value,
+      }),
+    });
+    els.projectStatus.textContent = `已新增 ${payload.project_name}`;
+    els.projectForm.reset();
+    await loadBasics();
+  } catch (error) {
+    els.projectStatus.textContent = error.message;
+  }
+}
+
+function setView(viewName) {
+  state.activeView = viewName;
+  $$(".nav-item").forEach((button) => button.classList.toggle("active", button.dataset.view === viewName));
+  $$(".view").forEach((view) => view.classList.toggle("active", view.id === `${viewName}View`));
+}
+
+function setManageMode(mode) {
+  state.manageMode = mode;
+  $$("[data-manage-mode]").forEach((button) => button.classList.toggle("active", button.dataset.manageMode === mode));
+  els.userImportForm.classList.toggle("hidden", mode !== "user");
+  els.projectForm.classList.toggle("hidden", mode !== "project");
+}
+
+function setChatMode(mode) {
+  state.chatMode = mode;
+  $$("[data-mode]").forEach((button) => button.classList.toggle("active", button.dataset.mode === mode));
+  els.residentSelect.disabled = mode === "town";
+  els.participantPanel.classList.toggle("hidden", mode !== "town");
+}
+
+async function loadBasics() {
+  const health = await fetch("/api/health").then((response) => response.json());
+  els.healthBadge.textContent = health.has_deepseek_key ? "大模型已接入" : "大模型未接入";
+  els.healthBadge.className = `status-pill ${health.has_deepseek_key ? "ready" : "warn"}`;
+
+  const [overview, residents, projects, survey] = await Promise.all([
+    api("/api/town-overview"),
+    api("/api/residents"),
+    api("/api/research-projects"),
+    api("/api/survey-summary"),
+  ]);
+  state.overview = overview;
+  state.residents = residents;
+  state.projects = projects;
+  state.surveySummary = survey;
+  state.selectedResidentIds = new Set(residents.map((resident) => resident.respondent_id));
+  state.reportSelectedResidentIds = new Set(residents.map((resident) => resident.respondent_id));
+  renderDashboard();
+  renderResidents();
+}
+
+function showLoadError(error) {
+  els.overviewGrid.innerHTML = "";
+  els.surveyInsights.innerHTML = `<p class="error-state">${escapeHtml(error.message)}</p>`;
+  els.residentList.innerHTML = `<p class="error-state">${escapeHtml(error.message)}</p>`;
+}
+
+function bindEvents() {
+  els.sidebarToggle.addEventListener("click", () => {
+    els.appShell.classList.toggle("sidebar-collapsed");
+  });
+  $$(".nav-item").forEach((button) => button.addEventListener("click", () => setView(button.dataset.view)));
+  $$("[data-manage-mode]").forEach((button) => button.addEventListener("click", () => setManageMode(button.dataset.manageMode)));
+  $$("[data-mode]").forEach((button) => button.addEventListener("click", () => setChatMode(button.dataset.mode)));
+  els.refreshBtn.addEventListener("click", () => loadBasics().catch(showLoadError));
+  els.askBtn.addEventListener("click", ask);
+  els.sampleBtn.addEventListener("click", () => {
+    els.questionInput.value = "如果 HOT70 涨价 5000 PKR，勾选的深访居民还会买吗？定量问卷人口层能提供什么支持？";
+    els.questionInput.focus();
+  });
+  els.subjectivityLevel.addEventListener("input", () => {
+    els.subjectivityValue.textContent = els.subjectivityLevel.value;
+  });
+  els.selectAllResidents.addEventListener("change", () => {
+    state.selectedResidentIds = els.selectAllResidents.checked
+      ? new Set(state.residents.map((resident) => resident.respondent_id))
+      : new Set();
+    renderParticipantList();
+  });
+  els.selectAllReportResidents.addEventListener("change", () => {
+    state.reportSelectedResidentIds = els.selectAllReportResidents.checked
+      ? new Set(state.residents.map((resident) => resident.respondent_id))
+      : new Set();
+    renderReportResidentList();
+  });
+  els.participantList.addEventListener("change", (event) => {
+    if (!event.target.matches(".participant-check")) return;
+    if (event.target.checked) state.selectedResidentIds.add(event.target.value);
+    else state.selectedResidentIds.delete(event.target.value);
+    syncSelectAllState();
+  });
+  els.reportResidentList.addEventListener("change", (event) => {
+    if (!event.target.matches(".report-resident-check")) return;
+    if (event.target.checked) state.reportSelectedResidentIds.add(event.target.value);
+    else state.reportSelectedResidentIds.delete(event.target.value);
+    syncReportSelectAllState();
+  });
+  els.generateReportBtn.addEventListener("click", generateReport);
+  els.userImportForm.addEventListener("submit", submitUserImport);
+  els.projectForm.addEventListener("submit", submitProject);
+  els.closeDetailBtn.addEventListener("click", () => els.residentDialog.close());
+  els.residentList.addEventListener("click", (event) => {
+    const card = event.target.closest("[data-resident-id]");
+    if (card) openResidentDetail(card.dataset.residentId);
+  });
+}
+
+bindEvents();
+setView("dashboard");
+setManageMode("user");
+setChatMode("single");
+loadBasics().catch(showLoadError);

@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI 洞察小镇 aidongcha2-1</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="主导航">
+        <button id="sidebarToggle" class="sidebar-toggle" type="button" title="收起或展开侧边栏">‹</button>
+        <div class="brand-block">
+          <p class="eyebrow">aidongcha2-1</p>
+          <h1>用户小镇</h1>
+          <span id="healthBadge" class="status-pill">大模型检测中</span>
+        </div>
+        <nav class="nav-list">
+          <button class="nav-item active" type="button" data-view="dashboard"><span>看板</span></button>
+          <button class="nav-item" type="button" data-view="management"><span>管理</span></button>
+          <button class="nav-item" type="button" data-view="dialogue"><span>对话</span></button>
+          <button class="nav-item" type="button" data-view="reports"><span>用户洞察报告</span></button>
+        </nav>
+      </aside>
+
+      <main class="main-area">
+        <section id="dashboardView" class="view active" aria-labelledby="dashboardTitle">
+          <div class="view-head">
+            <div>
+              <p class="eyebrow">Town Dashboard</p>
+              <h2 id="dashboardTitle">看板</h2>
+            </div>
+            <button id="refreshBtn" class="ghost-button" type="button">刷新</button>
+          </div>
+          <div id="overviewGrid" class="metric-grid"></div>
+          <section class="section-band">
+            <div class="section-head">
+              <h3>调研项目</h3>
+              <span id="projectCount" class="status-pill">0 项</span>
+            </div>
+            <div id="projectList" class="project-grid"></div>
+          </section>
+          <section class="section-band">
+            <div class="section-head">
+              <h3>问卷人口概况</h3>
+              <span class="status-pill">聚合展示</span>
+            </div>
+            <div id="surveyInsights" class="insight-grid"></div>
+          </section>
+        </section>
+
+        <section id="managementView" class="view" aria-labelledby="managementTitle">
+          <div class="view-head">
+            <div>
+              <p class="eyebrow">Town Management</p>
+              <h2 id="managementTitle">管理</h2>
+            </div>
+          </div>
+          <div class="segmented" role="tablist" aria-label="管理类型">
+            <button class="segment active" data-manage-mode="user" type="button">新增用户</button>
+            <button class="segment" data-manage-mode="project" type="button">新增调研项目</button>
+          </div>
+
+          <form id="userImportForm" class="form-surface">
+            <div class="form-grid">
+              <label class="field">
+                <span>用户类型</span>
+                <select id="importUserType" required>
+                  <option value="qualitative">定性：自动处理成 agent</option>
+                  <option value="quantitative">定量：自动加入问卷集</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>所属调研项目</span>
+                <select id="importProjectId" required></select>
+              </label>
+              <label class="field">
+                <span>批次名称</span>
+                <input id="importDisplayName" type="text" placeholder="例如 NOTE70 第一批" />
+              </label>
+              <label class="field">
+                <span>批量素材文件</span>
+                <input id="importFile" type="file" multiple />
+              </label>
+            </div>
+            <label class="field">
+              <span>素材文本、JSON 或备注</span>
+              <textarea id="importMaterialText" rows="7" placeholder="可粘贴一个用户素材、多个段落，或 JSON 数组。定性会生成轻量 agent；定量会进入问卷人口集。"></textarea>
+            </label>
+            <div class="button-row">
+              <button class="primary-button" type="submit">批量导入并自动处理</button>
+              <span id="importStatus" class="status-text"></span>
+            </div>
+          </form>
+
+          <form id="projectForm" class="form-surface hidden">
+            <div class="form-grid">
+              <label class="field">
+                <span>调研项目名称</span>
+                <input id="projectNameInput" type="text" required placeholder="例如 NOTE70" />
+              </label>
+              <label class="field wide">
+                <span>备注</span>
+                <input id="projectDescriptionInput" type="text" placeholder="产品线、时间、市场等" />
+              </label>
+            </div>
+            <div class="button-row">
+              <button class="primary-button" type="submit">新增调研项目</button>
+              <span id="projectStatus" class="status-text"></span>
+            </div>
+          </form>
+
+          <section class="section-band">
+            <div class="section-head">
+              <h3>已有项目</h3>
+              <span class="status-pill">软管理</span>
+            </div>
+            <div id="managementProjectList" class="project-grid"></div>
+          </section>
+        </section>
+
+        <section id="dialogueView" class="view" aria-labelledby="dialogueTitle">
+          <div class="view-head">
+            <div>
+              <p class="eyebrow">Town Brain</p>
+              <h2 id="dialogueTitle">对话</h2>
+            </div>
+            <div class="segmented" role="tablist" aria-label="对话模式">
+              <button class="segment active" data-mode="single" type="button">单个居民</button>
+              <button class="segment" data-mode="town" type="button">小镇访谈</button>
+            </div>
+          </div>
+
+          <section class="chat-surface">
+            <div class="chat-controls">
+              <label class="field single-resident-field">
+                <span>深访居民</span>
+                <select id="residentSelect"></select>
+              </label>
+              <label class="field">
+                <span>回答语言</span>
+                <select id="languageSelect">
+                  <option value="zh">中文</option>
+                  <option value="en">English</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>覆盖范围</span>
+                <select id="coverageMode">
+                  <option value="broad">Broad interview coverage</option>
+                  <option value="focused">Focused answer</option>
+                </select>
+              </label>
+              <label class="field range-field">
+                <span>主观程度 <strong id="subjectivityValue">50</strong></span>
+                <input id="subjectivityLevel" type="range" min="0" max="100" step="5" value="50" />
+              </label>
+            </div>
+
+            <details id="townParticipantPanel" class="participant-panel hidden">
+              <summary>选择小镇访谈对象</summary>
+              <div class="participant-actions">
+                <label class="check-row">
+                  <input id="selectAllResidents" type="checkbox" checked />
+                  <span>全选深访居民</span>
+                </label>
+                <label class="check-row">
+                  <input id="includeSurveyPopulation" type="checkbox" checked />
+                  <span>定量问卷人口层</span>
+                </label>
+              </div>
+              <div id="participantList" class="participant-list"></div>
+            </details>
+
+            <label class="field question-field">
+              <span>问题</span>
+              <textarea id="questionInput" rows="5" placeholder="例如：如果 HOT70 涨价 5000 PKR，勾选的居民怎么反应？定量问卷人口层怎么看？"></textarea>
+            </label>
+
+            <div class="button-row">
+              <button id="askBtn" class="primary-button" type="button">提问</button>
+              <button id="sampleBtn" class="ghost-button" type="button">示例问题</button>
+            </div>
+          </section>
+
+          <div id="answerArea" class="answer-area">
+            <p class="empty-state">单个居民会按深访 agent 回答；小镇访谈可勾选居民，并把定量问卷作为单独的人口层加入。</p>
+          </div>
+
+          <section class="section-band">
+            <div class="section-head">
+              <h3>深访居民</h3>
+              <span id="residentCount" class="status-pill">0 人</span>
+            </div>
+            <div id="residentList" class="resident-list"></div>
+          </section>
+        </section>
+
+        <section id="reportsView" class="view" aria-labelledby="reportsTitle">
+          <div class="view-head">
+            <div>
+              <p class="eyebrow">Insight Report</p>
+              <h2 id="reportsTitle">用户洞察报告</h2>
+            </div>
+          </div>
+          <section class="report-builder form-surface">
+            <div class="section-head">
+              <div>
+                <h3>生成报告</h3>
+                <p class="section-note">选择报告类型和数据源后，系统会调用后端大模型生成一份可直接阅读的洞察报告。</p>
+              </div>
+              <button id="generateReportBtn" class="primary-button" type="button">生成报告</button>
+            </div>
+
+            <div class="form-grid report-form-grid">
+              <label class="field">
+                <span>报告类型</span>
+                <select id="reportType">
+                  <option value="target_convergence">目标用户收敛报告</option>
+                  <option value="divergent_summary">发散结论报告</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>用户库范围</span>
+                <select id="reportUserScope">
+                  <option value="all">全部深访用户</option>
+                  <option value="selected">只使用勾选用户</option>
+                  <option value="none">不使用用户库</option>
+                </select>
+              </label>
+              <label class="check-row report-source-check">
+                <input id="includeKnowledgeSource" type="checkbox" checked />
+                <span>链接知识库</span>
+              </label>
+              <label class="check-row report-source-check">
+                <input id="includeSurveySource" type="checkbox" checked />
+                <span>包含问卷汇总</span>
+              </label>
+            </div>
+
+            <details id="reportUserPanel" class="participant-panel">
+              <summary>选择用户库样本</summary>
+              <div class="participant-actions">
+                <label class="check-row">
+                  <input id="selectAllReportResidents" type="checkbox" checked />
+                  <span>全选深访用户</span>
+                </label>
+              </div>
+              <div id="reportResidentList" class="participant-list"></div>
+            </details>
+            <p id="reportStatus" class="status-text"></p>
+          </section>
+
+          <div id="reportResult" class="answer-area">
+            <p class="empty-state">还没有生成报告。选择报告类型和数据源后，点击“生成报告”。</p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <dialog id="residentDialog" class="modal">
+      <div class="modal-body">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Resident Detail</p>
+            <h2 id="detailName">居民详情</h2>
+          </div>
+          <button id="closeDetailBtn" class="ghost-button" type="button">关闭</button>
+        </div>
+        <div id="residentDetail" class="detail-grid"></div>
+      </div>
+    </dialog>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

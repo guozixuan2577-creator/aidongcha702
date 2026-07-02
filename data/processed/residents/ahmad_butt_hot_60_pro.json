@@ -1,0 +1,394 @@
+{
+  "respondent_id": "ahmad_butt_hot_60_pro",
+  "display_name": "Ahmad Butt\nHOT 60 Pro",
+  "current_phone_raw": "HOT 60 Pro",
+  "base_profile": {
+    "source": "interview_extraction",
+    "life_stage": "学生",
+    "occupation_or_role": "student",
+    "city_or_area": "Lahore",
+    "family_context": "Ahmed Butt (Male)- User of Infinix Hot 60 Pro - Student of 12th grade, attempting board exams. Living with family have 3 brothers and 1 sister, all are married.",
+    "future_goal": "I want to be a lawyer in future. why because lawyer already know about their rights as a citizen and even policemen cannot tease them or stop a lawyer on road. \nIt is already decided that I am going to take care of my f...",
+    "evidence_ids": [
+      "IDI_AHMAD_BUTT_HOT_60__0001",
+      "IDI_AHMAD_BUTT_HOT_60__0002",
+      "IDI_AHMAD_BUTT_HOT_60__0003",
+      "IDI_AHMAD_BUTT_HOT_60__0004",
+      "IDI_AHMAD_BUTT_HOT_60__0005",
+      "IDI_AHMAD_BUTT_HOT_60__0006",
+      "IDI_AHMAD_BUTT_HOT_60__0007",
+      "IDI_AHMAD_BUTT_HOT_60__0008",
+      "IDI_AHMAD_BUTT_HOT_60__0009",
+      "IDI_AHMAD_BUTT_HOT_60__0010",
+      "IDI_AHMAD_BUTT_HOT_60__0011",
+      "IDI_AHMAD_BUTT_HOT_60__0012",
+      "IDI_AHMAD_BUTT_HOT_60__0013",
+      "IDI_AHMAD_BUTT_HOT_60__0014",
+      "IDI_AHMAD_BUTT_HOT_60__0017",
+      "IDI_AHMAD_BUTT_HOT_60__0026",
+      "IDI_AHMAD_BUTT_HOT_60__0027",
+      "IDI_AHMAD_BUTT_HOT_60__0028",
+      "IDI_AHMAD_BUTT_HOT_60__0031",
+      "IDI_AHMAD_BUTT_HOT_60__0034",
+      "IDI_AHMAD_BUTT_HOT_60__0067"
+    ]
+  },
+  "life_context": {
+    "daily_routine": "I am attempting my final exams of 12th grade now, and after that I will persue my law degree. As I told you in our society lawyer has power and respect. Even policemen are affraid of lawyer.\nAfter having breakfast, now...",
+    "social_context": [
+      "family",
+      "friends",
+      "shopkeeper"
+    ],
+    "phone_usage_scenario": [
+      "学习",
+      "家庭沟通",
+      "工作",
+      "直播/内容创作",
+      "通话",
+      "社交",
+      "游戏",
+      "拍照",
+      "视频",
+      "支付"
+    ],
+    "income_budget_signal": "price_sensitive",
+    "evidence_ids": [
+      "IDI_AHMAD_BUTT_HOT_60__0001",
+      "IDI_AHMAD_BUTT_HOT_60__0002",
+      "IDI_AHMAD_BUTT_HOT_60__0003",
+      "IDI_AHMAD_BUTT_HOT_60__0004",
+      "IDI_AHMAD_BUTT_HOT_60__0005",
+      "IDI_AHMAD_BUTT_HOT_60__0006",
+      "IDI_AHMAD_BUTT_HOT_60__0007",
+      "IDI_AHMAD_BUTT_HOT_60__0008",
+      "IDI_AHMAD_BUTT_HOT_60__0009",
+      "IDI_AHMAD_BUTT_HOT_60__0010",
+      "IDI_AHMAD_BUTT_HOT_60__0011",
+      "IDI_AHMAD_BUTT_HOT_60__0012",
+      "IDI_AHMAD_BUTT_HOT_60__0013",
+      "IDI_AHMAD_BUTT_HOT_60__0014",
+      "IDI_AHMAD_BUTT_HOT_60__0017",
+      "IDI_AHMAD_BUTT_HOT_60__0026",
+      "IDI_AHMAD_BUTT_HOT_60__0027",
+      "IDI_AHMAD_BUTT_HOT_60__0028",
+      "IDI_AHMAD_BUTT_HOT_60__0031",
+      "IDI_AHMAD_BUTT_HOT_60__0034",
+      "IDI_AHMAD_BUTT_HOT_60__0067"
+    ]
+  },
+  "mobile_decision_model": {
+    "valued_features": [
+      "price",
+      "storage",
+      "battery",
+      "design",
+      "performance",
+      "camera",
+      "display",
+      "service",
+      "durability"
+    ],
+    "pain_points": [
+      "storage",
+      "battery",
+      "performance",
+      "display",
+      "service"
+    ],
+    "mentioned_brands": [
+      "Infinix",
+      "iPhone",
+      "TECNO",
+      "OPPO",
+      "Vivo",
+      "Apple",
+      "Realme",
+      "Redmi",
+      "Samsung",
+      "Xiaomi"
+    ],
+    "price_sensitivity": "high",
+    "trust_sources": [
+      "family",
+      "friends",
+      "shopkeeper"
+    ],
+    "motivations": [
+      "My family and friends are important for me. I like to have gathering of my brothers and family. In coming 5 years I will be a lawyer and will also participate in my family busines...",
+      "I want to be a lawyer in future. why because lawyer already know about their rights as a citizen and even policemen cannot tease them or stop a lawyer on road. \nIt is already deci...",
+      "I have 2 groups of friends. 1 is my solo friend living in my neighborhood. And one group is consist of 4-5 boys, those are my school friends. we met 2-3 times a week. and there is...",
+      "For me processor and battery is important. \nFor promotion I would like to charger, protector etc. Earbuds/ hearphones are usually not part of promotions in case of phone.\nThese da...",
+      "I will rate 9 out of 10.\n-1 because of deficiency in processor. FPS is lower to upto mark for gaming.\nTop three:\n1- battery\n2- process\n3- reliable phone\ndislikes: FPS drops during...",
+      "I do not like color wise this phone, but I like design of back of phone. \nDisplay is smooth, has good Hertz. \nmobile it self is balance as per hand grip. \nDesign is good but color...",
+      "Current price: 50000\ntop important features \n1.5G Chipset \n2.AI PAckade / 2 TB Cloud \n3. IP 68 \nTop exciting features \n1. 5G\n2. AI \n3. Sugar cube \nFinal price 64,000"
+    ],
+    "tradeoff_logic": "",
+    "risk_aversion": "",
+    "do_not_infer_beyond": "Do not assume unmentioned apps, gaming habits, purchase channels, income, or brand opinions.",
+    "evidence_ids": [
+      "IDI_AHMAD_BUTT_HOT_60__0001",
+      "IDI_AHMAD_BUTT_HOT_60__0002",
+      "IDI_AHMAD_BUTT_HOT_60__0003",
+      "IDI_AHMAD_BUTT_HOT_60__0004",
+      "IDI_AHMAD_BUTT_HOT_60__0005",
+      "IDI_AHMAD_BUTT_HOT_60__0006",
+      "IDI_AHMAD_BUTT_HOT_60__0007",
+      "IDI_AHMAD_BUTT_HOT_60__0008",
+      "IDI_AHMAD_BUTT_HOT_60__0009",
+      "IDI_AHMAD_BUTT_HOT_60__0010",
+      "IDI_AHMAD_BUTT_HOT_60__0011",
+      "IDI_AHMAD_BUTT_HOT_60__0012",
+      "IDI_AHMAD_BUTT_HOT_60__0013",
+      "IDI_AHMAD_BUTT_HOT_60__0014",
+      "IDI_AHMAD_BUTT_HOT_60__0017",
+      "IDI_AHMAD_BUTT_HOT_60__0026",
+      "IDI_AHMAD_BUTT_HOT_60__0027",
+      "IDI_AHMAD_BUTT_HOT_60__0028",
+      "IDI_AHMAD_BUTT_HOT_60__0031",
+      "IDI_AHMAD_BUTT_HOT_60__0034",
+      "IDI_AHMAD_BUTT_HOT_60__0067"
+    ]
+  },
+  "pakistan_context_overlay": [
+    {
+      "dimension": "purchasing_power",
+      "reason": "This resident has price or budget sensitivity signals.",
+      "market_refs": [
+        {
+          "market_id": "MKT_381a86c2",
+          "citation_label": "00_overview.md / chunk 5",
+          "quote_display_text": "## 四、货币与购买力\n### 4.1 PKR走势\n- PKR（巴基斯坦卢比）过去数年经历大幅贬值，进口成本持续以美元计价，导致终端零售价持续上涨。\n- 传音内部-月成本涨约10美元，H1累计压力显著（6月128GB涨幅>20美元/套）。\n### 4.2 典型工资水位与消费能力\n- Camon 50复盘数据：购机用户月收入集中在**50K-150K PKR**（约180-540美元），其中白领、小老板占主力。\n- 18-25岁学生/年轻职场人购机预算通常偏低，70K-90K PKR已是其支付上限。\n### 4.3 入门价位卡在20-30K PKR的逻辑\n| 因素 | 说明 |\n|------|------|\n| 工薪下限 | 最低工资约25,000-30,000 PKR/月，20-30K为1个月工资以内 |\n| 功能门槛 | 20K以下智能机网络体验差，智能机渗透的最低实用门槛约在此区间 |\n| 竞争密度 | Infinix..."
+        },
+        {
+          "market_id": "MKT_b334e223",
+          "citation_label": "01_brands.md / chunk 4",
+          "quote_display_text": "## 三、TECNO（本品）\n### 基本数据\n- **5月进口量**：88,558台 | **份额**：10.2% | **环比**：**-61.7%**\n- 暴跌原因未明确核实（文件标注为\"待核实\"）：可能为清关延迟、DRP下调、产品迭代空窗\n### 主力价位段\n- 底部：20-30K（Spark Go 3）\n- 腰部：40-60K（Spark 50系列，Spark 40 Pro）\n- 中高端：80K+（Camon 50系列）\n### 主打机型\n| 机型 | 价位 | 5月状态 |\n|------|------|---------|\n| Spark Go 3 | 20-30K | 底部主力，4+64/4+128，月初涨1-1.5K |\n| Spark 50 | 40-50K | 5月主力机型，日均激活约1,466台（Tecno W3最强拉力），DOS 24天 |\n| Spark 40 Pro | 55-65K | 腰部；6..."
+        },
+        {
+          "market_id": "MKT_2171b774",
+          "citation_label": "02_psi_pricing.md / chunk 4",
+          "quote_display_text": "## 三、主力SKU PSI 数据\n### 3.1 Infinix 重点机型激活状态（5月W3周报口径）\n| 机型 | 5月W3日均激活 | 月度目标 | 缺口/状态 |\n|------|-------------|---------|----------|\n| **Note 60 Pro** | 506-561台 | 1,127台 | **缺口-621台/天**，涨价后腰斩 |\n| **Note Edge** | 417-472台 | 1,133台 | **缺口-716台/天**，下滑趋势 |\n| Camon 50 Pro（Tecno） | 243-268台 | — | 涨价后流速放缓 |\n| **Spark 50（Tecno）** | **约1,466台** | 800台 | **超目标**，DOS 24天 |\n| **Smart 20** | **约1,000台（峰值）** | — | 5/20上市，高配低价预期强 |..."
+        }
+      ]
+    },
+    {
+      "dimension": "currency_inflation",
+      "reason": "Phone retail prices are affected by PKR depreciation and import-cost pressure.",
+      "market_refs": [
+        {
+          "market_id": "MKT_381a86c2",
+          "citation_label": "00_overview.md / chunk 5",
+          "quote_display_text": "## 四、货币与购买力\n### 4.1 PKR走势\n- PKR（巴基斯坦卢比）过去数年经历大幅贬值，进口成本持续以美元计价，导致终端零售价持续上涨。\n- 传音内部-月成本涨约10美元，H1累计压力显著（6月128GB涨幅>20美元/套）。\n### 4.2 典型工资水位与消费能力\n- Camon 50复盘数据：购机用户月收入集中在**50K-150K PKR**（约180-540美元），其中白领、小老板占主力。\n- 18-25岁学生/年轻职场人购机预算通常偏低，70K-90K PKR已是其支付上限。\n### 4.3 入门价位卡在20-30K PKR的逻辑\n| 因素 | 说明 |\n|------|------|\n| 工薪下限 | 最低工资约25,000-30,000 PKR/月，20-30K为1个月工资以内 |\n| 功能门槛 | 20K以下智能机网络体验差，智能机渗透的最低实用门槛约在此区间 |\n| 竞争密度 | Infinix..."
+        },
+        {
+          "market_id": "MKT_b334e223",
+          "citation_label": "01_brands.md / chunk 4",
+          "quote_display_text": "## 三、TECNO（本品）\n### 基本数据\n- **5月进口量**：88,558台 | **份额**：10.2% | **环比**：**-61.7%**\n- 暴跌原因未明确核实（文件标注为\"待核实\"）：可能为清关延迟、DRP下调、产品迭代空窗\n### 主力价位段\n- 底部：20-30K（Spark Go 3）\n- 腰部：40-60K（Spark 50系列，Spark 40 Pro）\n- 中高端：80K+（Camon 50系列）\n### 主打机型\n| 机型 | 价位 | 5月状态 |\n|------|------|---------|\n| Spark Go 3 | 20-30K | 底部主力，4+64/4+128，月初涨1-1.5K |\n| Spark 50 | 40-50K | 5月主力机型，日均激活约1,466台（Tecno W3最强拉力），DOS 24天 |\n| Spark 40 Pro | 55-65K | 腰部；6..."
+        },
+        {
+          "market_id": "MKT_194b29b5",
+          "citation_label": "01_brands.md / chunk 6",
+          "quote_display_text": "## 五、SAMSUNG（三星）\n### 基本数据\n- **5月进口量**：114,556台 | **份额**：13.1% | **环比**：-19.5%\n- 与大盘降幅基本持平，份额第二\n### 主力价位段\n- 全价位段覆盖，从20K（A05）到旗舰（S26系列）\n### 主打机型与定价\n| 机型 | 配置 | RRP | 成交价/备注 |\n|------|------|-----|------------|\n| A05 | 4+128 | 29,999 | 底部主力 |\n| A06 | 4+64 / 4+128 / 6+128 | 24-36K | 底部主力，月均激活8-12万台（历史数据） |\n| **A07** | **4+128** | **42,500** | **RRP，实际成交约40K**；日销约800台，是HOT 70核心对标 |\n| **A07** | **6+128** | — | 腰部版 |\n| **A..."
+        }
+      ]
+    },
+    {
+      "dimension": "regulation",
+      "reason": "PTA/SKD/FBR shape phone availability, legality, and retail pricing.",
+      "market_refs": [
+        {
+          "market_id": "MKT_aa13fd09",
+          "citation_label": "00_overview.md / chunk 3",
+          "quote_display_text": "## 二、政策环境\n### 2.1 SKD（Semi-Knocked Down）本地组装制度\n- 巴基斯坦**强制要求手机以SKD条件进口**，本地组装比例已占主流（文件标题即\"SMART PHONES IN SKD CONDITIONS\"）。\n- SKD政策的核心意义：进口的是零部件套件，在本地完成最终组装，规避整机进口的高关税，同时符合本地制造的合规要求。\n- **本地组装占比约85%**（任务要求说明），是市场结构的基础。\n### 2.2 PTA注册制度\n- 所有在巴基斯坦销售/使用的手机须通过**PTA（Pakistan Telecommunication Authority）注册**，否则无法接入本地网络。\n- 进口、销售链路均须符合PTA合规要求，是进入门槛之一。\n### 2.3 FBR关税\n- FBR（Federal Board of Revenue，联邦税收局）负责手机进口关税征收。\n- 成本涨价压力部分来源于..."
+        },
+        {
+          "market_id": "MKT_c916932b",
+          "citation_label": "00_overview.md / chunk 1",
+          "quote_display_text": "# 巴基斯坦手机市场 — 基本认知概览\n来源：《巴基斯坦5月进口数据分析报告》、《Infinix/Tecno 6月运营策略》、《巴基斯坦市场周报（2026.5.25-5.31）》、《SMART PHONES IN SKD CONDITIONS.pdf》\n---"
+        },
+        {
+          "market_id": "MKT_6dee78bc",
+          "citation_label": "00_overview.md / chunk 2",
+          "quote_display_text": "## 一、市场基本盘\n| 指标 | 数据/描述 | 备注 |\n|------|-----------|------|\n| 月度总进口量（3月） | 117.8万台 | 海关进口口径（SKD） |\n| 月度总进口量（4月） | 110.7万台 | 环比-6.1% |\n| 月度总进口量（5月） | 87.2万台 | 环比-21.2%，连续3个月下滑 |\n| 传音系月激活大盘份额 | ~37%（激活口径），33%（进口口径） | 目标40%，存在7%GAP |\n| 日激活总大盘 | ~26,000-27,000台 | 5月W3节庆期低位运行 |\n| 税后利润（截至5月） | 1.85亿元，达全年目标68% | 含Infinix 1.24亿、Tecno 0.63亿 |\n> **大盘特征**：南亚传统淡季叠加多轮涨价消化期，5-6月为相对低谷，节后有小幅反弹预期，但成本压力与消费降级趋势并行。\n---"
+        }
+      ]
+    },
+    {
+      "dimension": "seasonality",
+      "reason": "Eid and school/work cycles can affect buying timing.",
+      "market_refs": [
+        {
+          "market_id": "MKT_124a87ae",
+          "citation_label": "00_overview.md / chunk 4",
+          "quote_display_text": "## 三、季节性规律\n| 时间节点 | 市场特征 |\n|---------|---------|\n| **宰牲节（Eid al-Adha）** | 5月底-6月初（2026年约5.27-6.1），全国市场停摆，客流极度萎缩，终端成交几近停滞 |\n| **Eid前预热期** | MD（市场经销商）开始囤货应对涨价，但节日期间实际消化节奏显著放缓 |\n| **Eid后反弹窗口** | 宰牲节结束后大盘有小幅回升预期，是清尾（如Note Edge）和新品推量的关键窗口 |\n| **H1淡季（4-6月）** | 传统南亚淡季，进口量走低，消费者观望情绪重；叠加涨价消化期 |\n| **H2旺季（9-12月）** | 两个Eid假期结束后，开学季+年底消费拉动，通常是全年销量高点 |\n> **关键规律**：-年两个Eid（Eid al-Fitr开斋节≈3-4月、Eid al-Adha宰牲节≈5-6月）前后均有一波备货+促销窗口，之后进入消..."
+        },
+        {
+          "market_id": "MKT_c2d47c99",
+          "citation_label": "02_psi_pricing.md / chunk 5",
+          "quote_display_text": "## 四、价格GAP（XB/TB对比）\n### 4.1 传音内部毛利率状况\n| 时间段 | TB（Tecno品牌）GAP | XB（Infinix品牌）GAP |\n|--------|-------------------|---------------------|\n| 6月涨价后 | vs预算毛利率 **-1%** | vs预算毛利率 **-2.8%** |\n| 7-8月测算 | **-5.5%** | 基本持平 |\n> **含义**：Tecno 6月涨价后仍与预算目标差1%，Infinix差2.8%；7-8月底部成本涨幅超30%，压力急剧上升。\n### 4.2 成本涨幅趋势\n| 时间段 | 成本涨幅 | 特别说明 |\n|--------|---------|---------|\n| H1月均 | 约+10美元/套 | 各月逐月上涨 |\n| 6月128GB | **>20美元/套** | 6月4+128/6+128/8+1..."
+        },
+        {
+          "market_id": "MKT_aa13fd09",
+          "citation_label": "00_overview.md / chunk 3",
+          "quote_display_text": "## 二、政策环境\n### 2.1 SKD（Semi-Knocked Down）本地组装制度\n- 巴基斯坦**强制要求手机以SKD条件进口**，本地组装比例已占主流（文件标题即\"SMART PHONES IN SKD CONDITIONS\"）。\n- SKD政策的核心意义：进口的是零部件套件，在本地完成最终组装，规避整机进口的高关税，同时符合本地制造的合规要求。\n- **本地组装占比约85%**（任务要求说明），是市场结构的基础。\n### 2.2 PTA注册制度\n- 所有在巴基斯坦销售/使用的手机须通过**PTA（Pakistan Telecommunication Authority）注册**，否则无法接入本地网络。\n- 进口、销售链路均须符合PTA合规要求，是进入门槛之一。\n### 2.3 FBR关税\n- FBR（Federal Board of Revenue，联邦税收局）负责手机进口关税征收。\n- 成本涨价压力部分来源于..."
+        }
+      ]
+    },
+    {
+      "dimension": "channel_reality",
+      "reason": "Trust sources and buying channels influence final decisions.",
+      "market_refs": [
+        {
+          "market_id": "MKT_a985e655",
+          "citation_label": "03_channels_users.md / chunk 2",
+          "quote_display_text": "## 一、渠道结构总览\n### 1.1 主要渠道类型\n| 渠道类型 | 描述 | 特点 |\n|---------|------|------|\n| **Open Market（开放市场）** | 全国分散的经销商/批发市场 | 覆盖最广，价格灵活，白牌/串货风险高 |\n| **KA（关键账户）** | 大型连锁零售商 | 集中在城市核心商圈，品牌展示度高 |\n| **DST分仓** | 区域分销体系（District Sales Team） | 传音核心渠道管理单元，按大区运营 |\n| **电商** | TikTok Shop / 线上平台 | 渗透率低，但增长中；主要影响认知唤醒 |\n| **MD（Market Distributor/经销商）** | 区域总经销商 | 库存和资金的核心承接节点 |\n### 1.2 DST大区划分（传音内部运营单元）\n- **South-1（S1/GTR区）**：核心销量区，绝对主力，Cam..."
+        }
+      ]
+    },
+    {
+      "dimension": "brand_market_context",
+      "reason": "The resident mentioned or uses brands that compete in Pakistan.",
+      "market_refs": [
+        {
+          "market_id": "MKT_2171b774",
+          "citation_label": "02_psi_pricing.md / chunk 4",
+          "quote_display_text": "## 三、主力SKU PSI 数据\n### 3.1 Infinix 重点机型激活状态（5月W3周报口径）\n| 机型 | 5月W3日均激活 | 月度目标 | 缺口/状态 |\n|------|-------------|---------|----------|\n| **Note 60 Pro** | 506-561台 | 1,127台 | **缺口-621台/天**，涨价后腰斩 |\n| **Note Edge** | 417-472台 | 1,133台 | **缺口-716台/天**，下滑趋势 |\n| Camon 50 Pro（Tecno） | 243-268台 | — | 涨价后流速放缓 |\n| **Spark 50（Tecno）** | **约1,466台** | 800台 | **超目标**，DOS 24天 |\n| **Smart 20** | **约1,000台（峰值）** | — | 5/20上市，高配低价预期强 |..."
+        },
+        {
+          "market_id": "MKT_57ae0314",
+          "citation_label": "04_recent_dynamics.md / chunk 7",
+          "quote_display_text": "## 五、Camon 50 / HOT 70 复盘要点\n### 5.1 Camon 50 复盘关键Delta\n| 维度 | Delta | 业务含义 |\n|------|-------|---------|\n| 预售超预期 | +108%（预售目标4000，实取4333台） | 预售礼品（高价值手表）精准切中务实男性 |\n| 预售后断崖 | Camon 50 Pro从峰值1022台→预售后370台 | 礼品降级/竞品拦截/涨价击穿预算 |\n| 5月1日涨价后 | Camon 50 Pro: 370→100台；Camon 50: 277→100台 | 涨价越过核心用户（商贩/白领70K-90K PKR）心理防线 |\n| 目标用户错位 | 设计目标18-28岁社交年轻人，实际购机是26-35岁务实男性 | 营销投放ROI严重错配（TikTok打年轻人，Facebook买单的是中年人） |\n| 产品弱点被放大 | 21.9%用户不满..."
+        },
+        {
+          "market_id": "MKT_b334e223",
+          "citation_label": "01_brands.md / chunk 4",
+          "quote_display_text": "## 三、TECNO（本品）\n### 基本数据\n- **5月进口量**：88,558台 | **份额**：10.2% | **环比**：**-61.7%**\n- 暴跌原因未明确核实（文件标注为\"待核实\"）：可能为清关延迟、DRP下调、产品迭代空窗\n### 主力价位段\n- 底部：20-30K（Spark Go 3）\n- 腰部：40-60K（Spark 50系列，Spark 40 Pro）\n- 中高端：80K+（Camon 50系列）\n### 主打机型\n| 机型 | 价位 | 5月状态 |\n|------|------|---------|\n| Spark Go 3 | 20-30K | 底部主力，4+64/4+128，月初涨1-1.5K |\n| Spark 50 | 40-50K | 5月主力机型，日均激活约1,466台（Tecno W3最强拉力），DOS 24天 |\n| Spark 40 Pro | 55-65K | 腰部；6..."
+        }
+      ]
+    },
+    {
+      "dimension": "youth_life_pressure",
+      "reason": "Student, young professional, family, and career goals shape phone value judgment.",
+      "market_refs": []
+    },
+    {
+      "dimension": "usage_environment",
+      "reason": "Daily usage scenarios shape which phone features matter.",
+      "market_refs": [
+        {
+          "market_id": "MKT_c9462c72",
+          "citation_label": "03_channels_users.md / chunk 3",
+          "quote_display_text": "## 二、用户画像\n### 2.1 Camon 50 系列用户（经快反问卷+IDI深访核实）\n**核心用户画像（首销周，Meta+快反问卷数据）**\n| 维度 | Camon 50 Pro | Camon 50 |\n|------|-------------|---------|\n| 性别 | 男性85%，女性15% | 男性为主 |\n| 年龄 | 26-35岁占50.5%，18-25岁占33.7%，平均28.3岁 | 类似，略偏年轻 |\n| 职业构成 | 白领19%、商贩/蓝领17%、小老板16%、学生6.6% | 类似，更多学生和年轻职场人 |\n| 月收入 | 50K-150K PKR | — |\n| 购机预算 | **70K-90K PKR** | 偏中端 |\n| 机型来源 | Tecno 34%、Infinix 18%、Vivo 17%、三星 8% | Tecno 49%、Infinix 18%、Vivo 20%、三星..."
+        },
+        {
+          "market_id": "MKT_57ae0314",
+          "citation_label": "04_recent_dynamics.md / chunk 7",
+          "quote_display_text": "## 五、Camon 50 / HOT 70 复盘要点\n### 5.1 Camon 50 复盘关键Delta\n| 维度 | Delta | 业务含义 |\n|------|-------|---------|\n| 预售超预期 | +108%（预售目标4000，实取4333台） | 预售礼品（高价值手表）精准切中务实男性 |\n| 预售后断崖 | Camon 50 Pro从峰值1022台→预售后370台 | 礼品降级/竞品拦截/涨价击穿预算 |\n| 5月1日涨价后 | Camon 50 Pro: 370→100台；Camon 50: 277→100台 | 涨价越过核心用户（商贩/白领70K-90K PKR）心理防线 |\n| 目标用户错位 | 设计目标18-28岁社交年轻人，实际购机是26-35岁务实男性 | 营销投放ROI严重错配（TikTok打年轻人，Facebook买单的是中年人） |\n| 产品弱点被放大 | 21.9%用户不满..."
+        },
+        {
+          "market_id": "MKT_b334e223",
+          "citation_label": "01_brands.md / chunk 4",
+          "quote_display_text": "## 三、TECNO（本品）\n### 基本数据\n- **5月进口量**：88,558台 | **份额**：10.2% | **环比**：**-61.7%**\n- 暴跌原因未明确核实（文件标注为\"待核实\"）：可能为清关延迟、DRP下调、产品迭代空窗\n### 主力价位段\n- 底部：20-30K（Spark Go 3）\n- 腰部：40-60K（Spark 50系列，Spark 40 Pro）\n- 中高端：80K+（Camon 50系列）\n### 主打机型\n| 机型 | 价位 | 5月状态 |\n|------|------|---------|\n| Spark Go 3 | 20-30K | 底部主力，4+64/4+128，月初涨1-1.5K |\n| Spark 50 | 40-50K | 5月主力机型，日均激活约1,466台（Tecno W3最强拉力），DOS 24天 |\n| Spark 40 Pro | 55-65K | 腰部；6..."
+        }
+      ]
+    }
+  ],
+  "evidence_boundary": {
+    "direct_interview_evidence_ids": [
+      "IDI_AHMAD_BUTT_HOT_60__0001",
+      "IDI_AHMAD_BUTT_HOT_60__0002",
+      "IDI_AHMAD_BUTT_HOT_60__0003",
+      "IDI_AHMAD_BUTT_HOT_60__0004",
+      "IDI_AHMAD_BUTT_HOT_60__0005",
+      "IDI_AHMAD_BUTT_HOT_60__0006",
+      "IDI_AHMAD_BUTT_HOT_60__0007",
+      "IDI_AHMAD_BUTT_HOT_60__0008",
+      "IDI_AHMAD_BUTT_HOT_60__0009",
+      "IDI_AHMAD_BUTT_HOT_60__0010",
+      "IDI_AHMAD_BUTT_HOT_60__0011",
+      "IDI_AHMAD_BUTT_HOT_60__0012",
+      "IDI_AHMAD_BUTT_HOT_60__0013",
+      "IDI_AHMAD_BUTT_HOT_60__0014",
+      "IDI_AHMAD_BUTT_HOT_60__0017",
+      "IDI_AHMAD_BUTT_HOT_60__0026",
+      "IDI_AHMAD_BUTT_HOT_60__0027",
+      "IDI_AHMAD_BUTT_HOT_60__0028",
+      "IDI_AHMAD_BUTT_HOT_60__0030",
+      "IDI_AHMAD_BUTT_HOT_60__0031",
+      "IDI_AHMAD_BUTT_HOT_60__0033",
+      "IDI_AHMAD_BUTT_HOT_60__0034",
+      "IDI_AHMAD_BUTT_HOT_60__0067"
+    ],
+    "strong_evidence_ids": [
+      "IDI_AHMAD_BUTT_HOT_60__0002",
+      "IDI_AHMAD_BUTT_HOT_60__0003",
+      "IDI_AHMAD_BUTT_HOT_60__0004",
+      "IDI_AHMAD_BUTT_HOT_60__0005",
+      "IDI_AHMAD_BUTT_HOT_60__0006",
+      "IDI_AHMAD_BUTT_HOT_60__0007",
+      "IDI_AHMAD_BUTT_HOT_60__0008",
+      "IDI_AHMAD_BUTT_HOT_60__0009",
+      "IDI_AHMAD_BUTT_HOT_60__0011",
+      "IDI_AHMAD_BUTT_HOT_60__0012",
+      "IDI_AHMAD_BUTT_HOT_60__0013",
+      "IDI_AHMAD_BUTT_HOT_60__0014",
+      "IDI_AHMAD_BUTT_HOT_60__0017",
+      "IDI_AHMAD_BUTT_HOT_60__0026",
+      "IDI_AHMAD_BUTT_HOT_60__0027",
+      "IDI_AHMAD_BUTT_HOT_60__0028",
+      "IDI_AHMAD_BUTT_HOT_60__0031",
+      "IDI_AHMAD_BUTT_HOT_60__0034"
+    ],
+    "inference_rule": "Use Pakistan context as living conditions and decision pressure; never invent personal experiences not found in interview evidence."
+  },
+  "representative_quotes": [
+    {
+      "evidence_id": "IDI_AHMAD_BUTT_HOT_60__0017",
+      "module": "daily life",
+      "quote": "My previous phone started to lag and it was not a good for gaming due to low fps. \nI purchased this phone from hall road, Lahore, Pakistan\nI have decided to buy this phone before going to buy this phone, because my friend already has the phone.\nOn shop I compared processor and battery of this phone with some model of Tecno (cannot recall model), but I like...",
+      "citation_label": "Ahmad Butt\nHOT 60 Pro / daily life / Row 22"
+    },
+    {
+      "evidence_id": "IDI_AHMAD_BUTT_HOT_60__0034",
+      "module": "ideal medium",
+      "quote": "I do not like color wise this phone, but I like design of back of phone. \nDisplay is smooth, has good Hertz. \nmobile it self is balance as per hand grip. \nDesign is good but color is not good.\nCamera is good. \nI like phone body colors of 60 pro. Titanium and White are my favorite color.\nIf it will be blue?\nBlue will look good.\nCamera angle:\nCamera angle is...",
+      "citation_label": "Ahmad Butt\nHOT 60 Pro / ideal medium / Row 42"
+    },
+    {
+      "evidence_id": "IDI_AHMAD_BUTT_HOT_60__0026",
+      "module": "daily life",
+      "quote": "1- Whatsapp & Insta.\nFor calling I mostly use sim network.\nMy friend and mobile shopkeeper told me that the phone of Infinx and Tecno has feature of sim network call recording, while other brands does not. \nI use calling the most. I have no problem regarding calling in this phone.\n2- Entertainment related app in use: mostly Instal and Tiktok\n3- Study relate...",
+      "citation_label": "Ahmad Butt\nHOT 60 Pro / daily life / Row 31"
+    },
+    {
+      "evidence_id": "IDI_AHMAD_BUTT_HOT_60__0007",
+      "module": "daily life",
+      "quote": "I like to sit with my friends and family. I like rural areas and life style over there, routine of life is so relaxed, in cities everyone is budy, my mother's brother live in a village, about two days back, I was there and I love to spend my time over his place. He has gathering, free time and cattles. I like the environment.\nIf you talk about my social med...",
+      "citation_label": "Ahmad Butt\nHOT 60 Pro / daily life / Row 11"
+    },
+    {
+      "evidence_id": "IDI_AHMAD_BUTT_HOT_60__0014",
+      "module": "purchase journey",
+      "quote": "I have to phones. iPhone and hot60.\nI have 12 pro. I purchase non PTA iphone because of camera and to play game PubG. Now my phone is PTA approved.\nI need two phones because I forgot to charge phone and Infinix Hot 60 Progave me good battery timing.\nInfinix Note 30 was my previous phone, I purchase the phone for 30K PKR. I would rate the phone as 6 out of 1...",
+      "citation_label": "Ahmad Butt\nHOT 60 Pro / purchase journey / Row 19"
+    },
+    {
+      "evidence_id": "IDI_AHMAD_BUTT_HOT_60__0011",
+      "module": "daily life",
+      "quote": "I have 2 groups of friends. 1 is my solo friend living in my neighborhood. And one group is consist of 4-5 boys, those are my school friends. we met 2-3 times a week. and there is friend I met him on daily basis. \nWhy to keep them seperate: I never thought about it.\nI group we mostly play card and sometimes we go to dinner and swimming.\nWith my solo friend,...",
+      "citation_label": "Ahmad Butt\nHOT 60 Pro / daily life / Row 15"
+    }
+  ],
+  "evidence_coverage": {
+    "life_stage": true,
+    "occupation_or_role": true,
+    "city_or_area": true,
+    "family_context": true,
+    "future_goal": true,
+    "daily_routine": true,
+    "phone_usage_scenario": true,
+    "brand_attitude": true,
+    "price_sensitivity": true
+  }
+}

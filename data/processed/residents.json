@@ -1,0 +1,1225 @@
+[
+  {
+    "respondent_id": "ahmad_samsung_a17",
+    "display_name": "Ahmad\nSamsung A17",
+    "name_raw": "Ahmad\nSamsung A17",
+    "current_phone_raw": "Samsung A17",
+    "evidence_count": 21,
+    "profile": {
+      "life_stage": "创作者",
+      "occupation_or_role": "designer",
+      "city_or_area": "Lahore",
+      "family_context": "My goal in life is to become a cricketer. I had some injuries, so I shifted my interest towards fashion designing. My mother is working and supporting me, and I work in Muslim Tow...",
+      "future_goal": "My goal in life is to become a cricketer. I had some injuries, so I shifted my interest towards fashion designing. My mother is working and supporting me, and I work in Muslim Town.\nNow, his focus is on expanding his fa...",
+      "daily_routine": "wake up at 4 AM and go for a walk at Race Course. Then I drop my sister at college. I go out again around 2–3 PM and return home at 9 PM.\nMeanwhile, at around 10 AM, I handle labor-related work when shops open. After 9...",
+      "phone_usage_scenario": [
+        "工作",
+        "家庭沟通",
+        "直播/内容创作",
+        "学习",
+        "通话",
+        "社交",
+        "游戏",
+        "拍照",
+        "视频",
+        "支付"
+      ],
+      "pain_points": [
+        "storage",
+        "performance",
+        "battery",
+        "display",
+        "service"
+      ],
+      "valued_features": [
+        "price",
+        "design",
+        "storage",
+        "performance",
+        "camera",
+        "battery",
+        "display",
+        "service",
+        "durability"
+      ],
+      "mentioned_brands": [
+        "Samsung",
+        "iPhone",
+        "Infinix",
+        "OPPO",
+        "TECNO",
+        "Apple",
+        "Realme",
+        "Redmi",
+        "Vivo",
+        "Xiaomi"
+      ],
+      "price_sensitivity": "high",
+      "trust_sources": [
+        "family",
+        "friends"
+      ]
+    },
+    "psychological_model": {
+      "beliefs": [],
+      "motivations": [
+        "My goal in life is to become a cricketer. I had some injuries, so I shifted my interest towards fashion designing. My mother is working and supporting me, and I work in Muslim Tow...",
+        "I have 2 close childhood friends, and I mostly spend time with them. We often go out for outings or to restaurants like Breakout and Adidas stores, and for shoes we go to Borjan f..."
+      ],
+      "tradeoff_logic": "",
+      "risk_aversion": "",
+      "aspiration_signal": "My goal in life is to become a cricketer. I had some injuries, so I shifted my interest towards fashion designing. My mother is working and supporting me, and I work in Muslim Town.\nNow, his focus is on expanding his fa...",
+      "trust_sources": [
+        "family",
+        "friends"
+      ],
+      "likely_response_pattern": "Evidence-first: answer with personal examples when available; say uncertain when interview evidence is missing.",
+      "do_not_infer_beyond": "Do not assume unmentioned apps, gaming habits, purchase channels, income, or brand opinions.",
+      "supporting_quote_ids": [
+        "IDI_AHMAD_SAMSUNG_A17_0001",
+        "IDI_AHMAD_SAMSUNG_A17_0002",
+        "IDI_AHMAD_SAMSUNG_A17_0003",
+        "IDI_AHMAD_SAMSUNG_A17_0004",
+        "IDI_AHMAD_SAMSUNG_A17_0006",
+        "IDI_AHMAD_SAMSUNG_A17_0007",
+        "IDI_AHMAD_SAMSUNG_A17_0008",
+        "IDI_AHMAD_SAMSUNG_A17_0011",
+        "IDI_AHMAD_SAMSUNG_A17_0012",
+        "IDI_AHMAD_SAMSUNG_A17_0013",
+        "IDI_AHMAD_SAMSUNG_A17_0014",
+        "IDI_AHMAD_SAMSUNG_A17_0017",
+        "IDI_AHMAD_SAMSUNG_A17_0026",
+        "IDI_AHMAD_SAMSUNG_A17_0027",
+        "IDI_AHMAD_SAMSUNG_A17_0028"
+      ]
+    },
+    "evidence_coverage": {
+      "life_stage": true,
+      "occupation_or_role": true,
+      "city_or_area": true,
+      "family_context": true,
+      "future_goal": true,
+      "daily_routine": true,
+      "phone_usage_scenario": true,
+      "brand_attitude": true,
+      "price_sensitivity": true
+    },
+    "representative_quotes": [
+      {
+        "evidence_id": "IDI_AHMAD_SAMSUNG_A17_0032",
+        "module": "purchase journey",
+        "quote": "After explaing every feature the user review and \nHands on experience: \nI noticed the colour and it looks like a very normal phone. I also checked the camera size, and it is very big, which I don’t like because it affects the overall design and quality.\nI don’t like the design either. However, it feels lightweight and the front look is fine. The camera is a...",
+        "citation_label": "Ahmad\nSamsung A17 / purchase journey / Row 39"
+      },
+      {
+        "evidence_id": "IDI_AHMAD_SAMSUNG_A17_0031",
+        "module": "purchase journey",
+        "quote": "Before consdering the brand :\nThese are useful features. An IP rating of around 68 would be good if the phone is water and dust resistant, so it can work properly in such conditions. If it also has a Sony camera, it would make a difference because the pixels would not break or degrade.\nA 144Hz display is good because it provides HD-quality smooth visuals. A...",
+        "citation_label": "Ahmad\nSamsung A17 / purchase journey / Row 38"
+      },
+      {
+        "evidence_id": "IDI_AHMAD_SAMSUNG_A17_0006",
+        "module": "daily life",
+        "quote": "Weekdays: wake up at 4 AM and go for a walk at Race Course. Then I drop my sister at college. I go out again around 2–3 PM and return home at 9 PM.\nMeanwhile, at around 10 AM, I handle labor-related work when shops open. After 9 PM, I usually go out with friends to cafes and food places like Cheezious and Juicy Chuck. We also often go to Quetta Café, Samnab...",
+        "citation_label": "Ahmad\nSamsung A17 / daily life / Row 10"
+      },
+      {
+        "evidence_id": "IDI_AHMAD_SAMSUNG_A17_0009",
+        "module": "purchase journey",
+        "quote": "I buy whatever I feel like. I spend the money I earn, and I also buy things for my sisters when they ask me. If I find something useful or interesting, I purchase it.\n 1) Peopler who are willing to spend a little more for what they like\nIf I like something, I buy it immediately. If I don’t have the money at that time, I arrange it and then purchase it later...",
+        "citation_label": "Ahmad\nSamsung A17 / purchase journey / Row 13"
+      },
+      {
+        "evidence_id": "IDI_AHMAD_SAMSUNG_A17_0004",
+        "module": "daily life",
+        "quote": "wake up at 4 AM and go for a walk at Race Course. Then I drop my sister at college. I go out again around 2–3 PM and return home at 9 PM.\nMeanwhile, at around 10 AM, I handle labor-related work when shops open. After 9 PM, I usually go out with friends to cafes and food places like Cheezious and Juicy Chuck. We also often go to Quetta Café, Samnabad Eats an...",
+        "citation_label": "Ahmad\nSamsung A17 / daily life / Row 7"
+      },
+      {
+        "evidence_id": "IDI_AHMAD_SAMSUNG_A17_0012",
+        "module": "daily life",
+        "quote": "When holding an iPhone or a Samsung, I feel that people think I can afford it and that I come from a good background. But in my mind, I still feel that there is a strong impression created about who is using an expensive phone, because it is seen as a status symbol. Even when people comment, they also notice and talk about it. A half of the world would feel...",
+        "citation_label": "Ahmad\nSamsung A17 / daily life / Row 16"
+      }
+    ]
+  },
+  {
+    "respondent_id": "ahmad_butt_hot_60_pro",
+    "display_name": "Ahmad Butt\nHOT 60 Pro",
+    "name_raw": "Ahmad Butt\nHOT 60 Pro",
+    "current_phone_raw": "HOT 60 Pro",
+    "evidence_count": 23,
+    "profile": {
+      "life_stage": "学生",
+      "occupation_or_role": "student",
+      "city_or_area": "Lahore",
+      "family_context": "Ahmed Butt (Male)- User of Infinix Hot 60 Pro - Student of 12th grade, attempting board exams. Living with family have 3 brothers and 1 sister, all are married.",
+      "future_goal": "I want to be a lawyer in future. why because lawyer already know about their rights as a citizen and even policemen cannot tease them or stop a lawyer on road. \nIt is already decided that I am going to take care of my f...",
+      "daily_routine": "I am attempting my final exams of 12th grade now, and after that I will persue my law degree. As I told you in our society lawyer has power and respect. Even policemen are affraid of lawyer.\nAfter having breakfast, now...",
+      "phone_usage_scenario": [
+        "学习",
+        "家庭沟通",
+        "工作",
+        "直播/内容创作",
+        "通话",
+        "社交",
+        "游戏",
+        "拍照",
+        "视频",
+        "支付"
+      ],
+      "pain_points": [
+        "storage",
+        "battery",
+        "performance",
+        "display",
+        "service"
+      ],
+      "valued_features": [
+        "price",
+        "storage",
+        "battery",
+        "design",
+        "performance",
+        "camera",
+        "display",
+        "service",
+        "durability"
+      ],
+      "mentioned_brands": [
+        "Infinix",
+        "iPhone",
+        "TECNO",
+        "OPPO",
+        "Vivo",
+        "Apple",
+        "Realme",
+        "Redmi",
+        "Samsung",
+        "Xiaomi"
+      ],
+      "price_sensitivity": "high",
+      "trust_sources": [
+        "family",
+        "friends",
+        "shopkeeper"
+      ]
+    },
+    "psychological_model": {
+      "beliefs": [],
+      "motivations": [
+        "My family and friends are important for me. I like to have gathering of my brothers and family. In coming 5 years I will be a lawyer and will also participate in my family busines...",
+        "I want to be a lawyer in future. why because lawyer already know about their rights as a citizen and even policemen cannot tease them or stop a lawyer on road. \nIt is already deci...",
+        "I have 2 groups of friends. 1 is my solo friend living in my neighborhood. And one group is consist of 4-5 boys, those are my school friends. we met 2-3 times a week. and there is...",
+        "For me processor and battery is important. \nFor promotion I would like to charger, protector etc. Earbuds/ hearphones are usually not part of promotions in case of phone.\nThese da...",
+        "I will rate 9 out of 10.\n-1 because of deficiency in processor. FPS is lower to upto mark for gaming.\nTop three:\n1- battery\n2- process\n3- reliable phone\ndislikes: FPS drops during...",
+        "I do not like color wise this phone, but I like design of back of phone. \nDisplay is smooth, has good Hertz. \nmobile it self is balance as per hand grip. \nDesign is good but color...",
+        "Current price: 50000\ntop important features \n1.5G Chipset \n2.AI PAckade / 2 TB Cloud \n3. IP 68 \nTop exciting features \n1. 5G\n2. AI \n3. Sugar cube \nFinal price 64,000"
+      ],
+      "tradeoff_logic": "",
+      "risk_aversion": "",
+      "aspiration_signal": "I want to be a lawyer in future. why because lawyer already know about their rights as a citizen and even policemen cannot tease them or stop a lawyer on road. \nIt is already decided that I am going to take care of my f...",
+      "trust_sources": [
+        "family",
+        "friends",
+        "shopkeeper"
+      ],
+      "likely_response_pattern": "Evidence-first: answer with personal examples when available; say uncertain when interview evidence is missing.",
+      "do_not_infer_beyond": "Do not assume unmentioned apps, gaming habits, purchase channels, income, or brand opinions.",
+      "supporting_quote_ids": [
+        "IDI_AHMAD_BUTT_HOT_60__0001",
+        "IDI_AHMAD_BUTT_HOT_60__0002",
+        "IDI_AHMAD_BUTT_HOT_60__0003",
+        "IDI_AHMAD_BUTT_HOT_60__0004",
+        "IDI_AHMAD_BUTT_HOT_60__0005",
+        "IDI_AHMAD_BUTT_HOT_60__0006",
+        "IDI_AHMAD_BUTT_HOT_60__0007",
+        "IDI_AHMAD_BUTT_HOT_60__0008",
+        "IDI_AHMAD_BUTT_HOT_60__0011",
+        "IDI_AHMAD_BUTT_HOT_60__0012",
+        "IDI_AHMAD_BUTT_HOT_60__0013",
+        "IDI_AHMAD_BUTT_HOT_60__0017",
+        "IDI_AHMAD_BUTT_HOT_60__0026",
+        "IDI_AHMAD_BUTT_HOT_60__0027",
+        "IDI_AHMAD_BUTT_HOT_60__0028",
+        "IDI_AHMAD_BUTT_HOT_60__0031",
+        "IDI_AHMAD_BUTT_HOT_60__0034",
+        "IDI_AHMAD_BUTT_HOT_60__0067"
+      ]
+    },
+    "evidence_coverage": {
+      "life_stage": true,
+      "occupation_or_role": true,
+      "city_or_area": true,
+      "family_context": true,
+      "future_goal": true,
+      "daily_routine": true,
+      "phone_usage_scenario": true,
+      "brand_attitude": true,
+      "price_sensitivity": true
+    },
+    "representative_quotes": [
+      {
+        "evidence_id": "IDI_AHMAD_BUTT_HOT_60__0017",
+        "module": "daily life",
+        "quote": "My previous phone started to lag and it was not a good for gaming due to low fps. \nI purchased this phone from hall road, Lahore, Pakistan\nI have decided to buy this phone before going to buy this phone, because my friend already has the phone.\nOn shop I compared processor and battery of this phone with some model of Tecno (cannot recall model), but I like...",
+        "citation_label": "Ahmad Butt\nHOT 60 Pro / daily life / Row 22"
+      },
+      {
+        "evidence_id": "IDI_AHMAD_BUTT_HOT_60__0034",
+        "module": "ideal medium",
+        "quote": "I do not like color wise this phone, but I like design of back of phone. \nDisplay is smooth, has good Hertz. \nmobile it self is balance as per hand grip. \nDesign is good but color is not good.\nCamera is good. \nI like phone body colors of 60 pro. Titanium and White are my favorite color.\nIf it will be blue?\nBlue will look good.\nCamera angle:\nCamera angle is...",
+        "citation_label": "Ahmad Butt\nHOT 60 Pro / ideal medium / Row 42"
+      },
+      {
+        "evidence_id": "IDI_AHMAD_BUTT_HOT_60__0026",
+        "module": "daily life",
+        "quote": "1- Whatsapp & Insta.\nFor calling I mostly use sim network.\nMy friend and mobile shopkeeper told me that the phone of Infinx and Tecno has feature of sim network call recording, while other brands does not. \nI use calling the most. I have no problem regarding calling in this phone.\n2- Entertainment related app in use: mostly Instal and Tiktok\n3- Study relate...",
+        "citation_label": "Ahmad Butt\nHOT 60 Pro / daily life / Row 31"
+      },
+      {
+        "evidence_id": "IDI_AHMAD_BUTT_HOT_60__0007",
+        "module": "daily life",
+        "quote": "I like to sit with my friends and family. I like rural areas and life style over there, routine of life is so relaxed, in cities everyone is budy, my mother's brother live in a village, about two days back, I was there and I love to spend my time over his place. He has gathering, free time and cattles. I like the environment.\nIf you talk about my social med...",
+        "citation_label": "Ahmad Butt\nHOT 60 Pro / daily life / Row 11"
+      },
+      {
+        "evidence_id": "IDI_AHMAD_BUTT_HOT_60__0014",
+        "module": "purchase journey",
+        "quote": "I have to phones. iPhone and hot60.\nI have 12 pro. I purchase non PTA iphone because of camera and to play game PubG. Now my phone is PTA approved.\nI need two phones because I forgot to charge phone and Infinix Hot 60 Progave me good battery timing.\nInfinix Note 30 was my previous phone, I purchase the phone for 30K PKR. I would rate the phone as 6 out of 1...",
+        "citation_label": "Ahmad Butt\nHOT 60 Pro / purchase journey / Row 19"
+      },
+      {
+        "evidence_id": "IDI_AHMAD_BUTT_HOT_60__0011",
+        "module": "daily life",
+        "quote": "I have 2 groups of friends. 1 is my solo friend living in my neighborhood. And one group is consist of 4-5 boys, those are my school friends. we met 2-3 times a week. and there is friend I met him on daily basis. \nWhy to keep them seperate: I never thought about it.\nI group we mostly play card and sometimes we go to dinner and swimming.\nWith my solo friend,...",
+        "citation_label": "Ahmad Butt\nHOT 60 Pro / daily life / Row 15"
+      }
+    ]
+  },
+  {
+    "respondent_id": "bushra_hot_60_pro",
+    "display_name": "Bushra \nHot 60 Pro",
+    "name_raw": "Bushra \nHot 60 Pro",
+    "current_phone_raw": "Hot 60 Pro",
+    "evidence_count": 24,
+    "profile": {
+      "life_stage": "学生",
+      "occupation_or_role": "student",
+      "city_or_area": "Lahore, Punjab",
+      "family_context": "My name is Bushra, and I am 18 years old. I am currently pursuing a BS degree at Punjab University and am in my second semester. At the moment, we are on a semester break, and cla...",
+      "future_goal": "The most important thing for me is my family. My goals are to complete an MPhil and then pursue a PhD. I am also thinking that I will focus on higher studies rather than a job. I have a strong interest in travelling, an...",
+      "daily_routine": "I work part-time as a teacher. I also do invigilation work at an academy for about one hour. I am paid on a monthly basis, although it depends on the number of hours worked. Sometimes I also work for two hours, dependin...",
+      "phone_usage_scenario": [
+        "学习",
+        "家庭沟通",
+        "社交",
+        "工作",
+        "视频",
+        "直播/内容创作",
+        "通话",
+        "游戏",
+        "拍照",
+        "支付"
+      ],
+      "pain_points": [
+        "storage",
+        "performance",
+        "battery",
+        "display",
+        "service"
+      ],
+      "valued_features": [
+        "price",
+        "storage",
+        "performance",
+        "design",
+        "camera",
+        "battery",
+        "durability",
+        "display",
+        "service"
+      ],
+      "mentioned_brands": [
+        "iPhone",
+        "Infinix",
+        "OPPO",
+        "Realme",
+        "Samsung",
+        "Apple",
+        "Redmi",
+        "TECNO",
+        "Vivo",
+        "Xiaomi"
+      ],
+      "price_sensitivity": "high",
+      "trust_sources": [
+        "family",
+        "friends",
+        "own experience"
+      ]
+    },
+    "psychological_model": {
+      "beliefs": [],
+      "motivations": [
+        "The most important thing for me is my family. My goals are to complete an MPhil and then pursue a PhD. I am also thinking that I will focus on higher studies rather than a job. I...",
+        "On a weekly basis, I usually spend around 2000. If I go out on weekends, my mother usually pays for it. On a monthly basis, my expenses come to around 8000.\nAll my expenses and th...",
+        "My college life group is still active, and I am more interested in them. I often go out with them. The last time I went was to Joyland, and we also visit cafés regularly.\nWe enjoy...",
+        "In advertisements, it should clearly show the phone’s specifications and features. Water resistance is also very important so that the phone can be used even if it rains.\nAlso, I...",
+        "I currently have one phone, which I bought in October. It is the Infinix Hot 60 Pro model. In our home, we mostly use Infinix phones, so I chose this brand as well. I saw that it...",
+        "After breakfast, I check notifications on my mobile. Nowadays, I also check results or updates at night. I usually use Instagram and watch dramas, and it depends on my mood what I...",
+        "Hands on Experience:\nI would give it 8 out of 10. Its fingerprint sensor is very good, and the design is also very nice. However, the camera placement and design are good, but the...",
+        "Whatever I use, I always make sure to take reviews from it as well. Fast charging also matters a lot to me, and it is important that the phone has at least an 80W charger. The cam...",
+        "Current price: 60 - 65000\ntop important features \n1.6000 mah battery\n2. IP 68 \n3. 5g pkg\nTop exciting features \n1.5g \n2.thermochromic back \n3. AI pkg - \nFinal price 65000"
+      ],
+      "tradeoff_logic": "",
+      "risk_aversion": "",
+      "aspiration_signal": "The most important thing for me is my family. My goals are to complete an MPhil and then pursue a PhD. I am also thinking that I will focus on higher studies rather than a job. I have a strong interest in travelling, an...",
+      "trust_sources": [
+        "family",
+        "friends",
+        "own experience"
+      ],
+      "likely_response_pattern": "Evidence-first: answer with personal examples when available; say uncertain when interview evidence is missing.",
+      "do_not_infer_beyond": "Do not assume unmentioned apps, gaming habits, purchase channels, income, or brand opinions.",
+      "supporting_quote_ids": [
+        "IDI_BUSHRA_HOT_60_PRO_0001",
+        "IDI_BUSHRA_HOT_60_PRO_0002",
+        "IDI_BUSHRA_HOT_60_PRO_0003",
+        "IDI_BUSHRA_HOT_60_PRO_0004",
+        "IDI_BUSHRA_HOT_60_PRO_0006",
+        "IDI_BUSHRA_HOT_60_PRO_0007",
+        "IDI_BUSHRA_HOT_60_PRO_0008",
+        "IDI_BUSHRA_HOT_60_PRO_0009",
+        "IDI_BUSHRA_HOT_60_PRO_0011",
+        "IDI_BUSHRA_HOT_60_PRO_0012",
+        "IDI_BUSHRA_HOT_60_PRO_0013",
+        "IDI_BUSHRA_HOT_60_PRO_0014",
+        "IDI_BUSHRA_HOT_60_PRO_0017",
+        "IDI_BUSHRA_HOT_60_PRO_0026",
+        "IDI_BUSHRA_HOT_60_PRO_0028",
+        "IDI_BUSHRA_HOT_60_PRO_0031",
+        "IDI_BUSHRA_HOT_60_PRO_0033",
+        "IDI_BUSHRA_HOT_60_PRO_0067"
+      ]
+    },
+    "evidence_coverage": {
+      "life_stage": true,
+      "occupation_or_role": true,
+      "city_or_area": true,
+      "family_context": true,
+      "future_goal": true,
+      "daily_routine": true,
+      "phone_usage_scenario": true,
+      "brand_attitude": true,
+      "price_sensitivity": true
+    },
+    "representative_quotes": [
+      {
+        "evidence_id": "IDI_BUSHRA_HOT_60_PRO_0034",
+        "module": "ideal medium",
+        "quote": "The most attractive thing for me is the camera; it looks eye-catching. I like the display because it is unique and slightly large, but I still like it. I also like the shape of the phone, especially its rounded corners. In the control panel, I noticed two good features, but the colors looked a bit strange. I also like that the Infinix model is 5G, which is...",
+        "citation_label": "Bushra \nHot 60 Pro / ideal medium / Row 42"
+      },
+      {
+        "evidence_id": "IDI_BUSHRA_HOT_60_PRO_0017",
+        "module": "daily life",
+        "quote": "Samsung’s A06 camera was also not very good for me, as I could not get good pictures from it. I initially considered Infinix, and I also looked at Realme C75 and Oppo phones like the A6s Pro, but that one was expensive.\nI got attracted to the phone mainly because of its advertisement. It looked small, slim, and also water-resistant, which made me interested...",
+        "citation_label": "Bushra \nHot 60 Pro / daily life / Row 22"
+      },
+      {
+        "evidence_id": "IDI_BUSHRA_HOT_60_PRO_0026",
+        "module": "daily life",
+        "quote": "After breakfast, I check notifications on my mobile. Nowadays, I also check results or updates at night. I usually use Instagram and watch dramas, and it depends on my mood what I choose to watch. I also listen to songs, and if I want to post something on Instagram, I edit pictures and upload them.\nFor communication, I use WhatsApp because everyone uses it...",
+        "citation_label": "Bushra \nHot 60 Pro / daily life / Row 31"
+      },
+      {
+        "evidence_id": "IDI_BUSHRA_HOT_60_PRO_0007",
+        "module": "daily life",
+        "quote": "Most of the time, I watch dramas on my mobile phone. My favorite actress is Sajal Aly, while among male actors I like Wahaj Ali.\nI also watch content from influencers and bloggers on Instagram such as Humayel and byrooj to see what they are doing, what kind of clothes they are wearing, and what activities they are involved in. I find them inspiring and ofte...",
+        "citation_label": "Bushra \nHot 60 Pro / daily life / Row 11"
+      },
+      {
+        "evidence_id": "IDI_BUSHRA_HOT_60_PRO_0011",
+        "module": "daily life",
+        "quote": "My college life group is still active, and I am more interested in them. I often go out with them. The last time I went was to Joyland, and we also visit cafés regularly.\nWe enjoy going out and we also have a strong interest in food and drinks. We also like taking pictures, and my friends also enjoy photography.\nIf I talk about my friends, one of them wants...",
+        "citation_label": "Bushra \nHot 60 Pro / daily life / Row 15"
+      },
+      {
+        "evidence_id": "IDI_BUSHRA_HOT_60_PRO_0012",
+        "module": "daily life",
+        "quote": "Branding matters a lot. The brand’s features also matter, for example how the phone looks, whether it is slim or not, and where the fingerprint sensor is placed. It should preferably be in-display, because side-mounted fingerprint sensors are not always easy to use properly.\nBrand also matters in terms of quality and performance, as well as customer reviews...",
+        "citation_label": "Bushra \nHot 60 Pro / daily life / Row 16"
+      }
+    ]
+  },
+  {
+    "respondent_id": "sheroz_samsung_glaxy_a17",
+    "display_name": "Sheroz\nSamsung Glaxy A17",
+    "name_raw": "Sheroz\nSamsung Glaxy A17",
+    "current_phone_raw": "Samsung Glaxy A17",
+    "evidence_count": 30,
+    "profile": {
+      "life_stage": "学生",
+      "occupation_or_role": "student",
+      "city_or_area": "Lahore, Punjab",
+      "family_context": "My name is Sheroz, and I am pursuing a BS in Management from Punjab University. I am also involved in photography. I was interested in studying medicine, but I could not secure ad...",
+      "future_goal": "Since it is not an on-site job and is completely online, I can work from anywhere. It is a social media-related job, and I usually find work opportunities through LinkedIn. I apply for jobs myself, and the interviews ar...",
+      "daily_routine": "Since it is not an on-site job and is completely online, I can work from anywhere. It is a social media-related job, and I usually find work opportunities through LinkedIn. I apply for jobs myself, and the interviews ar...",
+      "phone_usage_scenario": [
+        "学习",
+        "拍照",
+        "家庭沟通",
+        "社交",
+        "工作",
+        "直播/内容创作",
+        "通话",
+        "游戏",
+        "视频",
+        "支付"
+      ],
+      "pain_points": [
+        "performance",
+        "storage",
+        "battery",
+        "service",
+        "display"
+      ],
+      "valued_features": [
+        "camera",
+        "price",
+        "performance",
+        "storage",
+        "design",
+        "battery",
+        "service",
+        "durability",
+        "display"
+      ],
+      "mentioned_brands": [
+        "Infinix",
+        "Samsung",
+        "iPhone",
+        "Vivo",
+        "Apple",
+        "OPPO",
+        "Realme",
+        "Redmi",
+        "TECNO",
+        "Xiaomi"
+      ],
+      "price_sensitivity": "high",
+      "trust_sources": [
+        "family",
+        "friends",
+        "own experience"
+      ]
+    },
+    "psychological_model": {
+      "beliefs": [],
+      "motivations": [
+        "Since it is not an on-site job and is completely online, I can work from anywhere. It is a social media-related job, and I usually find work opportunities through LinkedIn. I appl...",
+        "I want to start a marketing agency, and I also want to become a photographer. My goal is to become a travel photographer. My hobbies include gardening. Whenever I go to my village...",
+        "On weekends, I usually make plans with my friends, so I have to get ready, and sometimes the whole day is spent that way. I often have breakfast with my friends and also take even...",
+        "If I talk about my friends, they are from my neighborhood, and they are doing fine financially and professionally. They are very social with me. Whenever we meet, we mostly discus...",
+        "If someone is holding an iPhone 17 Pro, it creates the perception that the person is wealthy. If I show an Infinix phone, the impression would be that the person is from an averag...",
+        "Claim:\nI want a 2-year warranty; that would be best.\nRam\nIt depends on storage as well. If the phone has 6GB RAM and 128GB storage, I will consider buying it. It is justifiable fo..."
+      ],
+      "tradeoff_logic": "",
+      "risk_aversion": "",
+      "aspiration_signal": "Since it is not an on-site job and is completely online, I can work from anywhere. It is a social media-related job, and I usually find work opportunities through LinkedIn. I apply for jobs myself, and the interviews ar...",
+      "trust_sources": [
+        "family",
+        "friends",
+        "own experience"
+      ],
+      "likely_response_pattern": "Evidence-first: answer with personal examples when available; say uncertain when interview evidence is missing.",
+      "do_not_infer_beyond": "Do not assume unmentioned apps, gaming habits, purchase channels, income, or brand opinions.",
+      "supporting_quote_ids": [
+        "IDI_SHEROZ_SAMSUNG_GLA_0001",
+        "IDI_SHEROZ_SAMSUNG_GLA_0002",
+        "IDI_SHEROZ_SAMSUNG_GLA_0003",
+        "IDI_SHEROZ_SAMSUNG_GLA_0004",
+        "IDI_SHEROZ_SAMSUNG_GLA_0006",
+        "IDI_SHEROZ_SAMSUNG_GLA_0007",
+        "IDI_SHEROZ_SAMSUNG_GLA_0011",
+        "IDI_SHEROZ_SAMSUNG_GLA_0012",
+        "IDI_SHEROZ_SAMSUNG_GLA_0013",
+        "IDI_SHEROZ_SAMSUNG_GLA_0014",
+        "IDI_SHEROZ_SAMSUNG_GLA_0017",
+        "IDI_SHEROZ_SAMSUNG_GLA_0026",
+        "IDI_SHEROZ_SAMSUNG_GLA_0028",
+        "IDI_SHEROZ_SAMSUNG_GLA_0031"
+      ]
+    },
+    "evidence_coverage": {
+      "life_stage": true,
+      "occupation_or_role": true,
+      "city_or_area": true,
+      "family_context": true,
+      "future_goal": true,
+      "daily_routine": true,
+      "phone_usage_scenario": true,
+      "brand_attitude": true,
+      "price_sensitivity": true
+    },
+    "representative_quotes": [
+      {
+        "evidence_id": "IDI_SHEROZ_SAMSUNG_GLA_0014",
+        "module": "purchase journey",
+        "quote": "Currently, I have a Samsung A17, and I have been using it for almost a year. I bought it for around 58,000 PKR from Hafeez Center. Before this, I used a Samsung A31, which I bought in 2020. Its camera got damaged, and I also started facing a WiFi connectivity issue. The WiFi would disconnect when moving from one room to another, which is a common issue in s...",
+        "citation_label": "Sheroz\nSamsung Glaxy A17 / purchase journey / Row 19"
+      },
+      {
+        "evidence_id": "IDI_SHEROZ_SAMSUNG_GLA_0017",
+        "module": "daily life",
+        "quote": "My elder brother and cousin also suggested this phone to me. At that time, my budget was around 60,000 to 70,000 PKR, and some money I had saved myself while the rest was given by my brother.\nI also considered other options like Google Pixel, Vivo, and Infinix. My initial preference was actually Google Pixel, but it was not easily available or suitable in m...",
+        "citation_label": "Sheroz\nSamsung Glaxy A17 / daily life / Row 22"
+      },
+      {
+        "evidence_id": "IDI_SHEROZ_SAMSUNG_GLA_0031",
+        "module": "purchase journey",
+        "quote": "Claim:\nI want a 2-year warranty; that would be best.\nRam\nIt depends on storage as well. If the phone has 6GB RAM and 128GB storage, I will consider buying it. It is justifiable for me.\nBefore consdering the brand :\nMediatek D7100 — 5G Chipset: It will run smoothly and will not heat up, which is a good thing.\nsugar cube display is a unique feature; it is not...",
+        "citation_label": "Sheroz\nSamsung Glaxy A17 / purchase journey / Row 38"
+      },
+      {
+        "evidence_id": "IDI_SHEROZ_SAMSUNG_GLA_0026",
+        "module": "daily life",
+        "quote": "On Instagram, I have created my UBL account, and I have done photography-related work on it.\nFor communication, I mainly use WhatsApp. I also follow some news channels for updates, but I do not stay fully active all the time because I keep updating and checking things from time to time. I regularly send texts and messages. However, I am facing an issue with...",
+        "citation_label": "Sheroz\nSamsung Glaxy A17 / daily life / Row 31"
+      },
+      {
+        "evidence_id": "IDI_SHEROZ_SAMSUNG_GLA_0012",
+        "module": "daily life",
+        "quote": "If someone is holding an iPhone 17 Pro, it creates the perception that the person is wealthy. If I show an Infinix phone, the impression would be that the person is from an average or upper-middle-class background. If someone is using a Samsung phone, it generally gives a good impression as well, similar to iPhones in terms of brand perception.\nInfinix is a...",
+        "citation_label": "Sheroz\nSamsung Glaxy A17 / daily life / Row 16"
+      },
+      {
+        "evidence_id": "IDI_SHEROZ_SAMSUNG_GLA_0009",
+        "module": "purchase journey",
+        "quote": "My spending mostly goes on food, shoes, and clothing. I also give money to my family, and sometimes I take money from them as well. I manage my university fee on my own, which is around 60 to 70K, and I handle it myself.\nIt is not that I spend carefully; I usually spend openly and freely, and I also order things online. I am not stingy with money, and somet...",
+        "citation_label": "Sheroz\nSamsung Glaxy A17 / purchase journey / Row 13"
+      }
+    ]
+  },
+  {
+    "respondent_id": "usman_bin_mateen_infnix_hot_60_pro",
+    "display_name": "Usman Bin Mateen \nInfnix Hot 60 pro",
+    "name_raw": "Usman Bin Mateen \nInfnix Hot 60 pro",
+    "current_phone_raw": "Hot 60 pro",
+    "evidence_count": 20,
+    "profile": {
+      "life_stage": "已婚职场",
+      "occupation_or_role": "order taking / business customer work",
+      "city_or_area": "Lahore",
+      "family_context": "My name is Usman Bin Bateen. I am 32 years old, and there are four members in my family. I work in order taking and frequently travel to different cities, including Lahore, Multan...",
+      "future_goal": "My future goal is to grow in the manufacturing industry and establish my own business. I want to build and promote my own brand so that I can expand my operations and achieve significantly higher earnings. I am focused...",
+      "daily_routine": "I usually wake up at 8:00 AM. If there are any household responsibilities, I take care of them before starting my workday. After that, I leave for the market and begin my daily business activities.\nMy work also involves...",
+      "phone_usage_scenario": [
+        "工作",
+        "家庭沟通",
+        "直播/内容创作",
+        "通话",
+        "学习",
+        "支付",
+        "社交",
+        "拍照",
+        "视频",
+        "游戏",
+        "导航"
+      ],
+      "pain_points": [
+        "storage",
+        "performance",
+        "battery",
+        "service",
+        "display"
+      ],
+      "valued_features": [
+        "price",
+        "storage",
+        "durability",
+        "design",
+        "camera",
+        "performance",
+        "battery",
+        "service",
+        "display"
+      ],
+      "mentioned_brands": [
+        "iPhone",
+        "Infinix",
+        "Samsung",
+        "Apple",
+        "OPPO",
+        "Realme",
+        "Redmi",
+        "TECNO",
+        "Vivo",
+        "Xiaomi"
+      ],
+      "price_sensitivity": "high",
+      "trust_sources": [
+        "family",
+        "friends",
+        "shopkeeper"
+      ]
+    },
+    "psychological_model": {
+      "beliefs": [],
+      "motivations": [
+        "My future goal is to grow in the manufacturing industry and establish my own business. I want to build and promote my own brand so that I can expand my operations and achieve sign...",
+        "My primary focus is on my business, so I do not currently have any specific hobbies. In the past, I regularly went to the gym and continued this routine for about two to three yea...",
+        "I started working in 2012, and for the past eight years, I have been running my own business.\nWhenever I need to purchase a product, I first check its reviews and evaluate the bra...",
+        "Without a mobile phone, communication and daily life would become much more difficult. Mobile phones have become an essential part of modern life, helping people stay connected wi...",
+        "Communication\nI primarily use my mobile phone for business-related communication through WhatsApp. For calls, I use my SIM card regularly. Most of my communication consists of mes...",
+        "For next I will prefer Infnix surely as I have very good experience with Hot 60 pro and I want this series for future as well."
+      ],
+      "tradeoff_logic": "",
+      "risk_aversion": "",
+      "aspiration_signal": "My future goal is to grow in the manufacturing industry and establish my own business. I want to build and promote my own brand so that I can expand my operations and achieve significantly higher earnings. I am focused...",
+      "trust_sources": [
+        "family",
+        "friends",
+        "shopkeeper"
+      ],
+      "likely_response_pattern": "Evidence-first: answer with personal examples when available; say uncertain when interview evidence is missing.",
+      "do_not_infer_beyond": "Do not assume unmentioned apps, gaming habits, purchase channels, income, or brand opinions.",
+      "supporting_quote_ids": [
+        "IDI_USMAN_BIN_MATEEN_I_0001",
+        "IDI_USMAN_BIN_MATEEN_I_0002",
+        "IDI_USMAN_BIN_MATEEN_I_0003",
+        "IDI_USMAN_BIN_MATEEN_I_0004",
+        "IDI_USMAN_BIN_MATEEN_I_0006",
+        "IDI_USMAN_BIN_MATEEN_I_0007",
+        "IDI_USMAN_BIN_MATEEN_I_0008",
+        "IDI_USMAN_BIN_MATEEN_I_0009",
+        "IDI_USMAN_BIN_MATEEN_I_0011",
+        "IDI_USMAN_BIN_MATEEN_I_0012",
+        "IDI_USMAN_BIN_MATEEN_I_0013",
+        "IDI_USMAN_BIN_MATEEN_I_0014",
+        "IDI_USMAN_BIN_MATEEN_I_0017",
+        "IDI_USMAN_BIN_MATEEN_I_0026",
+        "IDI_USMAN_BIN_MATEEN_I_0027",
+        "IDI_USMAN_BIN_MATEEN_I_0028",
+        "IDI_USMAN_BIN_MATEEN_I_0031"
+      ]
+    },
+    "evidence_coverage": {
+      "life_stage": true,
+      "occupation_or_role": true,
+      "city_or_area": true,
+      "family_context": true,
+      "future_goal": true,
+      "daily_routine": true,
+      "phone_usage_scenario": true,
+      "brand_attitude": true,
+      "price_sensitivity": true
+    },
+    "representative_quotes": [
+      {
+        "evidence_id": "IDI_USMAN_BIN_MATEEN_I_0026",
+        "module": "daily life",
+        "quote": "Communication\nI primarily use my mobile phone for business-related communication through WhatsApp. For calls, I use my SIM card regularly. Most of my communication consists of messages, voice notes, sharing pictures, and sending invoices to customers and business contacts. Therefore, WhatsApp is one of the most important applications on my phone.\nEntertainm...",
+        "citation_label": "Usman Bin Mateen \nInfnix Hot 60 pro / daily life / Row 31"
+      },
+      {
+        "evidence_id": "IDI_USMAN_BIN_MATEEN_I_0031",
+        "module": "purchase journey",
+        "quote": "Without Knowing Mobile brand:\nWithout Considering the brand and configuration:\nFirst Display after Good Design, Active matrix Display (Innovative, Unique, but display should be bigger)\nOther: Two camera and what is other one...Mazadar..Display, Cmera Module and shape, Health Indicator..\nDisplay attractive...5G Processor\nPrice Range: 80K-85K\nHands on Experie...",
+        "citation_label": "Usman Bin Mateen \nInfnix Hot 60 pro / purchase journey / Row 38"
+      },
+      {
+        "evidence_id": "IDI_USMAN_BIN_MATEEN_I_0009",
+        "module": "purchase journey",
+        "quote": "I started working in 2012, and for the past eight years, I have been running my own business.\nWhenever I need to purchase a product, I first check its reviews and evaluate the brand before making a decision. I do not usually buy products based solely on advertisements.\nSince I work in the market and have experience dealing with different suppliers, I prefer...",
+        "citation_label": "Usman Bin Mateen \nInfnix Hot 60 pro / purchase journey / Row 13"
+      },
+      {
+        "evidence_id": "IDI_USMAN_BIN_MATEEN_I_0014",
+        "module": "purchase journey",
+        "quote": "I am currently using the Infinix Hot 60 Pro. The phone's retail price was PKR 54,000, but I purchased it for PKR 48,000 after receiving a discount. I bought the device approximately five to six months ago.\nBefore this, I was using the Samsung Galaxy A51, which I purchased for around PKR 52,000. However, I frequently experienced heating issues with that devi...",
+        "citation_label": "Usman Bin Mateen \nInfnix Hot 60 pro / purchase journey / Row 19"
+      },
+      {
+        "evidence_id": "IDI_USMAN_BIN_MATEEN_I_0017",
+        "module": "daily life",
+        "quote": "When I visited the mobile shop, I was initially looking to purchase a second-hand smartphone. However, the shopkeeper showed me a brand-new Infinix device and explained its features. After learning about its specifications and considering its budget-friendly price, I decided to purchase the Infinix phone instead.\nIn my opinion, Chinese smartphone brands sho...",
+        "citation_label": "Usman Bin Mateen \nInfnix Hot 60 pro / daily life / Row 22"
+      },
+      {
+        "evidence_id": "IDI_USMAN_BIN_MATEEN_I_0013",
+        "module": "purchase journey",
+        "quote": "Without a mobile phone, communication and daily life would become much more difficult. Mobile phones have become an essential part of modern life, helping people stay connected with family, friends, customers, and business contacts.\nFor me, a mobile phone is especially important because most of my business communication and order management take place throu...",
+        "citation_label": "Usman Bin Mateen \nInfnix Hot 60 pro / purchase journey / Row 17"
+      }
+    ]
+  },
+  {
+    "respondent_id": "uzair_hot_60_pro",
+    "display_name": "Uzair\nHot 60 Pro",
+    "name_raw": "Uzair\nHot 60 Pro",
+    "current_phone_raw": "Hot 60 Pro",
+    "evidence_count": 24,
+    "profile": {
+      "life_stage": "初入职场",
+      "occupation_or_role": "MBA student / marketing intern",
+      "city_or_area": "",
+      "family_context": "My name is Uzair. We are four siblings in our family, and I live with my parents. We also live in a joint family setup with my uncle's family. Our house is quite large, around 12...",
+      "future_goal": "Currently, I am doing my internship near Thokar and simultaneously pursuing CA. Honestly, becoming a Chartered Accountant was not something I had planned from the beginning. It happened quite naturally, and I eventually...",
+      "daily_routine": "I am currently 27 years old. My working hours usually start around 9:30 AM. Officially, our office timing ends at 5:00 PM, although the actual time depends on workload. If work is light, I can leave around the official...",
+      "phone_usage_scenario": [
+        "家庭沟通",
+        "工作",
+        "直播/内容创作",
+        "学习",
+        "通话",
+        "社交",
+        "视频",
+        "游戏",
+        "拍照",
+        "导航",
+        "支付"
+      ],
+      "pain_points": [
+        "storage",
+        "performance",
+        "display",
+        "battery",
+        "service"
+      ],
+      "valued_features": [
+        "price",
+        "storage",
+        "design",
+        "performance",
+        "display",
+        "camera",
+        "battery",
+        "durability",
+        "service"
+      ],
+      "mentioned_brands": [
+        "Infinix",
+        "Vivo",
+        "Samsung",
+        "Apple",
+        "OPPO",
+        "Realme",
+        "Redmi",
+        "TECNO",
+        "Xiaomi"
+      ],
+      "price_sensitivity": "high",
+      "trust_sources": [
+        "family",
+        "friends",
+        "own experience",
+        "shopkeeper"
+      ]
+    },
+    "psychological_model": {
+      "beliefs": [],
+      "motivations": [
+        "Currently, I am doing my internship near Thokar and simultaneously pursuing CA. Honestly, becoming a Chartered Accountant was not something I had planned from the beginning. It ha...",
+        "At this stage, my primary goal is to complete my articleship successfully. After that, if I receive a good career opportunity in Pakistan, I would prefer to continue here. However...",
+        "For entertainment, I spend most of my time on TikTok. I am a big fan of Babar Azam, so I regularly watch cricket-related content, including match highlights, player discussions, a...",
+        "I also use Facebook occasionally, mainly for short videos and general browsing, although TikTok remains my preferred platform for entertainment.\nAt this stage of my life, my incom...",
+        "Since I work in a professional environment and have a personal interest in technology, I already have a reasonable amount of knowledge about laptops and electronics. However, befo...",
+        "For me, a phone has become an extremely important part of daily life. If I try to imagine life without a phone, it feels like going 20–30 years back in time. It would be like peop...",
+        "The brand name plays a very important role in the purchase decision. Before buying a phone, people often consider the reputation and image of the brand because it creates confiden...",
+        "I finally selected this phone because of its battery, RAM, and camera. These were the three main factors that influenced my decision.\n Another important reason was that my friends...",
+        "If I have to consider a phone brand for my next purchase, I would most likely consider Infinix again because, overall, my experience with the brand has been positive.\nFor my next...",
+        "Overall first impression was positive. The phone looked modern, offered strong specifications for the price, and seemed like a good value-for-money device. \n Liked the design, bat...",
+        "I would like to get details about this phone through Facebook advertisements, Google searches, the official brand website, YouTube reviews, TikTok videos, and recommendations from...",
+        "The phone immediately gives the impression of being a premium and expensive device. It does not feel cheap or lightweight, and the overall build quality feels solid. The brightnes..."
+      ],
+      "tradeoff_logic": "",
+      "risk_aversion": "",
+      "aspiration_signal": "Currently, I am doing my internship near Thokar and simultaneously pursuing CA. Honestly, becoming a Chartered Accountant was not something I had planned from the beginning. It happened quite naturally, and I eventually...",
+      "trust_sources": [
+        "family",
+        "friends",
+        "own experience",
+        "shopkeeper"
+      ],
+      "likely_response_pattern": "Evidence-first: answer with personal examples when available; say uncertain when interview evidence is missing.",
+      "do_not_infer_beyond": "Do not assume unmentioned apps, gaming habits, purchase channels, income, or brand opinions.",
+      "supporting_quote_ids": [
+        "IDI_UZAIR_HOT_60_PRO_0001",
+        "IDI_UZAIR_HOT_60_PRO_0002",
+        "IDI_UZAIR_HOT_60_PRO_0003",
+        "IDI_UZAIR_HOT_60_PRO_0004",
+        "IDI_UZAIR_HOT_60_PRO_0005",
+        "IDI_UZAIR_HOT_60_PRO_0006",
+        "IDI_UZAIR_HOT_60_PRO_0007",
+        "IDI_UZAIR_HOT_60_PRO_0008",
+        "IDI_UZAIR_HOT_60_PRO_0009",
+        "IDI_UZAIR_HOT_60_PRO_0010",
+        "IDI_UZAIR_HOT_60_PRO_0011",
+        "IDI_UZAIR_HOT_60_PRO_0012",
+        "IDI_UZAIR_HOT_60_PRO_0013",
+        "IDI_UZAIR_HOT_60_PRO_0014",
+        "IDI_UZAIR_HOT_60_PRO_0017",
+        "IDI_UZAIR_HOT_60_PRO_0026",
+        "IDI_UZAIR_HOT_60_PRO_0027",
+        "IDI_UZAIR_HOT_60_PRO_0028",
+        "IDI_UZAIR_HOT_60_PRO_0031",
+        "IDI_UZAIR_HOT_60_PRO_0033",
+        "IDI_UZAIR_HOT_60_PRO_0034"
+      ]
+    },
+    "evidence_coverage": {
+      "life_stage": true,
+      "occupation_or_role": true,
+      "city_or_area": false,
+      "family_context": true,
+      "future_goal": true,
+      "daily_routine": true,
+      "phone_usage_scenario": true,
+      "brand_attitude": true,
+      "price_sensitivity": true
+    },
+    "representative_quotes": [
+      {
+        "evidence_id": "IDI_UZAIR_HOT_60_PRO_0026",
+        "module": "daily life",
+        "quote": "I finally selected this phone because of its battery, RAM, and camera. These were the three main factors that influenced my decision.\n Another important reason was that my friends strongly recommended the device. They told me that if I bought this phone, I would not regret the decision later. Personally, my friends are usually my most trusted source when it...",
+        "citation_label": "Uzair\nHot 60 Pro / daily life / Row 31"
+      },
+      {
+        "evidence_id": "IDI_UZAIR_HOT_60_PRO_0011",
+        "module": "daily life",
+        "quote": "Since I work in a professional environment and have a personal interest in technology, I already have a reasonable amount of knowledge about laptops and electronics. However, before making any purchase, I still do some research to make sure I am making the right decision.\nUsually, I start by watching a few videos online. Once I watch one or two videos about...",
+        "citation_label": "Uzair\nHot 60 Pro / daily life / Row 15"
+      },
+      {
+        "evidence_id": "IDI_UZAIR_HOT_60_PRO_0034",
+        "module": "ideal medium",
+        "quote": "The phone immediately gives the impression of being a premium and expensive device. It does not feel cheap or lightweight, and the overall build quality feels solid. The brightness looks good, the battery appears strong, and the processor also seems capable based on the hands-on experience. One thing I particularly noticed was that even after keeping the ca...",
+        "citation_label": "Uzair\nHot 60 Pro / ideal medium / Row 42"
+      },
+      {
+        "evidence_id": "IDI_UZAIR_HOT_60_PRO_0009",
+        "module": "purchase journey",
+        "quote": "For entertainment, I spend most of my time on TikTok. I am a big fan of Babar Azam, so I regularly watch cricket-related content, including match highlights, player discussions, analysis videos, and cricket reels. Apart from cricket, I also watch trending content, entertainment videos, and topics related to current events. Whatever is trending at the time—w...",
+        "citation_label": "Uzair\nHot 60 Pro / purchase journey / Row 13"
+      },
+      {
+        "evidence_id": "IDI_UZAIR_HOT_60_PRO_0028",
+        "module": "purchase journey",
+        "quote": "When I think about different smartphone brands, certain perceptions automatically come to mind based on my own experience and what I observe around me.\nFor Apple, the impression is that it is a brand for people who are very brand-conscious. Even older iPhones continue to be used for years, which shows strong customer loyalty. People who buy Apple usually st...",
+        "citation_label": "Uzair\nHot 60 Pro / purchase journey / Row 33"
+      },
+      {
+        "evidence_id": "IDI_UZAIR_HOT_60_PRO_0013",
+        "module": "purchase journey",
+        "quote": "The brand name plays a very important role in the purchase decision. Before buying a phone, people often consider the reputation and image of the brand because it creates confidence regarding quality, performance, and reliability.\nI also think bundled gifts and accessories matter a lot. Things like a charger, handfree, protective accessories, or other value...",
+        "citation_label": "Uzair\nHot 60 Pro / purchase journey / Row 17"
+      }
+    ]
+  },
+  {
+    "respondent_id": "zaeem_mujahid_glaxy_a16",
+    "display_name": "Zaeem Mujahid\nGlaxy A16",
+    "name_raw": "Zaeem Mujahid\nGlaxy A16",
+    "current_phone_raw": "Glaxy A16",
+    "evidence_count": 19,
+    "profile": {
+      "life_stage": "学生",
+      "occupation_or_role": "student",
+      "city_or_area": "",
+      "family_context": "My name is Zaeem Mujahid. I am from Alahre. I work in sales at Racket Company. I am married and live in a joint family. There are 6 members in my family. I completed my studies in...",
+      "future_goal": "My spending is divided into different categories. I have household expenses, and I manage them for my home. Whatever expenses are required at home, I handle those first, and the remaining amount I keep for myself.\nIf I...",
+      "daily_routine": "My daily routine is mostly spent at the office. I start my day at 8 AM, have breakfast, and then go to the office. After that, I attend meetings throughout the day. I finish work around 6 PM and go back home. At home, I...",
+      "phone_usage_scenario": [
+        "学习",
+        "工作",
+        "家庭沟通",
+        "直播/内容创作",
+        "通话",
+        "社交",
+        "拍照",
+        "游戏",
+        "视频",
+        "支付",
+        "导航"
+      ],
+      "pain_points": [
+        "storage",
+        "performance",
+        "battery",
+        "service",
+        "display"
+      ],
+      "valued_features": [
+        "price",
+        "storage",
+        "design",
+        "camera",
+        "performance",
+        "durability",
+        "battery",
+        "service",
+        "display"
+      ],
+      "mentioned_brands": [
+        "Infinix",
+        "iPhone",
+        "OPPO",
+        "Samsung",
+        "TECNO",
+        "Vivo",
+        "Itel",
+        "Apple",
+        "Realme",
+        "Redmi",
+        "Xiaomi"
+      ],
+      "price_sensitivity": "high",
+      "trust_sources": [
+        "family",
+        "friends"
+      ]
+    },
+    "psychological_model": {
+      "beliefs": [],
+      "motivations": [
+        "My spending is divided into different categories. I have household expenses, and I manage them for my home. Whatever expenses are required at home, I handle those first, and the r...",
+        "Among my close friends, I have around 6 to 7 friends with whom I regularly make plans. We discuss different topics depending on each person’s interest, such as social media, bikes...",
+        "Top Three Important:\nNFC, 5G Processor, Battery\nTop Excited Feature : Matrix display, NFC, 144 Hz Display, \nPrice Range: 70K-80K"
+      ],
+      "tradeoff_logic": "",
+      "risk_aversion": "",
+      "aspiration_signal": "My spending is divided into different categories. I have household expenses, and I manage them for my home. Whatever expenses are required at home, I handle those first, and the remaining amount I keep for myself.\nIf I...",
+      "trust_sources": [
+        "family",
+        "friends"
+      ],
+      "likely_response_pattern": "Evidence-first: answer with personal examples when available; say uncertain when interview evidence is missing.",
+      "do_not_infer_beyond": "Do not assume unmentioned apps, gaming habits, purchase channels, income, or brand opinions.",
+      "supporting_quote_ids": [
+        "IDI_ZAEEM_MUJAHID_GLAX_0001",
+        "IDI_ZAEEM_MUJAHID_GLAX_0002",
+        "IDI_ZAEEM_MUJAHID_GLAX_0004",
+        "IDI_ZAEEM_MUJAHID_GLAX_0006",
+        "IDI_ZAEEM_MUJAHID_GLAX_0008",
+        "IDI_ZAEEM_MUJAHID_GLAX_0009",
+        "IDI_ZAEEM_MUJAHID_GLAX_0011",
+        "IDI_ZAEEM_MUJAHID_GLAX_0012",
+        "IDI_ZAEEM_MUJAHID_GLAX_0013",
+        "IDI_ZAEEM_MUJAHID_GLAX_0017",
+        "IDI_ZAEEM_MUJAHID_GLAX_0026",
+        "IDI_ZAEEM_MUJAHID_GLAX_0027",
+        "IDI_ZAEEM_MUJAHID_GLAX_0028",
+        "IDI_ZAEEM_MUJAHID_GLAX_0031",
+        "IDI_ZAEEM_MUJAHID_GLAX_0032",
+        "IDI_ZAEEM_MUJAHID_GLAX_0068"
+      ]
+    },
+    "evidence_coverage": {
+      "life_stage": true,
+      "occupation_or_role": true,
+      "city_or_area": false,
+      "family_context": true,
+      "future_goal": true,
+      "daily_routine": true,
+      "phone_usage_scenario": true,
+      "brand_attitude": true,
+      "price_sensitivity": true
+    },
+    "representative_quotes": [
+      {
+        "evidence_id": "IDI_ZAEEM_MUJAHID_GLAX_0032",
+        "module": "purchase journey",
+        "quote": "First look\nThe premium quality feels good from both the front However, the orange color looks a bit dull and not very attractive. Overall, the phone gives an average look. The size also feels slightly large \nAfter explaing every feature the user review and \nHands on experience: The storage is low at 128GB. The fingerprint sensor does not respond properly as...",
+        "citation_label": "Zaeem Mujahid\nGlaxy A16 / purchase journey / Row 39"
+      },
+      {
+        "evidence_id": "IDI_ZAEEM_MUJAHID_GLAX_0031",
+        "module": "purchase journey",
+        "quote": "Before consdering the brand :\nA MediaTek 5G processor is good. It supports SIM and is newly launched, which is a good thing. The phone also has an IP68 feature, which provides water and dust resistance. In today’s market, this is a very useful feature.\nIt also has a 144Hz display, which is good for smooth performance. A 6000 mAh battery is also a strong fea...",
+        "citation_label": "Zaeem Mujahid\nGlaxy A16 / purchase journey / Row 38"
+      },
+      {
+        "evidence_id": "IDI_ZAEEM_MUJAHID_GLAX_0013",
+        "module": "purchase journey",
+        "quote": "If there is a discount offer from Tecno or Vivo, I would not prefer it. I would prefer Samsung or Infinix, and sometimes Oppo as well, depending on the deal or availability of the brand I trust.\nFor gifts, items like Bluetooth devices or headphones are usually included. These are the main tech-related gift options. Samsung should collaborate with an automob...",
+        "citation_label": "Zaeem Mujahid\nGlaxy A16 / purchase journey / Row 17"
+      },
+      {
+        "evidence_id": "IDI_ZAEEM_MUJAHID_GLAX_0009",
+        "module": "purchase journey",
+        "quote": "My spending is divided into different categories. I have household expenses, and I manage them for my home. Whatever expenses are required at home, I handle those first, and the remaining amount I keep for myself.\nIf I like something, I sometimes buy it unplanned. However, when I am with my family, I plan my purchases in advance, such as what to buy and how...",
+        "citation_label": "Zaeem Mujahid\nGlaxy A16 / purchase journey / Row 13"
+      },
+      {
+        "evidence_id": "IDI_ZAEEM_MUJAHID_GLAX_0012",
+        "module": "daily life",
+        "quote": "In my opinion, it does not matter if someone is holding an iPhone 16 Pro Max. I mainly observe a person’s personality and dressing. If someone is well-dressed and has a good personality, I consider them to belong to a good class, even if they are using an Infinix phone. It shows whether the person is using the mobile for their needs or just for interest.\nSo...",
+        "citation_label": "Zaeem Mujahid\nGlaxy A16 / daily life / Row 16"
+      },
+      {
+        "evidence_id": "IDI_ZAEEM_MUJAHID_GLAX_0026",
+        "module": "daily life",
+        "quote": "Sometimes I face a signal issue. When I make a call, it gets dropped, and I believe the SIM connectivity is not strong. I don’t think it is a problem with my phone. For communication, I mainly use WhatsApp.\nIn entertainment, I do not play games. I mainly use Instagram for scrolling and viewing attractive content, as well as funny, adventurous, and travel-re...",
+        "citation_label": "Zaeem Mujahid\nGlaxy A16 / daily life / Row 31"
+      }
+    ]
+  },
+  {
+    "respondent_id": "zain_ul_abideen_vivo_v60_lite",
+    "display_name": "Zain Ul Abideen\nVivo V60 LITE",
+    "name_raw": "Zain Ul Abideen\nVivo V60 LITE",
+    "current_phone_raw": "Vivo V60 LITE",
+    "evidence_count": 22,
+    "profile": {
+      "life_stage": "学生",
+      "occupation_or_role": "MBA student / marketing intern",
+      "city_or_area": "Punjab",
+      "family_context": "My name is Zain ul Abideen, (Male)\nStudent doing MBA\n22 years\nmarried since 3 years\nDoing intership in a firm providing services of digital marketing.\nLiving with my nuclear famil...",
+      "future_goal": "I want to complete my degree and want to get job in a multinational firm and my goal is to reach at some managerial position in coming five years.",
+      "daily_routine": "I am doing MBA in field of Marketing, and also doing internship in a firm for digital marketing. I have done other interships as field. I have interest in Marketing, sales and adverisement and that is why I choose this...",
+      "phone_usage_scenario": [
+        "家庭沟通",
+        "工作",
+        "直播/内容创作",
+        "学习",
+        "通话",
+        "社交",
+        "游戏",
+        "拍照",
+        "视频",
+        "支付"
+      ],
+      "pain_points": [
+        "service",
+        "storage",
+        "performance",
+        "battery",
+        "display"
+      ],
+      "valued_features": [
+        "price",
+        "service",
+        "storage",
+        "design",
+        "performance",
+        "camera",
+        "battery",
+        "durability",
+        "display"
+      ],
+      "mentioned_brands": [
+        "Samsung",
+        "iPhone",
+        "Infinix",
+        "OPPO",
+        "Vivo",
+        "TECNO",
+        "Apple",
+        "Realme",
+        "Redmi",
+        "Xiaomi"
+      ],
+      "price_sensitivity": "high",
+      "trust_sources": [
+        "family",
+        "friends",
+        "own experience",
+        "shopkeeper"
+      ]
+    },
+    "psychological_model": {
+      "beliefs": [],
+      "motivations": [
+        "I want to complete my degree and want to get job in a multinational firm and my goal is to reach at some managerial position in coming five years.",
+        "I have dream of being financially independent. I want to make my own asset like home and car in coming 5 years. Professionally I will be on some managerial position in an advertis...",
+        "Yes, A mobile phone of a person represents a person. \nIn Pakistan, iPhone user is considered good. but for nonPTA impression is not that good and we think non PTA iPhone holder is...",
+        "Current phone: Vivo V60 Lite, bought in January this year for 85K PKR.\nI left previous phone Samsung A23 because I need increased RAM for my usage. Moreover the fast charging opti...",
+        "I started considering new phone when my last phone Samsung A23 become slower and moreover I do not want to carry phone charger with me all the time, and battery was starting drain...",
+        "WhatsApp groups are very important which are meant for communication. I have not issue related to connectivity and communciation on my phone.\nFor communication \nEntertainment: Net...",
+        "For next purchase I wil consider Vivo. Infinix is also good like Note series, and hot series and Tecno Camon is also good. \nI want to consider Samsung S series, good for design, G...",
+        "As per battery and specification of this phone 50-60K is alright, I already considered high phone prices these days though this price is slightly expensive, but this is how things..."
+      ],
+      "tradeoff_logic": "",
+      "risk_aversion": "",
+      "aspiration_signal": "I want to complete my degree and want to get job in a multinational firm and my goal is to reach at some managerial position in coming five years.",
+      "trust_sources": [
+        "family",
+        "friends",
+        "own experience",
+        "shopkeeper"
+      ],
+      "likely_response_pattern": "Evidence-first: answer with personal examples when available; say uncertain when interview evidence is missing.",
+      "do_not_infer_beyond": "Do not assume unmentioned apps, gaming habits, purchase channels, income, or brand opinions.",
+      "supporting_quote_ids": [
+        "IDI_ZAIN_UL_ABIDEEN_VI_0001",
+        "IDI_ZAIN_UL_ABIDEEN_VI_0002",
+        "IDI_ZAIN_UL_ABIDEEN_VI_0003",
+        "IDI_ZAIN_UL_ABIDEEN_VI_0004",
+        "IDI_ZAIN_UL_ABIDEEN_VI_0005",
+        "IDI_ZAIN_UL_ABIDEEN_VI_0006",
+        "IDI_ZAIN_UL_ABIDEEN_VI_0007",
+        "IDI_ZAIN_UL_ABIDEEN_VI_0008",
+        "IDI_ZAIN_UL_ABIDEEN_VI_0012",
+        "IDI_ZAIN_UL_ABIDEEN_VI_0013",
+        "IDI_ZAIN_UL_ABIDEEN_VI_0014",
+        "IDI_ZAIN_UL_ABIDEEN_VI_0017",
+        "IDI_ZAIN_UL_ABIDEEN_VI_0026",
+        "IDI_ZAIN_UL_ABIDEEN_VI_0027",
+        "IDI_ZAIN_UL_ABIDEEN_VI_0028",
+        "IDI_ZAIN_UL_ABIDEEN_VI_0032"
+      ]
+    },
+    "evidence_coverage": {
+      "life_stage": true,
+      "occupation_or_role": true,
+      "city_or_area": true,
+      "family_context": true,
+      "future_goal": true,
+      "daily_routine": true,
+      "phone_usage_scenario": true,
+      "brand_attitude": true,
+      "price_sensitivity": true
+    },
+    "representative_quotes": [
+      {
+        "evidence_id": "IDI_ZAIN_UL_ABIDEEN_VI_0017",
+        "module": "daily life",
+        "quote": "I started considering new phone when my last phone Samsung A23 become slower and moreover I do not want to carry phone charger with me all the time, and battery was starting draining in fast manner. As per my chaning life style, now I needed larger battery. \nAt time of last purchase I finalized Infinix and Vivo, I find Vivo phone better than phone of Infini...",
+        "citation_label": "Zain Ul Abideen\nVivo V60 LITE / daily life / Row 22"
+      },
+      {
+        "evidence_id": "IDI_ZAIN_UL_ABIDEEN_VI_0014",
+        "module": "purchase journey",
+        "quote": "Current phone: Vivo V60 Lite, bought in January this year for 85K PKR.\nI left previous phone Samsung A23 because I need increased RAM for my usage. Moreover the fast charging option was not working with the phone. \nDue to issues and change in my needs of RAM, I was searching different phones like Motorola, One Plus and Google Pixel. But then I think I shoul...",
+        "citation_label": "Zain Ul Abideen\nVivo V60 LITE / purchase journey / Row 19"
+      },
+      {
+        "evidence_id": "IDI_ZAIN_UL_ABIDEEN_VI_0026",
+        "module": "daily life",
+        "quote": "WhatsApp groups are very important which are meant for communication. I have not issue related to connectivity and communciation on my phone.\nFor communication \nEntertainment: Netflix- GTA game at phone but not frequently\nGTA works on my phone perfectly.\nWork and Study related:\nI usually study on phone on regular basis. I have documents of each subjects in...",
+        "citation_label": "Zain Ul Abideen\nVivo V60 LITE / daily life / Row 31"
+      },
+      {
+        "evidence_id": "IDI_ZAIN_UL_ABIDEEN_VI_0031",
+        "module": "purchase journey",
+        "quote": "What comes to your mind after looking at this:\nBack design is confusing, it is looking own design but it can be a sheet. \nExpected price before telling features: Design is looking like mediocur phone, I think it will be 40-50K PKR.\nNow see this phone and tell me:\nThis is display, this is not amoled. Basil size is high, it is hot 70. As per Hot70 this design...",
+        "citation_label": "Zain Ul Abideen\nVivo V60 LITE / purchase journey / Row 38"
+      },
+      {
+        "evidence_id": "IDI_ZAIN_UL_ABIDEEN_VI_0006",
+        "module": "daily life",
+        "quote": "My day starts at 7-8 am, then I go to gym after that I go to my intership. After coming back at 5pm, I spend my time with my friends, we play snooker and sit together at some friend's place. I usually come back home around 10pm and then go to sleep. \nIf you talk about details of time with my friends, either we sit in my friends room or we dine out. \nFor din...",
+        "citation_label": "Zain Ul Abideen\nVivo V60 LITE / daily life / Row 10"
+      },
+      {
+        "evidence_id": "IDI_ZAIN_UL_ABIDEEN_VI_0032",
+        "module": "purchase journey",
+        "quote": "As per battery and specification of this phone 50-60K is alright, I already considered high phone prices these days though this price is slightly expensive, but this is how things are working in market.\nI do not find camera of this phone impressive, I just checked it. \nFor me Camera, Design and performance (refresh rate and processor) is important in a phon...",
+        "citation_label": "Zain Ul Abideen\nVivo V60 LITE / purchase journey / Row 39"
+      }
+    ]
+  }
+]
