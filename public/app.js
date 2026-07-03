@@ -9,6 +9,8 @@ const state = {
   selectedResidentIds: new Set(),
   reportSelectedResidentIds: new Set(),
   chatMessages: [],
+  conversations: [],
+  activeConversationId: "",
   lastReportPayload: null,
 };
 
@@ -41,6 +43,9 @@ const els = {
   askBtn: $("#askBtn"),
   sampleBtn: $("#sampleBtn"),
   clearChatBtn: $("#clearChatBtn"),
+  newChatBtn: $("#newChatBtn"),
+  conversationList: $("#conversationList"),
+  activeConversationTitle: $("#activeConversationTitle"),
   userImportForm: $("#userImportForm"),
   projectForm: $("#projectForm"),
   importUserType: $("#importUserType"),
@@ -65,6 +70,7 @@ const els = {
   reportResidentList: $("#reportResidentList"),
   generateReportBtn: $("#generateReportBtn"),
   exportReportPdfBtn: $("#exportReportPdfBtn"),
+  convergeOriginBtn: $("#convergeOriginBtn"),
   reportStatus: $("#reportStatus"),
   reportResult: $("#reportResult"),
 };
@@ -356,7 +362,75 @@ function renderModelRequired(payload) {
   `;
 }
 
+function createConversation(mode = state.chatMode) {
+  const id = `chat_${Date.now()}_${Math.random().toString(16).slice(2)}`;
+  const dateText = new Date().toLocaleDateString("zh-CN");
+  const conversation = {
+    id,
+    title: "新对话",
+    mode,
+    created_at: dateText,
+    messages: [],
+  };
+  state.conversations.unshift(conversation);
+  state.activeConversationId = id;
+  state.chatMessages = conversation.messages;
+  renderConversationList();
+  renderChatMessages();
+}
+
+function activeConversation() {
+  return state.conversations.find((item) => item.id === state.activeConversationId) || null;
+}
+
+function syncActiveConversation() {
+  const conversation = activeConversation();
+  if (!conversation) return;
+  conversation.messages = state.chatMessages;
+  conversation.mode = state.chatMode;
+  const firstUserMessage = state.chatMessages.find((message) => message.role === "user")?.text || "";
+  if (firstUserMessage) {
+    conversation.title = firstUserMessage.length > 16 ? `${firstUserMessage.slice(0, 16)}...` : firstUserMessage;
+  }
+}
+
+function renderConversationList() {
+  if (!state.conversations.length) {
+    els.conversationList.innerHTML = `<p class="empty-state">暂无对话</p>`;
+    return;
+  }
+  els.conversationList.innerHTML = state.conversations
+    .map(
+      (conversation) => `
+        <button class="conversation-item ${conversation.id === state.activeConversationId ? "active" : ""}" type="button" data-conversation-id="${escapeHtml(conversation.id)}">
+          <span class="conversation-icon">${conversation.mode === "town" ? "群" : "单"}</span>
+          <span>
+            <strong>${escapeHtml(conversation.title || "新对话")}</strong>
+            <small>${conversation.mode === "town" ? "群聊" : "单聊"} · ${escapeHtml(conversation.created_at || "")}</small>
+          </span>
+        </button>
+      `,
+    )
+    .join("");
+}
+
+function openConversation(conversationId) {
+  syncActiveConversation();
+  const conversation = state.conversations.find((item) => item.id === conversationId);
+  if (!conversation) return;
+  state.activeConversationId = conversation.id;
+  state.chatMode = conversation.mode || "single";
+  state.chatMessages = conversation.messages || [];
+  setChatMode(state.chatMode);
+  renderConversationList();
+  renderChatMessages();
+}
+
 function renderChatMessages() {
+  const conversation = activeConversation();
+  if (els.activeConversationTitle) {
+    els.activeConversationTitle.textContent = conversation?.title || "新对话";
+  }
   if (!state.chatMessages.length) {
     els.answerArea.innerHTML = `<p class="empty-state">这是一个可连续追问的对话框。输入问题后，后续提问会自动带上前文上下文。</p>`;
     return;
@@ -375,6 +449,8 @@ function renderChatMessages() {
         .join("")}
     </div>
   `;
+  syncActiveConversation();
+  renderConversationList();
   els.answerArea.scrollIntoView({ block: "end", behavior: "smooth" });
 }
 
@@ -406,6 +482,47 @@ function renderGeneratedReport(payload) {
 function exportReportPdf() {
   if (!state.lastReportPayload) return;
   window.print();
+}
+
+async function convergeOriginUser() {
+  if (!state.lastReportPayload || state.lastReportPayload.report_type !== "target_convergence") {
+    els.reportResult.innerHTML += `<p class="error-state">请先生成一份目标用户收敛报告，再收敛原点用户。</p>`;
+    return;
+  }
+  const researchTopic = els.reportTopic.value.trim() || state.lastReportPayload.research_topic || "";
+  const includeUsers = els.reportUserScope.value !== "none";
+  const selectedIds = els.reportUserScope.value === "selected" ? selectedReportResidentIds() : [];
+  els.convergeOriginBtn.disabled = true;
+  els.generateReportBtn.disabled = true;
+  els.reportStatus.textContent = "正在收敛原点用户...";
+  try {
+    const payload = await api("/api/generate-report", {
+      method: "POST",
+      body: JSON.stringify({
+        research_topic: researchTopic,
+        report_type: "origin_convergence",
+        source_report: state.lastReportPayload.report,
+        include_users: includeUsers,
+        selected_resident_ids: selectedIds,
+        include_knowledge: els.includeKnowledgeSource.checked,
+        include_survey: els.includeSurveySource.checked,
+      }),
+    });
+    state.lastReportPayload = payload;
+    els.reportResult.innerHTML = renderGeneratedReport(payload);
+    els.exportReportPdfBtn.disabled = false;
+    els.convergeOriginBtn.disabled = true;
+    els.reportStatus.textContent = `已生成：${payload.generated_at || ""}`;
+  } catch (error) {
+    els.reportStatus.textContent = "收敛失败";
+    els.reportResult.innerHTML =
+      error.status === 428 && error.payload
+        ? renderModelRequired(error.payload)
+        : `<p class="error-state">${escapeHtml(error.message)}</p>`;
+    els.convergeOriginBtn.disabled = state.lastReportPayload?.report_type !== "target_convergence";
+  } finally {
+    els.generateReportBtn.disabled = false;
+  }
 }
 
 function selectedReportResidentIds() {
@@ -447,10 +564,12 @@ async function generateReport() {
     state.lastReportPayload = payload;
     els.reportResult.innerHTML = renderGeneratedReport(payload);
     els.exportReportPdfBtn.disabled = false;
+    els.convergeOriginBtn.disabled = payload.report_type !== "target_convergence";
     els.reportStatus.textContent = `已生成：${payload.generated_at || ""}`;
   } catch (error) {
     state.lastReportPayload = null;
     els.exportReportPdfBtn.disabled = true;
+    els.convergeOriginBtn.disabled = true;
     els.reportStatus.textContent = "生成失败";
     els.reportResult.innerHTML =
       error.status === 428 && error.payload
@@ -665,6 +784,9 @@ function setChatMode(mode) {
   $$("[data-mode]").forEach((button) => button.classList.toggle("active", button.dataset.mode === mode));
   els.residentSelect.disabled = mode === "town";
   els.participantPanel.classList.toggle("hidden", mode !== "town");
+  const conversation = activeConversation();
+  if (conversation) conversation.mode = mode;
+  renderConversationList();
 }
 
 async function loadBasics() {
@@ -702,9 +824,16 @@ function bindEvents() {
   $$("[data-manage-mode]").forEach((button) => button.addEventListener("click", () => setManageMode(button.dataset.manageMode)));
   $$("[data-mode]").forEach((button) => button.addEventListener("click", () => setChatMode(button.dataset.mode)));
   els.refreshBtn.addEventListener("click", () => loadBasics().catch(showLoadError));
+  els.newChatBtn.addEventListener("click", () => createConversation(state.chatMode));
+  els.conversationList.addEventListener("click", (event) => {
+    const item = event.target.closest("[data-conversation-id]");
+    if (item) openConversation(item.dataset.conversationId);
+  });
   els.askBtn.addEventListener("click", ask);
   els.clearChatBtn.addEventListener("click", () => {
     state.chatMessages = [];
+    syncActiveConversation();
+    renderConversationList();
     renderChatMessages();
   });
   els.sampleBtn.addEventListener("click", () => {
@@ -740,6 +869,7 @@ function bindEvents() {
   });
   els.generateReportBtn.addEventListener("click", generateReport);
   els.exportReportPdfBtn.addEventListener("click", exportReportPdf);
+  els.convergeOriginBtn.addEventListener("click", convergeOriginUser);
   els.userImportForm.addEventListener("submit", submitUserImport);
   els.projectForm.addEventListener("submit", submitProject);
   els.closeDetailBtn.addEventListener("click", () => els.residentDialog.close());
@@ -753,4 +883,5 @@ bindEvents();
 setView("dashboard");
 setManageMode("user");
 setChatMode("single");
+createConversation("single");
 loadBasics().catch(showLoadError);

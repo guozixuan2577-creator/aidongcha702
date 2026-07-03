@@ -467,6 +467,128 @@ input[type="range"] {
   margin-bottom: 16px;
 }
 
+.dialogue-manager {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 18px;
+  margin-bottom: 16px;
+}
+
+.conversation-sidebar,
+.conversation-panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.conversation-sidebar {
+  padding: 18px;
+}
+
+.segmented.compact {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  padding: 5px;
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.conversation-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.conversation-item {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr);
+  gap: 10px;
+  width: 100%;
+  padding: 13px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--ink);
+  text-align: left;
+}
+
+.conversation-item.active {
+  border-color: var(--ink);
+  box-shadow: inset 0 0 0 1px var(--ink);
+}
+
+.conversation-item strong,
+.conversation-item small {
+  display: block;
+}
+
+.conversation-item small {
+  margin-top: 5px;
+  color: var(--muted);
+}
+
+.conversation-icon {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  background: #eef4ff;
+  color: #2e77f8;
+  font-weight: 800;
+}
+
+.conversation-panel {
+  display: grid;
+  grid-template-rows: auto auto auto minmax(340px, 1fr) auto auto;
+  min-height: 720px;
+  padding: 22px;
+}
+
+.conversation-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.conversation-head h3 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.conversation-controls {
+  margin-bottom: 8px;
+}
+
+.conversation-thread {
+  min-height: 360px;
+  max-height: 560px;
+  overflow: auto;
+  padding: 10px 0 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.conversation-composer {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: end;
+  margin-top: 16px;
+}
+
+.conversation-composer textarea {
+  min-height: 48px;
+  max-height: 140px;
+  resize: vertical;
+}
+
+.icon-like,
+.send-button {
+  min-height: 48px;
+}
+
 .conversation-box {
   display: grid;
   gap: 12px;
@@ -612,8 +734,13 @@ button:disabled {
   .insight-grid,
   .resident-list,
   .form-grid,
-  .chat-controls {
+  .chat-controls,
+  .dialogue-manager {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dialogue-manager {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -629,6 +756,7 @@ button:disabled {
   .resident-list,
   .form-grid,
   .chat-controls,
+  .conversation-composer,
   .detail-grid {
     grid-template-columns: 1fr;
   }
