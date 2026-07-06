@@ -84,6 +84,101 @@ function escapeHtml(value) {
     .replaceAll("'", "&#039;");
 }
 
+function renderInlineMarkdown(value) {
+  return escapeHtml(value)
+    .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+    .replace(/`([^`]+)`/g, "<code>$1</code>");
+}
+
+function isMarkdownTable(lines, index) {
+  return (
+    index + 1 < lines.length &&
+    /^\s*\|.+\|\s*$/.test(lines[index] || "") &&
+    /^\s*\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?\s*$/.test(lines[index + 1] || "")
+  );
+}
+
+function renderMarkdownTable(lines, startIndex) {
+  const rows = [];
+  let index = startIndex;
+  while (index < lines.length && /^\s*\|.+\|\s*$/.test(lines[index] || "")) {
+    rows.push(
+      lines[index]
+        .trim()
+        .replace(/^\|/, "")
+        .replace(/\|$/, "")
+        .split("|")
+        .map((cell) => cell.trim()),
+    );
+    index += 1;
+  }
+  const headers = rows[0] || [];
+  const bodyRows = rows.slice(2);
+  const table = `
+    <div class="report-table-wrap">
+      <table class="report-table">
+        <thead><tr>${headers.map((cell) => `<th>${renderInlineMarkdown(cell)}</th>`).join("")}</tr></thead>
+        <tbody>
+          ${bodyRows
+            .map((row) => `<tr>${headers.map((_, cellIndex) => `<td>${renderInlineMarkdown(row[cellIndex] || "")}</td>`).join("")}</tr>`)
+            .join("")}
+        </tbody>
+      </table>
+    </div>
+  `;
+  return { html: table, nextIndex: index };
+}
+
+function renderMarkdownReport(markdown) {
+  const lines = String(markdown || "").replace(/\r\n/g, "\n").split("\n");
+  const html = [];
+  let index = 0;
+  while (index < lines.length) {
+    const line = lines[index];
+    const trimmed = line.trim();
+    if (!trimmed) {
+      index += 1;
+      continue;
+    }
+    if (isMarkdownTable(lines, index)) {
+      const table = renderMarkdownTable(lines, index);
+      html.push(table.html);
+      index = table.nextIndex;
+      continue;
+    }
+    if (trimmed.startsWith("### ")) {
+      html.push(`<h4>${renderInlineMarkdown(trimmed.slice(4))}</h4>`);
+    } else if (trimmed.startsWith("## ")) {
+      const title = trimmed.slice(3);
+      html.push(`<h3 class="${title.includes("核心结论") ? "report-summary-title" : ""}">${renderInlineMarkdown(title)}</h3>`);
+    } else if (trimmed.startsWith("# ")) {
+      html.push(`<h2>${renderInlineMarkdown(trimmed.slice(2))}</h2>`);
+    } else if (/^[-*]\s+/.test(trimmed)) {
+      const items = [];
+      while (index < lines.length && /^[-*]\s+/.test(lines[index].trim())) {
+        items.push(lines[index].trim().replace(/^[-*]\s+/, ""));
+        index += 1;
+      }
+      html.push(`<ul>${items.map((item) => `<li>${renderInlineMarkdown(item)}</li>`).join("")}</ul>`);
+      continue;
+    } else if (/^\d+\.\s+/.test(trimmed)) {
+      const items = [];
+      while (index < lines.length && /^\d+\.\s+/.test(lines[index].trim())) {
+        items.push(lines[index].trim().replace(/^\d+\.\s+/, ""));
+        index += 1;
+      }
+      html.push(`<ol>${items.map((item) => `<li>${renderInlineMarkdown(item)}</li>`).join("")}</ol>`);
+      continue;
+    } else if (trimmed.startsWith(">")) {
+      html.push(`<blockquote>${renderInlineMarkdown(trimmed.replace(/^>\s?/, ""))}</blockquote>`);
+    } else {
+      html.push(`<p>${renderInlineMarkdown(trimmed)}</p>`);
+    }
+    index += 1;
+  }
+  return html.join("");
+}
+
 async function api(path, options = {}) {
   const method = (options.method || "GET").toUpperCase();
   const headers =
@@ -474,7 +569,7 @@ function renderGeneratedReport(payload) {
       <h3>${escapeHtml(payload.title || "用户洞察报告")}</h3>
       ${tags(sourceTags)}
       ${payload.research_topic ? `<p class="report-topic"><strong>调研主题：</strong>${escapeHtml(payload.research_topic)}</p>` : ""}
-      <p class="report-body">${escapeHtml(payload.report || "").replaceAll("\n", "<br />")}</p>
+      <div class="report-body">${renderMarkdownReport(payload.report || "")}</div>
     </article>
   `;
 }

@@ -656,6 +656,119 @@ input[type="range"] {
   margin-top: 14px;
   line-height: 1.75;
   white-space: normal;
+  color: var(--ink);
+}
+
+.report-body h2,
+.report-body h3,
+.report-body h4 {
+  color: var(--ink);
+  letter-spacing: 0;
+}
+
+.report-body h2 {
+  margin: 24px 0 10px;
+  font-size: 1.38rem;
+}
+
+.report-body h3 {
+  margin: 22px 0 10px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font-size: 1.12rem;
+}
+
+.report-body h4 {
+  margin: 16px 0 8px;
+  font-size: 1rem;
+}
+
+.report-body .report-summary-title {
+  margin-top: 16px;
+  padding: 14px 16px 0;
+  border: 1px solid #cbd9d2;
+  border-bottom: 0;
+  border-radius: 8px 8px 0 0;
+  background: #f6fbf8;
+}
+
+.report-body .report-summary-title + p,
+.report-body .report-summary-title + p + p,
+.report-body .report-summary-title + p + p + p {
+  margin: 0;
+  padding: 0 16px 10px;
+  border-left: 1px solid #cbd9d2;
+  border-right: 1px solid #cbd9d2;
+  background: #f6fbf8;
+}
+
+.report-body .report-summary-title + p + p + p {
+  border-bottom: 1px solid #cbd9d2;
+  border-radius: 0 0 8px 8px;
+}
+
+.report-body p {
+  margin: 10px 0;
+}
+
+.report-body ul,
+.report-body ol {
+  margin: 10px 0 14px 20px;
+  padding: 0;
+}
+
+.report-body li {
+  margin: 5px 0;
+}
+
+.report-body blockquote {
+  margin: 14px 0;
+  padding: 12px 14px;
+  border-left: 4px solid var(--green);
+  border-radius: 0 8px 8px 0;
+  background: #f7faf8;
+  color: var(--muted);
+}
+
+.report-body code {
+  padding: 2px 5px;
+  border-radius: 5px;
+  background: #eef4f0;
+  font-size: 0.92em;
+}
+
+.report-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0 18px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.report-table {
+  width: 100%;
+  min-width: 680px;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.report-table th,
+.report-table td {
+  padding: 11px 12px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+  font-size: 0.94rem;
+}
+
+.report-table th {
+  background: #f4f7f5;
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.report-table tr:last-child td {
+  border-bottom: 0;
 }
 
 button:disabled {
