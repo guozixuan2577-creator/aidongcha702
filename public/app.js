@@ -61,6 +61,15 @@ const els = {
   closeDetailBtn: $("#closeDetailBtn"),
   detailName: $("#detailName"),
   residentDetail: $("#residentDetail"),
+  openKnowledgeDialogBtn: $("#openKnowledgeDialogBtn"),
+  knowledgeDialog: $("#knowledgeDialog"),
+  knowledgeForm: $("#knowledgeForm"),
+  closeKnowledgeDialogBtn: $("#closeKnowledgeDialogBtn"),
+  knowledgeTitleInput: $("#knowledgeTitleInput"),
+  knowledgeTagsInput: $("#knowledgeTagsInput"),
+  knowledgeTextInput: $("#knowledgeTextInput"),
+  knowledgeFileInput: $("#knowledgeFileInput"),
+  knowledgeStatus: $("#knowledgeStatus"),
   reportTopic: $("#reportTopic"),
   reportType: $("#reportType"),
   reportUserScope: $("#reportUserScope"),
@@ -114,19 +123,21 @@ function renderMarkdownTable(lines, startIndex) {
   }
   const headers = rows[0] || [];
   const bodyRows = rows.slice(2);
-  const table = `
-    <div class="report-table-wrap">
-      <table class="report-table">
-        <thead><tr>${headers.map((cell) => `<th>${renderInlineMarkdown(cell)}</th>`).join("")}</tr></thead>
-        <tbody>
-          ${bodyRows
-            .map((row) => `<tr>${headers.map((_, cellIndex) => `<td>${renderInlineMarkdown(row[cellIndex] || "")}</td>`).join("")}</tr>`)
-            .join("")}
-        </tbody>
-      </table>
-    </div>
-  `;
-  return { html: table, nextIndex: index };
+  return {
+    nextIndex: index,
+    html: `
+      <div class="report-table-wrap">
+        <table class="report-table">
+          <thead><tr>${headers.map((cell) => `<th>${renderInlineMarkdown(cell)}</th>`).join("")}</tr></thead>
+          <tbody>
+            ${bodyRows
+              .map((row) => `<tr>${headers.map((_, cellIndex) => `<td>${renderInlineMarkdown(row[cellIndex] || "")}</td>`).join("")}</tr>`)
+              .join("")}
+          </tbody>
+        </table>
+      </div>
+    `,
+  };
 }
 
 function renderMarkdownReport(markdown) {
@@ -146,14 +157,10 @@ function renderMarkdownReport(markdown) {
       index = table.nextIndex;
       continue;
     }
-    if (trimmed.startsWith("### ")) {
-      html.push(`<h4>${renderInlineMarkdown(trimmed.slice(4))}</h4>`);
-    } else if (trimmed.startsWith("## ")) {
-      const title = trimmed.slice(3);
-      html.push(`<h3 class="${title.includes("核心结论") ? "report-summary-title" : ""}">${renderInlineMarkdown(title)}</h3>`);
-    } else if (trimmed.startsWith("# ")) {
-      html.push(`<h2>${renderInlineMarkdown(trimmed.slice(2))}</h2>`);
-    } else if (/^[-*]\s+/.test(trimmed)) {
+    if (trimmed.startsWith("### ")) html.push(`<h4>${renderInlineMarkdown(trimmed.slice(4))}</h4>`);
+    else if (trimmed.startsWith("## ")) html.push(`<h3>${renderInlineMarkdown(trimmed.slice(3))}</h3>`);
+    else if (trimmed.startsWith("# ")) html.push(`<h2>${renderInlineMarkdown(trimmed.slice(2))}</h2>`);
+    else if (/^[-*]\s+/.test(trimmed)) {
       const items = [];
       while (index < lines.length && /^[-*]\s+/.test(lines[index].trim())) {
         items.push(lines[index].trim().replace(/^[-*]\s+/, ""));
@@ -169,11 +176,8 @@ function renderMarkdownReport(markdown) {
       }
       html.push(`<ol>${items.map((item) => `<li>${renderInlineMarkdown(item)}</li>`).join("")}</ol>`);
       continue;
-    } else if (trimmed.startsWith(">")) {
-      html.push(`<blockquote>${renderInlineMarkdown(trimmed.replace(/^>\s?/, ""))}</blockquote>`);
-    } else {
-      html.push(`<p>${renderInlineMarkdown(trimmed)}</p>`);
-    }
+    } else if (trimmed.startsWith(">")) html.push(`<blockquote>${renderInlineMarkdown(trimmed.replace(/^>\s?/, ""))}</blockquote>`);
+    else html.push(`<p>${renderInlineMarkdown(trimmed)}</p>`);
     index += 1;
   }
   return html.join("");
@@ -181,17 +185,8 @@ function renderMarkdownReport(markdown) {
 
 async function api(path, options = {}) {
   const method = (options.method || "GET").toUpperCase();
-  const headers =
-    method === "GET"
-      ? { ...(options.headers || {}) }
-      : {
-          "content-type": "application/json",
-          ...(options.headers || {}),
-        };
-  const response = await fetch(path, {
-    ...options,
-    headers,
-  });
+  const headers = method === "GET" ? { ...(options.headers || {}) } : { "content-type": "application/json", ...(options.headers || {}) };
+  const response = await fetch(path, { ...options, headers });
   const data = await response.json().catch(() => ({}));
   if (!response.ok) {
     const error = new Error(data.message || data.answer || data.error || "Request failed");
@@ -213,8 +208,8 @@ function tags(items, limit = 7) {
   return `<ul class="tag-list">${values.map((item) => `<li class="tag">${escapeHtml(item)}</li>`).join("")}</ul>`;
 }
 
-function renderMetric(value, label) {
-  return `<div class="metric"><strong>${escapeHtml(value)}</strong><span>${escapeHtml(label)}</span></div>`;
+function renderMetric(value, label, tone = "") {
+  return `<div class="metric ${tone}"><span>${escapeHtml(label)}</span><strong>${escapeHtml(value)}</strong></div>`;
 }
 
 function formatPercent(value) {
@@ -223,24 +218,69 @@ function formatPercent(value) {
   return `${Math.round(number * 100)}%`;
 }
 
-function distributionTags(items, limit = 6) {
-  return tags(
-    (items || []).slice(0, limit).map((item) => {
-      const percent = formatPercent(item.percent);
-      return `${item.label} ${item.count}${percent ? ` (${percent})` : ""}`;
-    }),
-    limit,
-  );
+function topDistributionItems(items, limit = 5) {
+  return (Array.isArray(items) ? items : [])
+    .filter((item) => item && item.label)
+    .slice(0, limit)
+    .map((item) => ({
+      label: String(item.label),
+      count: Number(item.count || 0),
+      percent: Number.isFinite(Number(item.percent)) ? Number(item.percent) : 0,
+    }));
+}
+
+function donutChart(items) {
+  const values = topDistributionItems(items, 5);
+  const total = values.reduce((sum, item) => sum + item.count, 0);
+  if (!values.length || !total) {
+    return `<div class="donut-empty">暂无数据</div>`;
+  }
+  let offset = 25;
+  const palette = ["#147d64", "#496f8f", "#b65f4a", "#a66a16", "#7a668f"];
+  const rings = values
+    .map((item, index) => {
+      const share = Math.max(0, (item.count / total) * 100);
+      const dash = `${share} ${100 - share}`;
+      const node = `<circle class="donut-segment" r="15.915" cx="20" cy="20" fill="transparent" stroke="${palette[index % palette.length]}" stroke-width="6" stroke-dasharray="${dash}" stroke-dashoffset="${offset}" />`;
+      offset -= share;
+      return node;
+    })
+    .join("");
+  return `
+    <div class="donut-wrap">
+      <svg class="donut" viewBox="0 0 40 40" role="img" aria-label="问卷分布饼图">
+        <circle r="15.915" cx="20" cy="20" fill="transparent" stroke="#e7ece8" stroke-width="6"></circle>
+        ${rings}
+      </svg>
+      <div class="donut-center"><strong>${total}</strong><span>样本</span></div>
+    </div>
+  `;
+}
+
+function distributionLegend(items) {
+  const values = topDistributionItems(items, 5);
+  if (!values.length) return `<p class="empty-mini">暂无分布</p>`;
+  const total = values.reduce((sum, item) => sum + item.count, 0);
+  return `
+    <ul class="chart-legend">
+      ${values
+        .map((item) => {
+          const percent = item.percent ? formatPercent(item.percent) : total ? `${Math.round((item.count / total) * 100)}%` : "";
+          return `<li><span>${escapeHtml(item.label)}</span><strong>${escapeHtml(item.count)}${percent ? ` · ${escapeHtml(percent)}` : ""}</strong></li>`;
+        })
+        .join("")}
+    </ul>
+  `;
 }
 
 function renderDashboard() {
   const overview = state.overview || {};
   els.overviewGrid.innerHTML = [
-    renderMetric(overview.deep_resident_count || 0, "深访居民"),
-    renderMetric(overview.survey_population_count || 0, "问卷人口"),
-    renderMetric(overview.research_project_count || 0, "调研项目"),
+    renderMetric(overview.deep_resident_count || 0, "深访居民", "tone-green"),
+    renderMetric(overview.survey_population_count || 0, "问卷人口", "tone-blue"),
+    renderMetric(overview.research_project_count || 0, "调研项目", "tone-coral"),
+    renderMetric(overview.market_knowledge_count || 0, "知识库条目", "tone-amber"),
     renderMetric(overview.valid_evidence_count || 0, "可用深访证据"),
-    renderMetric(overview.market_knowledge_count || 0, "市场知识"),
     renderMetric(overview.material_totals?.qualitative || 0, "定性素材"),
     renderMetric(overview.material_totals?.quantitative || 0, "定量素材"),
     renderMetric((overview.current_research_rounds || []).join(" / ") || "暂无", "当前轮次"),
@@ -258,11 +298,7 @@ function renderProjects() {
         <article class="project-card">
           <h3>${escapeHtml(project.project_name || project.project_id)}</h3>
           <p>${escapeHtml(project.description || "暂无备注")}</p>
-          ${tags([
-            `定性 ${project.qualitative_user_count || 0}`,
-            `定量 ${project.quantitative_user_count || 0}`,
-            project.status || "active",
-          ])}
+          ${tags([`定性 ${project.qualitative_user_count || 0}`, `定量 ${project.quantitative_user_count || 0}`, project.status || "active"])}
         </article>
       `,
     )
@@ -284,13 +320,24 @@ function renderSurveyInsights() {
     ["当前痛点", distributions.pain_points],
     ["人群标签", distributions.segment_tags],
   ];
+  const hasAny = blocks.some(([, items]) => Array.isArray(items) && items.length);
+  if (!hasAny) {
+    els.surveyInsights.innerHTML = `<p class="empty-state">暂无问卷人口数据。新增定量用户后，这里会自动出现分布图。</p>`;
+    return;
+  }
   els.surveyInsights.innerHTML = blocks
     .map(
       ([title, items]) => `
-        <div class="insight-block">
-          <h3>${escapeHtml(title)}</h3>
-          ${distributionTags(items)}
-        </div>
+        <article class="chart-card">
+          <div class="chart-title">
+            <h3>${escapeHtml(title)}</h3>
+            <span>${escapeHtml(topDistributionItems(items, 5).length)} 类</span>
+          </div>
+          <div class="chart-body">
+            ${donutChart(items)}
+            ${distributionLegend(items)}
+          </div>
+        </article>
       `,
     )
     .join("");
@@ -351,14 +398,10 @@ function renderResidents() {
   els.residentSelect.innerHTML = state.residents
     .map((resident) => `<option value="${escapeHtml(resident.respondent_id)}">${escapeHtml(residentTitle(resident))}</option>`)
     .join("");
-
   els.residentList.innerHTML = state.residents
     .map((resident) => {
       const profile = resident.profile || {};
-      const featureText = [
-        ...(profile.valued_features || []).slice(0, 3),
-        ...(profile.phone_usage_scenario || []).slice(0, 2),
-      ].join(" / ");
+      const featureText = [...(profile.valued_features || []).slice(0, 3), ...(profile.phone_usage_scenario || []).slice(0, 2)].join(" / ");
       return `
         <button class="resident-card" type="button" data-resident-id="${escapeHtml(resident.respondent_id)}">
           <h3>${escapeHtml(residentTitle(resident))}</h3>
@@ -459,12 +502,11 @@ function renderModelRequired(payload) {
 
 function createConversation(mode = state.chatMode) {
   const id = `chat_${Date.now()}_${Math.random().toString(16).slice(2)}`;
-  const dateText = new Date().toLocaleDateString("zh-CN");
   const conversation = {
     id,
     title: "新对话",
     mode,
-    created_at: dateText,
+    created_at: new Date().toLocaleDateString("zh-CN"),
     messages: [],
   };
   state.conversations.unshift(conversation);
@@ -484,9 +526,7 @@ function syncActiveConversation() {
   conversation.messages = state.chatMessages;
   conversation.mode = state.chatMode;
   const firstUserMessage = state.chatMessages.find((message) => message.role === "user")?.text || "";
-  if (firstUserMessage) {
-    conversation.title = firstUserMessage.length > 16 ? `${firstUserMessage.slice(0, 16)}...` : firstUserMessage;
-  }
+  if (firstUserMessage) conversation.title = firstUserMessage.length > 16 ? `${firstUserMessage.slice(0, 16)}...` : firstUserMessage;
 }
 
 function renderConversationList() {
@@ -523,9 +563,7 @@ function openConversation(conversationId) {
 
 function renderChatMessages() {
   const conversation = activeConversation();
-  if (els.activeConversationTitle) {
-    els.activeConversationTitle.textContent = conversation?.title || "新对话";
-  }
+  if (els.activeConversationTitle) els.activeConversationTitle.textContent = conversation?.title || "新对话";
   if (!state.chatMessages.length) {
     els.answerArea.innerHTML = `<p class="empty-state">这是一个可连续追问的对话框。输入问题后，后续提问会自动带上前文上下文。</p>`;
     return;
@@ -546,7 +584,6 @@ function renderChatMessages() {
   `;
   syncActiveConversation();
   renderConversationList();
-  els.answerArea.scrollIntoView({ block: "end", behavior: "smooth" });
 }
 
 function chatContextText() {
@@ -575,8 +612,7 @@ function renderGeneratedReport(payload) {
 }
 
 function exportReportPdf() {
-  if (!state.lastReportPayload) return;
-  window.print();
+  if (state.lastReportPayload) window.print();
 }
 
 async function convergeOriginUser() {
@@ -585,51 +621,23 @@ async function convergeOriginUser() {
     return;
   }
   const researchTopic = els.reportTopic.value.trim() || state.lastReportPayload.research_topic || "";
-  const includeUsers = els.reportUserScope.value !== "none";
-  const selectedIds = els.reportUserScope.value === "selected" ? selectedReportResidentIds() : [];
-  els.convergeOriginBtn.disabled = true;
-  els.generateReportBtn.disabled = true;
-  els.reportStatus.textContent = "正在收敛原点用户...";
-  try {
-    const payload = await api("/api/generate-report", {
-      method: "POST",
-      body: JSON.stringify({
-        research_topic: researchTopic,
-        report_type: "origin_convergence",
-        source_report: state.lastReportPayload.report,
-        include_users: includeUsers,
-        selected_resident_ids: selectedIds,
-        include_knowledge: els.includeKnowledgeSource.checked,
-        include_survey: els.includeSurveySource.checked,
-      }),
-    });
-    state.lastReportPayload = payload;
-    els.reportResult.innerHTML = renderGeneratedReport(payload);
-    els.exportReportPdfBtn.disabled = false;
-    els.convergeOriginBtn.disabled = true;
-    els.reportStatus.textContent = `已生成：${payload.generated_at || ""}`;
-  } catch (error) {
-    els.reportStatus.textContent = "收敛失败";
-    els.reportResult.innerHTML =
-      error.status === 428 && error.payload
-        ? renderModelRequired(error.payload)
-        : `<p class="error-state">${escapeHtml(error.message)}</p>`;
-    els.convergeOriginBtn.disabled = state.lastReportPayload?.report_type !== "target_convergence";
-  } finally {
-    els.generateReportBtn.disabled = false;
-  }
+  await generateReportRequest({
+    report_type: "origin_convergence",
+    research_topic: researchTopic,
+    source_report: state.lastReportPayload.report,
+  });
 }
 
 function selectedReportResidentIds() {
   return [...state.reportSelectedResidentIds];
 }
 
-async function generateReport() {
-  const researchTopic = els.reportTopic.value.trim();
+async function generateReportRequest(overrides = {}) {
+  const researchTopic = overrides.research_topic || els.reportTopic.value.trim();
   const includeUsers = els.reportUserScope.value !== "none";
   const selectedIds = els.reportUserScope.value === "selected" ? selectedReportResidentIds() : [];
   if (!researchTopic) {
-    els.reportResult.innerHTML = `<p class="error-state">请先填写调研主题，报告会根据主题和报告类型一起生成。</p>`;
+    els.reportResult.innerHTML = `<p class="error-state">请先填写调研主题。</p>`;
     return;
   }
   if (!includeUsers && !els.includeKnowledgeSource.checked && !els.includeSurveySource.checked) {
@@ -637,11 +645,11 @@ async function generateReport() {
     return;
   }
   if (els.reportUserScope.value === "selected" && !selectedIds.length) {
-    els.reportResult.innerHTML = `<p class="error-state">请选择至少一个用户样本，或把用户库范围改为“全部深访用户”。</p>`;
+    els.reportResult.innerHTML = `<p class="error-state">请选择至少一个用户样本。</p>`;
     return;
   }
-
   els.generateReportBtn.disabled = true;
+  els.convergeOriginBtn.disabled = true;
   els.reportStatus.textContent = "正在生成报告...";
   els.reportResult.innerHTML = `<p class="empty-state">正在读取用户库、知识库和问卷汇总，并生成报告...</p>`;
   try {
@@ -654,6 +662,7 @@ async function generateReport() {
         selected_resident_ids: selectedIds,
         include_knowledge: els.includeKnowledgeSource.checked,
         include_survey: els.includeSurveySource.checked,
+        ...overrides,
       }),
     });
     state.lastReportPayload = payload;
@@ -666,13 +675,14 @@ async function generateReport() {
     els.exportReportPdfBtn.disabled = true;
     els.convergeOriginBtn.disabled = true;
     els.reportStatus.textContent = "生成失败";
-    els.reportResult.innerHTML =
-      error.status === 428 && error.payload
-        ? renderModelRequired(error.payload)
-        : `<p class="error-state">${escapeHtml(error.message)}</p>`;
+    els.reportResult.innerHTML = error.status === 428 && error.payload ? renderModelRequired(error.payload) : `<p class="error-state">${escapeHtml(error.message)}</p>`;
   } finally {
     els.generateReportBtn.disabled = false;
   }
+}
+
+function generateReport() {
+  return generateReportRequest();
 }
 
 function selectedResidentIds() {
@@ -733,10 +743,7 @@ async function ask() {
     state.chatMessages.push({
       role: "assistant",
       text: error.payload?.answer || error.message,
-      html:
-        error.status === 428 && error.payload
-          ? renderModelRequired(error.payload)
-          : `<p class="error-state">${escapeHtml(error.message)}</p>`,
+      html: error.status === 428 && error.payload ? renderModelRequired(error.payload) : `<p class="error-state">${escapeHtml(error.message)}</p>`,
     });
     renderChatMessages();
   } finally {
@@ -753,21 +760,6 @@ async function openResidentDetail(residentId) {
     els.detailName.textContent = detail.display_name || detail.respondent_id;
     els.residentDetail.innerHTML = renderResidentDetail(detail);
   } catch (error) {
-    const resident = state.residents.find((item) => item.respondent_id === residentId);
-    if (resident) {
-      els.detailName.textContent = residentTitle(resident);
-      els.residentDetail.innerHTML = renderResidentDetail({
-        respondent_id: resident.respondent_id,
-        display_name: resident.display_name,
-        current_phone_raw: resident.current_phone_raw,
-        base_profile: resident.profile || {},
-        life_context: resident.profile || {},
-        mobile_decision_model: resident.psychological_model || resident.profile || {},
-        representative_quotes: resident.representative_quotes || [],
-        evidence_coverage: resident.evidence_coverage || {},
-      });
-      return;
-    }
     els.residentDetail.innerHTML = `<p class="error-state">${escapeHtml(error.message || "居民详情读取失败")}</p>`;
   }
 }
@@ -800,6 +792,15 @@ function renderResidentDetail(detail) {
   ].join("");
 }
 
+function isReadableTextFile(file) {
+  const name = file.name.toLowerCase();
+  return (
+    file.type.startsWith("text/") ||
+    ["application/json", "application/csv"].includes(file.type) ||
+    [".txt", ".md", ".csv", ".json"].some((suffix) => name.endsWith(suffix))
+  );
+}
+
 async function readSelectedFiles() {
   const files = [...(els.importFile.files || [])];
   const items = [];
@@ -807,10 +808,24 @@ async function readSelectedFiles() {
     items.push({
       display_name: file.name.replace(/\.[^.]+$/, "") || `批量素材 ${index + 1}`,
       source_filename: file.name,
-      material_text: await file.text(),
+      material_text: isReadableTextFile(file) ? await file.text() : "",
     });
   }
   return items;
+}
+
+async function readKnowledgeAttachments() {
+  const files = [...(els.knowledgeFileInput.files || [])];
+  const attachments = [];
+  for (const file of files) {
+    attachments.push({
+      name: file.name,
+      type: file.type || "application/octet-stream",
+      size: file.size,
+      text: isReadableTextFile(file) ? await file.text() : "",
+    });
+  }
+  return attachments;
 }
 
 async function submitUserImport(event) {
@@ -861,6 +876,28 @@ async function submitProject(event) {
   }
 }
 
+async function submitKnowledge(event) {
+  event.preventDefault();
+  els.knowledgeStatus.textContent = "正在保存到知识库...";
+  try {
+    const attachments = await readKnowledgeAttachments();
+    const payload = await api("/api/knowledge-import", {
+      method: "POST",
+      body: JSON.stringify({
+        title: els.knowledgeTitleInput.value,
+        text: els.knowledgeTextInput.value,
+        tags: els.knowledgeTagsInput.value,
+        attachments,
+      }),
+    });
+    els.knowledgeStatus.textContent = `已保存 ${payload.imported_count} 条知识`;
+    els.knowledgeForm.reset();
+    await loadBasics();
+  } catch (error) {
+    els.knowledgeStatus.textContent = error.message;
+  }
+}
+
 function setView(viewName) {
   state.activeView = viewName;
   $$(".nav-item").forEach((button) => button.classList.toggle("active", button.dataset.view === viewName));
@@ -888,7 +925,6 @@ async function loadBasics() {
   const health = await fetch("/api/health").then((response) => response.json());
   els.healthBadge.textContent = health.has_deepseek_key ? "大模型已接入" : "大模型未接入";
   els.healthBadge.className = `status-pill ${health.has_deepseek_key ? "ready" : "warn"}`;
-
   const [overview, residents, projects, survey] = await Promise.all([
     api("/api/town-overview"),
     api("/api/residents"),
@@ -912,9 +948,7 @@ function showLoadError(error) {
 }
 
 function bindEvents() {
-  els.sidebarToggle.addEventListener("click", () => {
-    els.appShell.classList.toggle("sidebar-collapsed");
-  });
+  els.sidebarToggle.addEventListener("click", () => els.appShell.classList.toggle("sidebar-collapsed"));
   $$(".nav-item").forEach((button) => button.addEventListener("click", () => setView(button.dataset.view)));
   $$("[data-manage-mode]").forEach((button) => button.addEventListener("click", () => setManageMode(button.dataset.manageMode)));
   $$("[data-mode]").forEach((button) => button.addEventListener("click", () => setChatMode(button.dataset.mode)));
@@ -939,15 +973,11 @@ function bindEvents() {
     els.subjectivityValue.textContent = els.subjectivityLevel.value;
   });
   els.selectAllResidents.addEventListener("change", () => {
-    state.selectedResidentIds = els.selectAllResidents.checked
-      ? new Set(state.residents.map((resident) => resident.respondent_id))
-      : new Set();
+    state.selectedResidentIds = els.selectAllResidents.checked ? new Set(state.residents.map((resident) => resident.respondent_id)) : new Set();
     renderParticipantList();
   });
   els.selectAllReportResidents.addEventListener("change", () => {
-    state.reportSelectedResidentIds = els.selectAllReportResidents.checked
-      ? new Set(state.residents.map((resident) => resident.respondent_id))
-      : new Set();
+    state.reportSelectedResidentIds = els.selectAllReportResidents.checked ? new Set(state.residents.map((resident) => resident.respondent_id)) : new Set();
     renderReportResidentList();
   });
   els.participantList.addEventListener("change", (event) => {
@@ -967,6 +997,12 @@ function bindEvents() {
   els.convergeOriginBtn.addEventListener("click", convergeOriginUser);
   els.userImportForm.addEventListener("submit", submitUserImport);
   els.projectForm.addEventListener("submit", submitProject);
+  els.openKnowledgeDialogBtn.addEventListener("click", () => {
+    els.knowledgeStatus.textContent = "";
+    els.knowledgeDialog.showModal();
+  });
+  els.closeKnowledgeDialogBtn.addEventListener("click", () => els.knowledgeDialog.close());
+  els.knowledgeForm.addEventListener("submit", submitKnowledge);
   els.closeDetailBtn.addEventListener("click", () => els.residentDialog.close());
   els.residentList.addEventListener("click", (event) => {
     const card = event.target.closest("[data-resident-id]");

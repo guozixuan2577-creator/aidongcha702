@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>AI 洞察小镇 aidongcha2-1</title>
+    <title>AI 洞察小镇</title>
     <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
@@ -11,9 +11,9 @@
       <aside class="sidebar" aria-label="主导航">
         <button id="sidebarToggle" class="sidebar-toggle" type="button" title="收起或展开侧边栏">‹</button>
         <div class="brand-block">
-          <p class="eyebrow">aidongcha2-1</p>
+          <p class="eyebrow">AI Insights Town</p>
           <h1>用户小镇</h1>
-          <span id="healthBadge" class="status-pill">大模型检测中</span>
+          <span id="healthBadge" class="status-pill">模型检测中</span>
         </div>
         <nav class="nav-list">
           <button class="nav-item active" type="button" data-view="dashboard"><span>看板</span></button>
@@ -33,7 +33,7 @@
             <button id="refreshBtn" class="ghost-button" type="button">刷新</button>
           </div>
           <div id="overviewGrid" class="metric-grid"></div>
-          <section class="section-band">
+          <section class="section-band projects-section">
             <div class="section-head">
               <h3>调研项目</h3>
               <span id="projectCount" class="status-pill">0 项</span>
@@ -42,10 +42,13 @@
           </section>
           <section class="section-band">
             <div class="section-head">
-              <h3>问卷人口概况</h3>
+              <div>
+                <h3>问卷人口概况</h3>
+                <p class="section-note">新增定量用户后会自动刷新。</p>
+              </div>
               <span class="status-pill">聚合展示</span>
             </div>
-            <div id="surveyInsights" class="insight-grid"></div>
+            <div id="surveyInsights" class="survey-chart-grid"></div>
           </section>
         </section>
 
@@ -59,6 +62,7 @@
           <div class="segmented" role="tablist" aria-label="管理类型">
             <button class="segment active" data-manage-mode="user" type="button">新增用户</button>
             <button class="segment" data-manage-mode="project" type="button">新增调研项目</button>
+            <button id="openKnowledgeDialogBtn" class="segment" type="button">新增知识库</button>
           </div>
 
           <form id="userImportForm" class="form-surface">
@@ -201,7 +205,7 @@
                 <textarea id="questionInput" rows="1" placeholder="输入消息，或上传文档..."></textarea>
                 <button id="askBtn" class="primary-button send-button" type="button">发送</button>
               </div>
-              <p class="section-note">支持连续追问；系统会结合当前对话上下文、用户库、知识库和问卷汇总回答。</p>
+              <p class="section-note">系统会结合当前对话上下文、用户库、知识库和问卷汇总回答。</p>
             </section>
           </section>
 
@@ -296,6 +300,41 @@
         </div>
         <div id="residentDetail" class="detail-grid"></div>
       </div>
+    </dialog>
+
+    <dialog id="knowledgeDialog" class="modal">
+      <form id="knowledgeForm" class="modal-body">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Knowledge Base</p>
+            <h2>新增知识库</h2>
+          </div>
+          <button id="closeKnowledgeDialogBtn" class="ghost-button" type="button">关闭</button>
+        </div>
+        <div class="form-grid knowledge-form-grid">
+          <label class="field wide">
+            <span>知识标题</span>
+            <input id="knowledgeTitleInput" type="text" required placeholder="例如：NOTE70 渠道反馈、竞品门店观察" />
+          </label>
+          <label class="field">
+            <span>标签</span>
+            <input id="knowledgeTagsInput" type="text" placeholder="用逗号分隔，例如 渠道, 竞品, HOT70" />
+          </label>
+        </div>
+        <label class="field">
+          <span>知识文本 / 对话内容</span>
+          <textarea id="knowledgeTextInput" rows="8" placeholder="粘贴对话、会议纪要、市场观察或对附件的说明。"></textarea>
+        </label>
+        <label class="field">
+          <span>附件</span>
+          <input id="knowledgeFileInput" type="file" multiple accept=".txt,.md,.csv,.json,.pdf,.doc,.docx,image/*" />
+        </label>
+        <p class="section-note">文本类文件会读取正文；图片、PDF、Word 会先作为附件元信息进入知识库。</p>
+        <div class="button-row">
+          <button class="primary-button" type="submit">保存到知识库</button>
+          <span id="knowledgeStatus" class="status-text"></span>
+        </div>
+      </form>
     </dialog>
 
     <script src="/app.js" type="module"></script>

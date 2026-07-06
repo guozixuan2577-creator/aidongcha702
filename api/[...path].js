@@ -5,6 +5,7 @@ import {
   generateInsightReport,
   getResidentProfile,
   hasDeepSeekKey,
+  importKnowledgeMaterial,
   importUserMaterial,
   loadTownState,
   publicResident,
@@ -130,6 +131,12 @@ export default async function handler(req, res) {
     if (req.method === "POST" && resource === "import-user") {
       const body = await readBody(req);
       const result = await importUserMaterial(state, body);
+      return send(res, result.status, result.body);
+    }
+
+    if (req.method === "POST" && resource === "knowledge-import") {
+      const body = await readBody(req);
+      const result = await importKnowledgeMaterial(state, body);
       return send(res, result.status, result.body);
     }
 
