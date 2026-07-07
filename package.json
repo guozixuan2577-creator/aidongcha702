@@ -4,6 +4,9 @@
   "private": true,
   "description": "Vercel-ready Pakistan mobile user town with resident brain APIs.",
   "type": "module",
+  "dependencies": {
+    "@vercel/blob": "^1.1.1"
+  },
   "scripts": {
     "start": "node server/run.js",
     "check": "node --check lib/town-core.js && node --check api/[...path].js && node --check public/app.js",
