@@ -995,6 +995,52 @@ button:disabled {
   grid-column: 1 / -1;
 }
 
+.empathy-card {
+  border-color: rgba(49, 111, 92, 0.28);
+  background: #f7fbf8;
+}
+
+.empathy-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.quote-line {
+  margin-top: 12px;
+  padding-left: 12px;
+  border-left: 3px solid var(--accent);
+  color: var(--muted);
+}
+
+.empathy-list {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.empathy-table {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.4fr;
+  gap: 1px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--line);
+}
+
+.empathy-table > div {
+  min-width: 0;
+  padding: 10px;
+  background: #fff;
+  word-break: break-word;
+}
+
+.empathy-table > div:nth-child(-n + 3) {
+  font-weight: 700;
+  background: #eef5f1;
+}
+
 .hidden {
   display: none;
 }
@@ -1043,7 +1089,8 @@ button:disabled {
   .form-grid,
   .chat-controls,
   .conversation-composer,
-  .detail-grid {
+  .detail-grid,
+  .empathy-table {
     grid-template-columns: 1fr;
   }
 

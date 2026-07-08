@@ -401,7 +401,11 @@ function renderResidents() {
   els.residentList.innerHTML = state.residents
     .map((resident) => {
       const profile = resident.profile || {};
-      const featureText = [...(profile.valued_features || []).slice(0, 3), ...(profile.phone_usage_scenario || []).slice(0, 2)].join(" / ");
+      const featureText = [
+        ...(profile.tags || resident.tags || []).slice(0, 3),
+        ...(profile.valued_features || []).slice(0, 2),
+        ...(profile.phone_usage_scenario || []).slice(0, 1),
+      ].join(" / ");
       return `
         <button class="resident-card" type="button" data-resident-id="${escapeHtml(resident.respondent_id)}">
           <h3>${escapeHtml(residentTitle(resident))}</h3>
@@ -773,7 +777,7 @@ function textBlock(title, value, full = false) {
   `;
 }
 
-function renderResidentDetail(detail) {
+function renderResidentDetailLegacy(detail) {
   const base = detail.base_profile || {};
   const life = detail.life_context || {};
   const decision = detail.mobile_decision_model || {};
@@ -792,6 +796,109 @@ function renderResidentDetail(detail) {
   ].join("");
 }
 
+function renderListBlock(title, values = []) {
+  const items = (values || []).filter(Boolean).slice(0, 8);
+  if (!items.length) return "";
+  return `
+    <div class="detail-block">
+      <h3>${escapeHtml(title)}</h3>
+      <ul class="empathy-list">${items.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>
+    </div>
+  `;
+}
+
+function renderEvaluationFactors(items = []) {
+  const rows = (items || []).filter(Boolean).slice(0, 8);
+  if (!rows.length) return "";
+  return `
+    <div class="detail-block full">
+      <h3>关注主题 / 诉求点 / 评估因子</h3>
+      <div class="empathy-table">
+        <div>关注主题</div><div>诉求点</div><div>评估因子</div>
+        ${rows
+          .map(
+            (item) => `
+              <div>${escapeHtml(item.topic || "")}</div>
+              <div>${escapeHtml(item.need || "")}</div>
+              <div>${escapeHtml(item.factor || "")}</div>
+            `,
+          )
+          .join("")}
+      </div>
+    </div>
+  `;
+}
+
+function renderEmpathyCard(card, detail) {
+  if (!card) return "";
+  const profile = card.basic_profile || {};
+  const views = card.views || {};
+  const journey = card.purchase_journey || {};
+  const decision = card.decision_mode || {};
+  const concerns = card.concerns || {};
+  return `
+    <section class="empathy-card detail-block full">
+      <div class="empathy-head">
+        <div>
+          <p class="eyebrow">Empathy Card</p>
+          <h3>${escapeHtml(card.snapshot?.one_sentence_summary || detail.display_name || "用户共情卡")}</h3>
+        </div>
+        ${tags([...(detail.tags || []).slice(0, 5), card.snapshot?.confidence ? `置信度: ${card.snapshot.confidence}` : ""])}
+      </div>
+      <p class="quote-line">${escapeHtml(card.snapshot?.classic_quote || "访谈未提及")}</p>
+    </section>
+    ${textBlock("共情基础画像", [
+      profile.birth_decade,
+      profile.growth_place,
+      profile.family_background,
+      profile.education,
+      profile.living_place,
+      profile.occupation_social_circle,
+      profile.income,
+      profile.elder_child_status,
+      profile.house_car_status,
+    ].filter(Boolean).join(" / "))}
+    ${textBlock("消费观 / 科技观 / 品牌观", [views.consumption_view, views.technology_view, views.brand_view].filter(Boolean).join("\n"))}
+    ${textBlock("购买路径关键触点", [
+      journey.learn ? `了解: ${journey.learn}` : "",
+      journey.attract ? `吸引: ${journey.attract}` : "",
+      journey.ask ? `询问: ${journey.ask}` : "",
+      journey.buy ? `购买: ${journey.buy}` : "",
+      journey.advocate ? `拥护: ${journey.advocate}` : "",
+    ].filter(Boolean).join("\n"), true)}
+    ${textBlock("购机决策模式", [
+      decision.dominant ? `主导模式: ${decision.dominant}` : "",
+      ...(decision.options || []).map((item) => `相关模式: ${item}`),
+      decision.explanation,
+    ].filter(Boolean).join("\n"))}
+    ${textBlock("手机意味着什么", card.phone_meaning)}
+    ${renderListBlock("关注主题", concerns.themes || [])}
+    ${renderListBlock("诉求点", concerns.needs || [])}
+    ${renderEvaluationFactors(concerns.evaluation_factors || [])}
+    ${textBlock("证据引用", (card.evidence_refs || []).map((item) => `${item.claim || "判断"}: ${item.evidence || ""}`).join("\n"), true)}
+  `;
+}
+
+function renderResidentDetail(detail) {
+  const base = detail.base_profile || {};
+  const life = detail.life_context || {};
+  const decision = detail.mobile_decision_model || {};
+  const quotes = detail.representative_quotes || [];
+  return [
+    renderEmpathyCard(detail.empathy_card, detail),
+    textBlock("基础画像", [base.occupation_or_role, base.city_or_area, detail.current_phone_raw].filter(Boolean).join(" / ")),
+    textBlock("生活背景", life.daily_routine || base.family_context || base.future_goal),
+    textBlock("购机判断", [
+      ...(decision.valued_features || []),
+      decision.price_sensitivity ? `价格敏感: ${decision.price_sensitivity}` : "",
+      ...(decision.trust_sources || []).map((item) => `信任来源: ${item}`),
+    ]),
+    textBlock("代表性证据", quotes.map((item) => item.quote_display_text || item.supporting_quote || item.quote || item).slice(0, 4), true),
+    textBlock("证据覆盖", JSON.stringify(detail.evidence_coverage || {}, null, 2), true),
+    textBlock("不要推断超过", decision.do_not_infer_beyond || base.do_not_infer_beyond, true),
+  ].filter(Boolean).join("");
+}
+
 function isReadableTextFile(file) {
   const name = file.name.toLowerCase();
   return (
@@ -799,6 +906,20 @@ function isReadableTextFile(file) {
     ["application/json", "application/csv"].includes(file.type) ||
     [".txt", ".md", ".csv", ".json"].some((suffix) => name.endsWith(suffix))
   );
+}
+
+function isAudioFile(file) {
+  const name = file.name.toLowerCase();
+  return file.type.startsWith("audio/") || file.type === "video/mp4" || [".mp3", ".m4a", ".wav", ".webm", ".ogg", ".mp4"].some((suffix) => name.endsWith(suffix));
+}
+
+function readFileAsDataUrl(file) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => resolve(String(reader.result || ""));
+    reader.onerror = () => reject(reader.error || new Error("File read failed"));
+    reader.readAsDataURL(file);
+  });
 }
 
 async function readSelectedFiles() {
@@ -810,6 +931,28 @@ async function readSelectedFiles() {
       source_filename: file.name,
       material_text: isReadableTextFile(file) ? await file.text() : "",
     });
+  }
+  return items;
+}
+
+async function readSelectedFilesWithAudio() {
+  const files = [...(els.importFile.files || [])];
+  const items = [];
+  for (const [index, file] of files.entries()) {
+    const item = {
+      display_name: file.name.replace(/\.[^.]+$/, "") || `Imported material ${index + 1}`,
+      source_filename: file.name,
+      material_text: isReadableTextFile(file) ? await file.text() : "",
+    };
+    if (isAudioFile(file)) {
+      item.audio_attachment = {
+        name: file.name,
+        type: file.type || "application/octet-stream",
+        size: file.size,
+        data_url: await readFileAsDataUrl(file),
+      };
+    }
+    items.push(item);
   }
   return items;
 }
@@ -832,7 +975,7 @@ async function submitUserImport(event) {
   event.preventDefault();
   els.importStatus.textContent = "正在批量导入并自动处理...";
   try {
-    const fileItems = await readSelectedFiles();
+    const fileItems = await readSelectedFilesWithAudio();
     const manualText = els.importMaterialText.value.trim();
     const manualItems = manualText ? [{ display_name: els.importDisplayName.value || "手动输入素材", material_text: manualText }] : [];
     const items = [...fileItems, ...manualItems];
