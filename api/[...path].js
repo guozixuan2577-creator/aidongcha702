@@ -155,9 +155,16 @@ export default async function handler(req, res) {
     }
 
     if (req.method === "GET" && resource === "residents" && id) {
-      const profile = getResidentProfile(state, id);
+      const profile = getResidentProfile(state, decodeURIComponent(id));
       if (!profile) return send(res, 404, { error: "Resident not found." });
-      return send(res, 200, publicResidentDetail(profile));
+      try {
+        return send(res, 200, publicResidentDetail(profile));
+      } catch (error) {
+        return send(res, 500, {
+          error: "Resident detail serialization failed.",
+          message: error instanceof Error ? error.message : String(error),
+        });
+      }
     }
 
     if (req.method === "POST" && resource === "ask-resident") {

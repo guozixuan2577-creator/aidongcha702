@@ -187,9 +187,15 @@ async function api(path, options = {}) {
   const method = (options.method || "GET").toUpperCase();
   const headers = method === "GET" ? { ...(options.headers || {}) } : { "content-type": "application/json", ...(options.headers || {}) };
   const response = await fetch(path, { ...options, headers });
-  const data = await response.json().catch(() => ({}));
+  const rawText = await response.text();
+  let data = {};
+  try {
+    data = rawText ? JSON.parse(rawText) : {};
+  } catch {
+    data = { message: rawText.slice(0, 240) };
+  }
   if (!response.ok) {
-    const error = new Error(data.message || data.answer || data.error || "Request failed");
+    const error = new Error(data.message || data.answer || data.error || `Request failed (${response.status})`);
     error.status = response.status;
     error.payload = data;
     throw error;
@@ -764,6 +770,26 @@ async function openResidentDetail(residentId) {
     els.detailName.textContent = detail.display_name || detail.respondent_id;
     els.residentDetail.innerHTML = renderResidentDetail(detail);
   } catch (error) {
+    const fallback = state.residents.find((resident) => resident.respondent_id === residentId);
+    if (fallback) {
+      els.detailName.textContent = fallback.display_name || fallback.respondent_id;
+      els.residentDetail.innerHTML = [
+        `<p class="error-state">详情接口暂时读取失败，先显示用户库摘要：${escapeHtml(error.message || "Request failed")}</p>`,
+        renderResidentDetail({
+          respondent_id: fallback.respondent_id,
+          display_name: fallback.display_name,
+          current_phone_raw: fallback.current_phone_raw,
+          base_profile: fallback.profile || {},
+          life_context: fallback.profile || {},
+          mobile_decision_model: fallback.psychological_model || {},
+          representative_quotes: fallback.representative_quotes || [],
+          evidence_coverage: fallback.evidence_coverage || {},
+          tags: fallback.tags || fallback.profile?.tags || [],
+          empathy_card: fallback.empathy_card || null,
+        }),
+      ].join("");
+      return;
+    }
     els.residentDetail.innerHTML = `<p class="error-state">${escapeHtml(error.message || "居民详情读取失败")}</p>`;
   }
 }
