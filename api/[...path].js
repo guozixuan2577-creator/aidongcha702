@@ -2,6 +2,7 @@ import {
   askTown,
   authStatus,
   createResearchProject,
+  deleteResidentFromKnowledge,
   generateInsightReport,
   getResidentProfile,
   hasDeepSeekKey,
@@ -19,7 +20,7 @@ import {
 
 function setCors(res) {
   res.setHeader("Access-Control-Allow-Origin", "*");
-  res.setHeader("Access-Control-Allow-Methods", "GET,POST,OPTIONS");
+  res.setHeader("Access-Control-Allow-Methods", "GET,POST,DELETE,OPTIONS");
   res.setHeader("Access-Control-Allow-Headers", "content-type,authorization,x-api-token");
 }
 
@@ -165,6 +166,12 @@ export default async function handler(req, res) {
           message: error instanceof Error ? error.message : String(error),
         });
       }
+    }
+
+    if (req.method === "DELETE" && resource === "residents" && id) {
+      const body = await readBody(req);
+      const result = await deleteResidentFromKnowledge(state, decodeURIComponent(id), body);
+      return send(res, result.status, result.body);
     }
 
     if (req.method === "POST" && resource === "ask-resident") {

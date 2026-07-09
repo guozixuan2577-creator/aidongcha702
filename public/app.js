@@ -11,6 +11,7 @@ const state = {
   chatMessages: [],
   conversations: [],
   activeConversationId: "",
+  activeResidentId: "",
   lastReportPayload: null,
 };
 
@@ -59,8 +60,16 @@ const els = {
   projectStatus: $("#projectStatus"),
   residentDialog: $("#residentDialog"),
   closeDetailBtn: $("#closeDetailBtn"),
+  deleteResidentBtn: $("#deleteResidentBtn"),
   detailName: $("#detailName"),
   residentDetail: $("#residentDetail"),
+  deleteResidentDialog: $("#deleteResidentDialog"),
+  deleteResidentForm: $("#deleteResidentForm"),
+  closeDeleteResidentDialogBtn: $("#closeDeleteResidentDialogBtn"),
+  deleteResidentPrompt: $("#deleteResidentPrompt"),
+  deleteResidentConfirmInput: $("#deleteResidentConfirmInput"),
+  confirmDeleteResidentBtn: $("#confirmDeleteResidentBtn"),
+  deleteResidentStatus: $("#deleteResidentStatus"),
   openKnowledgeDialogBtn: $("#openKnowledgeDialogBtn"),
   knowledgeDialog: $("#knowledgeDialog"),
   knowledgeForm: $("#knowledgeForm"),
@@ -762,6 +771,7 @@ async function ask() {
 }
 
 async function openResidentDetail(residentId) {
+  state.activeResidentId = residentId;
   els.detailName.textContent = "读取中";
   els.residentDetail.innerHTML = `<p class="empty-state">正在读取居民详情...</p>`;
   els.residentDialog.showModal();
@@ -791,6 +801,46 @@ async function openResidentDetail(residentId) {
       return;
     }
     els.residentDetail.innerHTML = `<p class="error-state">${escapeHtml(error.message || "居民详情读取失败")}</p>`;
+  }
+}
+
+function openDeleteResidentDialog() {
+  const residentId = state.activeResidentId;
+  if (!residentId) return;
+  const resident = state.residents.find((item) => item.respondent_id === residentId);
+  const name = residentTitle(resident || { respondent_id: residentId });
+  els.deleteResidentPrompt.textContent = `将从知识库中永久删除“${name}”。删除后，对话、报告和用户列表都不会再使用该用户。`;
+  els.deleteResidentConfirmInput.value = "";
+  els.confirmDeleteResidentBtn.disabled = true;
+  els.deleteResidentStatus.textContent = "";
+  els.deleteResidentDialog.showModal();
+  els.deleteResidentConfirmInput.focus();
+}
+
+async function deleteActiveResident(event) {
+  event.preventDefault();
+  const residentId = state.activeResidentId;
+  if (!residentId) return;
+  if (els.deleteResidentConfirmInput.value.trim() !== "确认删除") {
+    els.deleteResidentStatus.textContent = "请输入：确认删除";
+    return;
+  }
+  els.confirmDeleteResidentBtn.disabled = true;
+  els.deleteResidentStatus.textContent = "正在删除...";
+  try {
+    await api(`/api/residents/${encodeURIComponent(residentId)}`, {
+      method: "DELETE",
+      body: JSON.stringify({ confirmation: "确认删除" }),
+    });
+    state.selectedResidentIds.delete(residentId);
+    state.reportSelectedResidentIds.delete(residentId);
+    state.activeResidentId = "";
+    els.deleteResidentDialog.close();
+    els.residentDialog.close();
+    await loadBasics();
+  } catch (error) {
+    els.deleteResidentStatus.textContent = error.message;
+    els.confirmDeleteResidentBtn.disabled = els.deleteResidentConfirmInput.value.trim() !== "确认删除";
   }
 }
 
@@ -1173,6 +1223,12 @@ function bindEvents() {
   els.closeKnowledgeDialogBtn.addEventListener("click", () => els.knowledgeDialog.close());
   els.knowledgeForm.addEventListener("submit", submitKnowledge);
   els.closeDetailBtn.addEventListener("click", () => els.residentDialog.close());
+  els.deleteResidentBtn.addEventListener("click", openDeleteResidentDialog);
+  els.closeDeleteResidentDialogBtn.addEventListener("click", () => els.deleteResidentDialog.close());
+  els.deleteResidentConfirmInput.addEventListener("input", () => {
+    els.confirmDeleteResidentBtn.disabled = els.deleteResidentConfirmInput.value.trim() !== "确认删除";
+  });
+  els.deleteResidentForm.addEventListener("submit", deleteActiveResident);
   els.residentList.addEventListener("click", (event) => {
     const card = event.target.closest("[data-resident-id]");
     if (card) openResidentDetail(card.dataset.residentId);

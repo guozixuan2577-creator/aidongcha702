@@ -524,6 +524,22 @@ button {
   font-weight: 800;
 }
 
+.danger-button {
+  min-height: 38px;
+  border: 1px solid #ba3b36;
+  border-radius: 8px;
+  background: #ba3b36;
+  color: #ffffff;
+  padding: 0 13px;
+  font-weight: 800;
+}
+
+.danger-button:disabled {
+  cursor: not-allowed;
+  border-color: #e0b9b6;
+  background: #e0b9b6;
+}
+
 .ghost-button:hover,
 .segment:hover {
   border-color: var(--green);
@@ -710,8 +726,8 @@ input[type="range"] {
 
 .conversation-panel {
   display: grid;
-  grid-template-rows: auto auto auto minmax(340px, 1fr) auto auto;
-  min-height: 720px;
+  grid-template-rows: auto auto auto minmax(180px, auto) auto auto;
+  min-height: 0;
   padding: 22px;
 }
 
@@ -732,8 +748,8 @@ input[type="range"] {
 }
 
 .conversation-thread {
-  min-height: 360px;
-  max-height: 560px;
+  min-height: 180px;
+  max-height: min(52vh, 520px);
   overflow: auto;
   padding: 10px 0 18px;
   border-bottom: 1px solid var(--line);

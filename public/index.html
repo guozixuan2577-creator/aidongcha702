@@ -296,10 +296,34 @@
             <p class="eyebrow">Resident Detail</p>
             <h2 id="detailName">居民详情</h2>
           </div>
-          <button id="closeDetailBtn" class="ghost-button" type="button">关闭</button>
+          <div class="button-row">
+            <button id="deleteResidentBtn" class="danger-button" type="button">永久删除</button>
+            <button id="closeDetailBtn" class="ghost-button" type="button">关闭</button>
+          </div>
         </div>
         <div id="residentDetail" class="detail-grid"></div>
       </div>
+    </dialog>
+
+    <dialog id="deleteResidentDialog" class="modal">
+      <form id="deleteResidentForm" class="modal-body">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Delete Resident</p>
+            <h2>永久删除用户</h2>
+          </div>
+          <button id="closeDeleteResidentDialogBtn" class="ghost-button" type="button">关闭</button>
+        </div>
+        <p id="deleteResidentPrompt" class="section-note"></p>
+        <label class="field">
+          <span>请输入 确认删除</span>
+          <input id="deleteResidentConfirmInput" type="text" autocomplete="off" />
+        </label>
+        <div class="button-row">
+          <button id="confirmDeleteResidentBtn" class="danger-button" type="submit" disabled>确认永久删除</button>
+          <span id="deleteResidentStatus" class="status-text"></span>
+        </div>
+      </form>
     </dialog>
 
     <dialog id="knowledgeDialog" class="modal">
