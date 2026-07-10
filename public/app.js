@@ -1,4 +1,4 @@
-const state = {
+﻿const state = {
   activeView: "dashboard",
   manageMode: "user",
   chatMode: "single",
@@ -122,7 +122,7 @@ async function api(path, options = {}) {
   return data;
 }
 
-function compactText(value, fallback = "暂无明确证据") {
+function compactText(value, fallback = "鏆傛棤鏄庣‘璇佹嵁") {
   if (Array.isArray(value)) return value.filter(Boolean).slice(0, 6).join(" / ") || fallback;
   return value || fallback;
 }
@@ -156,14 +156,14 @@ function distributionTags(items, limit = 6) {
 function renderDashboard() {
   const overview = state.overview || {};
   els.overviewGrid.innerHTML = [
-    renderMetric(overview.deep_resident_count || 0, "深访居民"),
-    renderMetric(overview.survey_population_count || 0, "问卷人口"),
-    renderMetric(overview.research_project_count || 0, "调研项目"),
-    renderMetric(overview.valid_evidence_count || 0, "可用深访证据"),
-    renderMetric(overview.market_knowledge_count || 0, "市场知识"),
+    renderMetric(overview.deep_resident_count || 0, "娣辫灞呮皯"),
+    renderMetric(overview.survey_population_count || 0, "闂嵎浜哄彛"),
+    renderMetric(overview.research_project_count || 0, "璋冪爺椤圭洰"),
+    renderMetric(overview.valid_evidence_count || 0, "鍙敤娣辫璇佹嵁"),
+    renderMetric(overview.market_knowledge_count || 0, "甯傚満鐭ヨ瘑"),
     renderMetric(overview.material_totals?.qualitative || 0, "定性素材"),
-    renderMetric(overview.material_totals?.quantitative || 0, "定量素材"),
-    renderMetric((overview.current_research_rounds || []).join(" / ") || "暂无", "当前轮次"),
+    renderMetric(overview.material_totals?.quantitative || 0, "瀹氶噺绱犳潗"),
+    renderMetric((overview.current_research_rounds || []).join(" / ") || "鏆傛棤", "褰撳墠杞"),
   ].join("");
   renderProjects();
   renderSurveyInsights();
@@ -177,18 +177,18 @@ function renderProjects() {
       (project) => `
         <article class="project-card">
           <h3>${escapeHtml(project.project_name || project.project_id)}</h3>
-          <p>${escapeHtml(project.description || "暂无备注")}</p>
+          <p>${escapeHtml(project.description || "鏆傛棤澶囨敞")}</p>
           ${tags([
-            `定性 ${project.qualitative_user_count || 0}`,
-            `定量 ${project.quantitative_user_count || 0}`,
+            `瀹氭€?${project.qualitative_user_count || 0}`,
+            `瀹氶噺 ${project.quantitative_user_count || 0}`,
             project.status || "active",
           ])}
         </article>
       `,
     )
     .join("");
-  els.projectList.innerHTML = html || `<p class="empty-state">暂无调研项目</p>`;
-  els.managementProjectList.innerHTML = html || `<p class="empty-state">暂无调研项目</p>`;
+  els.projectList.innerHTML = html || `<p class="empty-state">鏆傛棤璋冪爺椤圭洰</p>`;
+  els.managementProjectList.innerHTML = html || `<p class="empty-state">鏆傛棤璋冪爺椤圭洰</p>`;
   els.importProjectId.innerHTML = projects
     .map((project) => `<option value="${escapeHtml(project.project_id)}">${escapeHtml(project.project_name || project.project_id)}</option>`)
     .join("");
@@ -197,12 +197,12 @@ function renderProjects() {
 function renderSurveyInsights() {
   const distributions = state.surveySummary?.distributions || state.overview?.survey_distributions || {};
   const blocks = [
-    ["现用品牌", distributions.current_brand],
-    ["下次预算", distributions.next_budget_band],
-    ["考虑品牌", distributions.considered_brands],
-    ["功能偏好", distributions.benefit_priorities],
-    ["当前痛点", distributions.pain_points],
-    ["人群标签", distributions.segment_tags],
+    ["鐜扮敤鍝佺墝", distributions.current_brand],
+    ["涓嬫棰勭畻", distributions.next_budget_band],
+    ["鑰冭檻鍝佺墝", distributions.considered_brands],
+    ["鍔熻兘鍋忓ソ", distributions.benefit_priorities],
+    ["褰撳墠鐥涚偣", distributions.pain_points],
+    ["浜虹兢鏍囩", distributions.segment_tags],
   ];
   els.surveyInsights.innerHTML = blocks
     .map(
@@ -282,12 +282,12 @@ function renderResidents() {
       return `
         <button class="resident-card" type="button" data-resident-id="${escapeHtml(resident.respondent_id)}">
           <h3>${escapeHtml(residentTitle(resident))}</h3>
-          <p>${escapeHtml(resident.current_phone_raw || "当前手机未知")}</p>
-          <p>${escapeHtml(featureText || "查看居民详情")}</p>
+          <p>${escapeHtml(resident.current_phone_raw || "褰撳墠鎵嬫満鏈煡")}</p>
+          <p>${escapeHtml(featureText || "鏌ョ湅灞呮皯璇︽儏")}</p>
           ${tags([
             profile.occupation_or_role,
             profile.city_or_area,
-            profile.price_sensitivity ? `价格: ${profile.price_sensitivity}` : "",
+            profile.price_sensitivity ? `浠锋牸: ${profile.price_sensitivity}` : "",
             `${resident.evidence_count || 0} 条证据`,
           ])}
         </button>
@@ -308,9 +308,9 @@ function renderSurveyContext(context) {
   if (!context?.highlights?.length) return "";
   return `
     <article class="answer-card">
-      <h3>定量问卷人口层</h3>
+      <h3>瀹氶噺闂嵎浜哄彛灞?/h3>
       <div class="answer-meta">
-        <span class="status-pill ready">${escapeHtml(context.population_count || 0)} 个 survey-only 居民</span>
+        <span class="status-pill ready">${escapeHtml(context.population_count || 0)} 涓?survey-only 灞呮皯</span>
         <span class="status-pill">${escapeHtml(context.evidence_level || "survey_only_aggregate")}</span>
       </div>
       ${renderBasis(context.highlights)}
@@ -321,9 +321,9 @@ function renderSurveyContext(context) {
 function renderSingleAnswer(payload) {
   return `
     <article class="answer-card">
-      <h3>${escapeHtml(payload.answer_title || "居民回答")}</h3>
+      <h3>${escapeHtml(payload.answer_title || "灞呮皯鍥炵瓟")}</h3>
       <div class="answer-meta">
-        <span class="status-pill ready">${escapeHtml(payload.display_name || payload.resident_id || "居民")}</span>
+        <span class="status-pill ready">${escapeHtml(payload.display_name || payload.resident_id || "灞呮皯")}</span>
         <span class="status-pill">decision: ${escapeHtml(payload.decision || "conditional")}</span>
         <span class="status-pill">relevance: ${escapeHtml(payload.relevance_score ?? "-")}</span>
         <span class="status-pill">confidence: ${escapeHtml(payload.confidence_label || "-")}</span>
@@ -339,9 +339,9 @@ function renderTownAnswer(payload) {
   const groups = payload.resident_groups || {};
   const groupCards = [
     ["更可能接受", groups.accepted],
-    ["犹豫或有条件", groups.hesitant],
+    ["鐘硅鲍鎴栨湁鏉′欢", groups.hesitant],
     ["更可能拒绝", groups.rejected],
-    ["证据不足", groups.insufficient],
+    ["璇佹嵁涓嶈冻", groups.insufficient],
   ]
     .map(
       ([title, names]) => `
@@ -355,12 +355,12 @@ function renderTownAnswer(payload) {
   return `
     ${renderSurveyContext(payload.survey_context)}
     <article class="answer-card">
-      <h3>小镇访谈摘要</h3>
+      <h3>灏忛晣璁胯皥鎽樿</h3>
       <div class="answer-meta">
-        <span class="status-pill">已访谈 ${escapeHtml(payload.selected_resident_count ?? "-")} 个深访居民</span>
+        <span class="status-pill">宸茶璋?${escapeHtml(payload.selected_resident_count ?? "-")} 涓繁璁垮眳姘?/span>
         <span class="status-pill">${payload.survey_included ? "已包含定量问卷" : "未包含定量问卷"}</span>
       </div>
-      <p>${escapeHtml(payload.summary_answer || "暂无摘要").replaceAll("\n", "<br />")}</p>
+      <p>${escapeHtml(payload.summary_answer || "鏆傛棤鎽樿").replaceAll("\n", "<br />")}</p>
       <div class="insight-grid">${groupCards}</div>
     </article>
     ${(payload.resident_answers || []).map(renderSingleAnswer).join("")}
@@ -370,7 +370,7 @@ function renderTownAnswer(payload) {
 function renderModelRequired(payload) {
   return `
     <article class="answer-card">
-      <h3>${escapeHtml(payload.answer_title || "需要配置大模型")}</h3>
+      <h3>${escapeHtml(payload.answer_title || "闇€瑕侀厤缃ぇ妯″瀷")}</h3>
       <p>${escapeHtml(payload.answer || "请配置大模型 API Key。")}</p>
       ${renderBasis(payload.supporting_basis)}
     </article>
@@ -411,7 +411,7 @@ function syncActiveConversation() {
 
 function renderConversationList() {
   if (!state.conversations.length) {
-    els.conversationList.innerHTML = `<p class="empty-state">暂无对话</p>`;
+    els.conversationList.innerHTML = `<p class="empty-state">鏆傛棤瀵硅瘽</p>`;
     return;
   }
   els.conversationList.innerHTML = state.conversations
@@ -421,7 +421,7 @@ function renderConversationList() {
           <span class="conversation-icon">${conversation.mode === "town" ? "群" : "单"}</span>
           <span>
             <strong>${escapeHtml(conversation.title || "新对话")}</strong>
-            <small>${conversation.mode === "town" ? "群聊" : "单聊"} · ${escapeHtml(conversation.created_at || "")}</small>
+            <small>${conversation.mode === "town" ? "缇よ亰" : "鍗曡亰"} 路 ${escapeHtml(conversation.created_at || "")}</small>
           </span>
         </button>
       `,
@@ -447,7 +447,7 @@ function renderChatMessages() {
     els.activeConversationTitle.textContent = conversation?.title || "新对话";
   }
   if (!state.chatMessages.length) {
-    els.answerArea.innerHTML = `<p class="empty-state">这是一个可连续追问的对话框。输入问题后，后续提问会自动带上前文上下文。</p>`;
+    els.answerArea.innerHTML = `<p class="empty-state">杩欐槸涓€涓彲杩炵画杩介棶鐨勫璇濇銆傝緭鍏ラ棶棰樺悗锛屽悗缁彁闂細鑷姩甯︿笂鍓嶆枃涓婁笅鏂囥€?/p>`;
     return;
   }
   els.answerArea.innerHTML = `
@@ -466,7 +466,7 @@ function renderChatMessages() {
   `;
   syncActiveConversation();
   renderConversationList();
-  els.answerArea.scrollIntoView({ block: "end", behavior: "smooth" });
+  els.answerArea.scrollTop = els.answerArea.scrollHeight;
 }
 
 function chatContextText() {
@@ -481,14 +481,14 @@ function renderGeneratedReport(payload) {
   const sourceTags = [
     payload.report_type_label || payload.report_type,
     sources.user_library ? `用户库 ${sources.selected_resident_count || 0} 人` : "未使用用户库",
-    sources.knowledge_library ? "已链接知识库" : "未链接知识库",
+    sources.knowledge_library ? "宸查摼鎺ョ煡璇嗗簱" : "鏈摼鎺ョ煡璇嗗簱",
     sources.survey_summary ? "包含问卷汇总" : "未包含问卷汇总",
   ];
   return `
     <article id="printableReport" class="answer-card report-card">
-      <h3>${escapeHtml(payload.title || "用户洞察报告")}</h3>
+      <h3>${escapeHtml(payload.title || "鐢ㄦ埛娲炲療鎶ュ憡")}</h3>
       ${tags(sourceTags)}
-      ${payload.research_topic ? `<p class="report-topic"><strong>调研主题：</strong>${escapeHtml(payload.research_topic)}</p>` : ""}
+      ${payload.research_topic ? `<p class="report-topic"><strong>璋冪爺涓婚锛?/strong>${escapeHtml(payload.research_topic)}</p>` : ""}
       <p class="report-body">${escapeHtml(payload.report || "").replaceAll("\n", "<br />")}</p>
     </article>
   `;
@@ -497,11 +497,11 @@ function renderGeneratedReport(payload) {
 function renderGeneratedOutline(payload) {
   return `
     <article id="printableOutline" class="answer-card outline-card">
-      <h3>${escapeHtml(payload.title || "访谈大纲")}</h3>
+      <h3>${escapeHtml(payload.title || "璁胯皥澶х翰")}</h3>
       ${tags([
         payload.interview_topic ? `主题：${payload.interview_topic}` : "",
         payload.generated_at ? `生成时间：${new Date(payload.generated_at).toLocaleString("zh-CN")}` : "",
-        payload.revision_instruction ? "已按修改要求生成" : "初版大纲",
+        payload.revision_instruction ? "宸叉寜淇敼瑕佹眰鐢熸垚" : "鍒濈増澶х翰",
       ])}
       <p class="report-body">${escapeHtml(payload.outline || "").replaceAll("\n", "<br />")}</p>
     </article>
@@ -509,7 +509,7 @@ function renderGeneratedOutline(payload) {
 }
 
 function outlineDocumentHtml(payload) {
-  const title = escapeHtml(payload.title || "访谈大纲");
+  const title = escapeHtml(payload.title || "璁胯皥澶х翰");
   const topic = escapeHtml(payload.interview_topic || "");
   const body = escapeHtml(payload.outline || "").replaceAll("\n", "<br />");
   return `<!doctype html>
@@ -554,7 +554,7 @@ function exportOutlinePdf() {
 
 function exportOutlineWord() {
   if (!state.lastOutlinePayload) return;
-  const filename = `${safeFilename(state.lastOutlinePayload.interview_topic, "访谈大纲")}.doc`;
+  const filename = `${safeFilename(state.lastOutlinePayload.interview_topic, "璁胯皥澶х翰")}.doc`;
   downloadBlob(filename, outlineDocumentHtml(state.lastOutlinePayload), "application/msword;charset=utf-8");
 }
 
@@ -562,7 +562,7 @@ async function readOutlineFiles() {
   const files = [...(els.outlineInfoFile.files || [])];
   const chunks = [];
   for (const file of files) {
-    chunks.push(`【${file.name}】\n${await file.text()}`);
+    chunks.push(`銆?{file.name}銆慭n${await file.text()}`);
   }
   return chunks.join("\n\n");
 }
@@ -578,17 +578,17 @@ async function generateOutline(revisionInstruction = "") {
   const interviewTopic = els.outlineTopic.value.trim();
   const intervieweeInfo = els.outlineIntervieweeInfo.value.trim();
   if (!interviewTopic) {
-    els.outlineResult.innerHTML = `<p class="error-state">请先填写访谈主题。</p>`;
+    els.outlineResult.innerHTML = `<p class="error-state">璇峰厛濉啓璁胯皥涓婚銆?/p>`;
     return;
   }
   if (!intervieweeInfo) {
-    els.outlineResult.innerHTML = `<p class="error-state">请上传或粘贴访谈对象基本信息。</p>`;
+    els.outlineResult.innerHTML = `<p class="error-state">璇蜂笂浼犳垨绮樿创璁胯皥瀵硅薄鍩烘湰淇℃伅銆?/p>`;
     return;
   }
   els.generateOutlineBtn.disabled = true;
   els.reviseOutlineBtn.disabled = true;
-  els.outlineStatus.textContent = revisionInstruction ? "正在按修改要求重新生成..." : "正在生成访谈大纲...";
-  els.outlineResult.innerHTML = `<p class="empty-state">正在读取对象信息、访谈主题、方法论和知识库，生成可执行访谈大纲...</p>`;
+  els.outlineStatus.textContent = revisionInstruction ? "姝ｅ湪鎸変慨鏀硅姹傞噸鏂扮敓鎴?.." : "姝ｅ湪鐢熸垚璁胯皥澶х翰...";
+  els.outlineResult.innerHTML = `<p class="empty-state">姝ｅ湪璇诲彇瀵硅薄淇℃伅銆佽璋堜富棰樸€佹柟娉曡鍜岀煡璇嗗簱锛岀敓鎴愬彲鎵ц璁胯皥澶х翰...</p>`;
   try {
     const payload = await api("/api/generate-interview-outline", {
       method: "POST",
@@ -603,14 +603,14 @@ async function generateOutline(revisionInstruction = "") {
     els.exportOutlinePdfBtn.disabled = false;
     els.exportOutlineWordBtn.disabled = false;
     els.openOutlineRevisionBtn.disabled = false;
-    els.outlineStatus.textContent = `已生成：${payload.generated_at || ""}`;
+    els.outlineStatus.textContent = `宸茬敓鎴愶細${payload.generated_at || ""}`;
     if (els.outlineRevisionDialog.open) els.outlineRevisionDialog.close();
   } catch (error) {
     state.lastOutlinePayload = null;
     els.exportOutlinePdfBtn.disabled = true;
     els.exportOutlineWordBtn.disabled = true;
     els.openOutlineRevisionBtn.disabled = true;
-    els.outlineStatus.textContent = "生成失败";
+    els.outlineStatus.textContent = "鐢熸垚澶辫触";
     els.outlineResult.innerHTML =
       error.status === 428 && error.payload
         ? renderModelRequired(error.payload)
@@ -629,7 +629,7 @@ function exportReportPdf() {
 
 async function convergeOriginUser() {
   if (!state.lastReportPayload || state.lastReportPayload.report_type !== "target_convergence") {
-    els.reportResult.innerHTML += `<p class="error-state">请先生成一份目标用户收敛报告，再收敛原点用户。</p>`;
+    els.reportResult.innerHTML += `<p class="error-state">璇峰厛鐢熸垚涓€浠界洰鏍囩敤鎴锋敹鏁涙姤鍛婏紝鍐嶆敹鏁涘師鐐圭敤鎴枫€?/p>`;
     return;
   }
   const researchTopic = els.reportTopic.value.trim() || state.lastReportPayload.research_topic || "";
@@ -637,7 +637,7 @@ async function convergeOriginUser() {
   const selectedIds = els.reportUserScope.value === "selected" ? selectedReportResidentIds() : [];
   els.convergeOriginBtn.disabled = true;
   els.generateReportBtn.disabled = true;
-  els.reportStatus.textContent = "正在收敛原点用户...";
+  els.reportStatus.textContent = "姝ｅ湪鏀舵暃鍘熺偣鐢ㄦ埛...";
   try {
     const payload = await api("/api/generate-report", {
       method: "POST",
@@ -655,9 +655,9 @@ async function convergeOriginUser() {
     els.reportResult.innerHTML = renderGeneratedReport(payload);
     els.exportReportPdfBtn.disabled = false;
     els.convergeOriginBtn.disabled = true;
-    els.reportStatus.textContent = `已生成：${payload.generated_at || ""}`;
+    els.reportStatus.textContent = `宸茬敓鎴愶細${payload.generated_at || ""}`;
   } catch (error) {
-    els.reportStatus.textContent = "收敛失败";
+    els.reportStatus.textContent = "鏀舵暃澶辫触";
     els.reportResult.innerHTML =
       error.status === 428 && error.payload
         ? renderModelRequired(error.payload)
@@ -677,21 +677,21 @@ async function generateReport() {
   const includeUsers = els.reportUserScope.value !== "none";
   const selectedIds = els.reportUserScope.value === "selected" ? selectedReportResidentIds() : [];
   if (!researchTopic) {
-    els.reportResult.innerHTML = `<p class="error-state">请先填写调研主题，报告会根据主题和报告类型一起生成。</p>`;
+    els.reportResult.innerHTML = `<p class="error-state">璇峰厛濉啓璋冪爺涓婚锛屾姤鍛婁細鏍规嵁涓婚鍜屾姤鍛婄被鍨嬩竴璧风敓鎴愩€?/p>`;
     return;
   }
   if (!includeUsers && !els.includeKnowledgeSource.checked && !els.includeSurveySource.checked) {
-    els.reportResult.innerHTML = `<p class="error-state">请至少选择一个数据源：用户库、知识库或问卷汇总。</p>`;
+    els.reportResult.innerHTML = `<p class="error-state">璇疯嚦灏戦€夋嫨涓€涓暟鎹簮锛氱敤鎴峰簱銆佺煡璇嗗簱鎴栭棶鍗锋眹鎬汇€?/p>`;
     return;
   }
   if (els.reportUserScope.value === "selected" && !selectedIds.length) {
-    els.reportResult.innerHTML = `<p class="error-state">请选择至少一个用户样本，或把用户库范围改为“全部深访用户”。</p>`;
+    els.reportResult.innerHTML = `<p class="error-state">璇烽€夋嫨鑷冲皯涓€涓敤鎴锋牱鏈紝鎴栨妸鐢ㄦ埛搴撹寖鍥存敼涓衡€滃叏閮ㄦ繁璁跨敤鎴封€濄€?/p>`;
     return;
   }
 
   els.generateReportBtn.disabled = true;
-  els.reportStatus.textContent = "正在生成报告...";
-  els.reportResult.innerHTML = `<p class="empty-state">正在读取用户库、知识库和问卷汇总，并生成报告...</p>`;
+  els.reportStatus.textContent = "姝ｅ湪鐢熸垚鎶ュ憡...";
+  els.reportResult.innerHTML = `<p class="empty-state">姝ｅ湪璇诲彇鐢ㄦ埛搴撱€佺煡璇嗗簱鍜岄棶鍗锋眹鎬伙紝骞剁敓鎴愭姤鍛?..</p>`;
   try {
     const payload = await api("/api/generate-report", {
       method: "POST",
@@ -708,12 +708,12 @@ async function generateReport() {
     els.reportResult.innerHTML = renderGeneratedReport(payload);
     els.exportReportPdfBtn.disabled = false;
     els.convergeOriginBtn.disabled = payload.report_type !== "target_convergence";
-    els.reportStatus.textContent = `已生成：${payload.generated_at || ""}`;
+    els.reportStatus.textContent = `宸茬敓鎴愶細${payload.generated_at || ""}`;
   } catch (error) {
     state.lastReportPayload = null;
     els.exportReportPdfBtn.disabled = true;
     els.convergeOriginBtn.disabled = true;
-    els.reportStatus.textContent = "生成失败";
+    els.reportStatus.textContent = "鐢熸垚澶辫触";
     els.reportResult.innerHTML =
       error.status === 428 && error.payload
         ? renderModelRequired(error.payload)
@@ -794,7 +794,7 @@ async function ask() {
 
 async function openResidentDetail(residentId) {
   els.detailName.textContent = "读取中";
-  els.residentDetail.innerHTML = `<p class="empty-state">正在读取居民详情...</p>`;
+  els.residentDetail.innerHTML = `<p class="empty-state">姝ｅ湪璇诲彇灞呮皯璇︽儏...</p>`;
   els.residentDialog.showModal();
   try {
     const detail = await api(`/api/residents/${encodeURIComponent(residentId)}`);
@@ -816,7 +816,7 @@ async function openResidentDetail(residentId) {
       });
       return;
     }
-    els.residentDetail.innerHTML = `<p class="error-state">${escapeHtml(error.message || "居民详情读取失败")}</p>`;
+    els.residentDetail.innerHTML = `<p class="error-state">${escapeHtml(error.message || "灞呮皯璇︽儏璇诲彇澶辫触")}</p>`;
   }
 }
 
@@ -829,31 +829,83 @@ function textBlock(title, value, full = false) {
   `;
 }
 
+function listText(items, fallback = "暂无明确证据") {
+  const values = Array.isArray(items) ? items.filter(Boolean).slice(0, 6) : items ? [items] : [];
+  return values.length ? values.join(" / ") : fallback;
+}
 function renderResidentDetail(detail) {
   const base = detail.base_profile || {};
   const life = detail.life_context || {};
   const decision = detail.mobile_decision_model || {};
   const quotes = detail.representative_quotes || [];
-  return [
-    textBlock("基础画像", [base.occupation_or_role, base.city_or_area, detail.current_phone_raw].filter(Boolean).join(" / ")),
-    textBlock("生活背景", life.daily_routine || base.family_context || base.future_goal),
-    textBlock("购机判断", [
-      ...(decision.valued_features || []),
-      decision.price_sensitivity ? `价格敏感: ${decision.price_sensitivity}` : "",
-      ...(decision.trust_sources || []).map((item) => `信任来源: ${item}`),
-    ]),
-    textBlock("代表性证据", quotes.map((item) => item.quote_display_text || item.supporting_quote || item.quote || item).slice(0, 4), true),
-    textBlock("证据覆盖", JSON.stringify(detail.evidence_coverage || {}, null, 2), true),
-    textBlock("不要推断超过", decision.do_not_infer_beyond || base.do_not_infer_beyond, true),
-  ].join("");
+  const identity = [
+    base.life_stage,
+    base.occupation_or_role,
+    base.city_or_area,
+    detail.current_phone_raw ? `当前手机：${detail.current_phone_raw}` : "",
+  ]
+    .filter(Boolean)
+    .join(" / ");
+  const quoteHtml = quotes
+    .slice(0, 3)
+    .map(
+      (item) => `
+        <blockquote>
+          ${escapeHtml(item.quote_display_text || item.supporting_quote || item.quote || item)}
+          <footer>${escapeHtml(item.citation_label || item.module || "")}</footer>
+        </blockquote>
+      `,
+    )
+    .join("");
+  return `
+    <section class="empathy-profile full">
+      <div class="empathy-hero">
+        <p class="eyebrow">Empathy Card</p>
+        <h3>${escapeHtml(detail.display_name || detail.respondent_id || "用户共情卡")}</h3>
+        <p>${escapeHtml(identity || "访谈中没有足够身份信息")}</p>
+      </div>
+      <div class="empathy-grid">
+        <div class="detail-block">
+          <h3>我是谁</h3>
+          <p>${escapeHtml(identity || "暂无明确身份信息")}</p>
+        </div>
+        <div class="detail-block">
+          <h3>我的生活现实</h3>
+          <p>${escapeHtml(life.daily_routine || base.family_context || base.future_goal || "暂无明确生活背景")}</p>
+        </div>
+        <div class="detail-block">
+          <h3>我怎么判断手机</h3>
+          <p>${escapeHtml(listText(decision.valued_features || base.valued_features))}</p>
+        </div>
+        <div class="detail-block">
+          <h3>我会被什么影响</h3>
+          <p>${escapeHtml(
+            [
+              decision.price_sensitivity ? `价格敏感：${decision.price_sensitivity}` : "",
+              listText(decision.trust_sources || base.trust_sources, ""),
+            ]
+              .filter(Boolean)
+              .join("；") || "暂无明确影响因素",
+          )}</p>
+        </div>
+      </div>
+      <div class="detail-block full">
+        <h3>代表原话</h3>
+        ${quoteHtml || `<p>暂无代表原话</p>`}
+      </div>
+      <div class="detail-block full">
+        <h3>证据边界</h3>
+        <p>${escapeHtml(decision.do_not_infer_beyond || base.do_not_infer_beyond || "只基于当前访谈材料判断，不外推未提及经历。")}</p>
+      </div>
+    </section>
+  `;
 }
-
 async function readSelectedFiles() {
   const files = [...(els.importFile.files || [])];
   const items = [];
   for (const [index, file] of files.entries()) {
     items.push({
-      display_name: file.name.replace(/\.[^.]+$/, "") || `批量素材 ${index + 1}`,
+      display_name: file.name.replace(/\.[^.]+$/, "") || `鎵归噺绱犳潗 ${index + 1}`,
       source_filename: file.name,
       material_text: await file.text(),
     });
@@ -867,7 +919,7 @@ async function submitUserImport(event) {
   try {
     const fileItems = await readSelectedFiles();
     const manualText = els.importMaterialText.value.trim();
-    const manualItems = manualText ? [{ display_name: els.importDisplayName.value || "手动输入素材", material_text: manualText }] : [];
+    const manualItems = manualText ? [{ display_name: els.importDisplayName.value || "鎵嬪姩杈撳叆绱犳潗", material_text: manualText }] : [];
     const items = [...fileItems, ...manualItems];
     if (!items.length) {
       els.importStatus.textContent = "请上传文件或粘贴素材文本。";
@@ -892,7 +944,7 @@ async function submitUserImport(event) {
 
 async function submitProject(event) {
   event.preventDefault();
-  els.projectStatus.textContent = "正在新增...";
+  els.projectStatus.textContent = "姝ｅ湪鏂板...";
   try {
     const payload = await api("/api/research-projects", {
       method: "POST",
@@ -934,7 +986,7 @@ function setChatMode(mode) {
 
 async function loadBasics() {
   const health = await fetch("/api/health").then((response) => response.json());
-  els.healthBadge.textContent = health.has_deepseek_key ? "大模型已接入" : "大模型未接入";
+  els.healthBadge.textContent = health.has_deepseek_key ? "澶фā鍨嬪凡鎺ュ叆" : "澶фā鍨嬫湭鎺ュ叆";
   els.healthBadge.className = `status-pill ${health.has_deepseek_key ? "ready" : "warn"}`;
 
   const [overview, residents, projects, survey] = await Promise.all([
@@ -980,7 +1032,7 @@ function bindEvents() {
     renderChatMessages();
   });
   els.sampleBtn.addEventListener("click", () => {
-    els.questionInput.value = "如果 HOT70 涨价 5000 PKR，勾选的深访居民还会买吗？定量问卷人口层能提供什么支持？";
+    els.questionInput.value = "濡傛灉 HOT70 娑ㄤ环 5000 PKR锛屽嬀閫夌殑娣辫灞呮皯杩樹細涔板悧锛熷畾閲忛棶鍗蜂汉鍙ｅ眰鑳芥彁渚涗粈涔堟敮鎸侊紵";
     els.questionInput.focus();
   });
   els.subjectivityLevel.addEventListener("input", () => {
@@ -1014,7 +1066,7 @@ function bindEvents() {
   els.exportReportPdfBtn.addEventListener("click", exportReportPdf);
   els.convergeOriginBtn.addEventListener("click", convergeOriginUser);
   els.outlineInfoFile.addEventListener("change", () => syncOutlineFileText().catch((error) => {
-    els.outlineStatus.textContent = error.message || "文件读取失败";
+    els.outlineStatus.textContent = error.message || "鏂囦欢璇诲彇澶辫触";
   }));
   els.generateOutlineBtn.addEventListener("click", () => generateOutline());
   els.exportOutlinePdfBtn.addEventListener("click", exportOutlinePdf);
@@ -1049,3 +1101,12 @@ setManageMode("user");
 setChatMode("single");
 createConversation("single");
 loadBasics().catch(showLoadError);
+
+
+
+
+
+
+
+
+

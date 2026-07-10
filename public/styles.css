@@ -541,8 +541,8 @@ input[type="range"] {
 
 .conversation-panel {
   display: grid;
-  grid-template-rows: auto auto auto minmax(340px, 1fr) auto auto;
-  min-height: 720px;
+  grid-template-rows: auto auto auto minmax(180px, auto) auto auto;
+  min-height: 0;
   padding: 22px;
 }
 
@@ -563,10 +563,10 @@ input[type="range"] {
 }
 
 .conversation-thread {
-  min-height: 360px;
-  max-height: 560px;
+  min-height: 180px;
+  max-height: min(420px, 48vh);
   overflow: auto;
-  padding: 10px 0 18px;
+  padding: 10px 0 14px;
   border-bottom: 1px solid var(--line);
 }
 
@@ -625,6 +625,58 @@ input[type="range"] {
 
 .answer-card {
   padding: 16px;
+}
+
+.empathy-profile {
+  display: grid;
+  gap: 12px;
+  width: 100%;
+}
+
+.empathy-profile.full {
+  grid-column: 1 / -1;
+}
+
+.empathy-hero {
+  padding: 16px;
+  border: 1px solid rgba(20, 125, 100, 0.28);
+  border-radius: 8px;
+  background: #eef8f4;
+}
+
+.empathy-hero h3 {
+  margin: 0 0 8px;
+  font-size: 22px;
+}
+
+.empathy-hero p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.empathy-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.empathy-profile blockquote {
+  margin: 0;
+  padding: 12px;
+  border-left: 3px solid var(--green);
+  background: var(--surface);
+  color: var(--ink);
+  line-height: 1.65;
+}
+
+.empathy-profile blockquote + blockquote {
+  margin-top: 10px;
+}
+
+.empathy-profile blockquote footer {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 12px;
 }
 
 .report-builder .section-head {
@@ -773,6 +825,7 @@ button:disabled {
   .form-grid,
   .chat-controls,
   .conversation-composer,
+  .empathy-grid,
   .detail-grid {
     grid-template-columns: 1fr;
   }
