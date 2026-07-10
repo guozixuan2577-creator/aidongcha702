@@ -4,6 +4,7 @@ import {
   createResearchProject,
   deleteResidentFromKnowledge,
   generateInsightReport,
+  generateInterviewOutline,
   getResidentProfile,
   hasDeepSeekKey,
   importKnowledgeMaterial,
@@ -148,6 +149,12 @@ export default async function handler(req, res) {
     if (req.method === "POST" && resource === "generate-report") {
       const body = await readBody(req);
       const result = await generateInsightReport({ state, input: body });
+      return send(res, result.status, result.body);
+    }
+
+    if (req.method === "POST" && resource === "generate-interview-outline") {
+      const body = await readBody(req);
+      const result = await generateInterviewOutline({ state, input: body });
       return send(res, result.status, result.body);
     }
 

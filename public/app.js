@@ -13,6 +13,9 @@ const state = {
   activeConversationId: "",
   activeResidentId: "",
   lastReportPayload: null,
+  lastOutlinePayload: null,
+  outlineAttachments: [],
+  outlineIncludeKnowledge: true,
 };
 
 const $ = (selector) => document.querySelector(selector);
@@ -91,6 +94,22 @@ const els = {
   convergeOriginBtn: $("#convergeOriginBtn"),
   reportStatus: $("#reportStatus"),
   reportResult: $("#reportResult"),
+  outlineTopic: $("#outlineTopic"),
+  outlineProfileText: $("#outlineProfileText"),
+  outlineFileInput: $("#outlineFileInput"),
+  includeOutlineKnowledge: $("#includeOutlineKnowledge"),
+  generateOutlineBtn: $("#generateOutlineBtn"),
+  reviseOutlineBtn: $("#reviseOutlineBtn"),
+  exportOutlinePdfBtn: $("#exportOutlinePdfBtn"),
+  exportOutlineWordBtn: $("#exportOutlineWordBtn"),
+  outlineStatus: $("#outlineStatus"),
+  outlineResult: $("#outlineResult"),
+  outlineRevisionDialog: $("#outlineRevisionDialog"),
+  outlineRevisionForm: $("#outlineRevisionForm"),
+  closeOutlineRevisionBtn: $("#closeOutlineRevisionBtn"),
+  outlineRevisionText: $("#outlineRevisionText"),
+  submitOutlineRevisionBtn: $("#submitOutlineRevisionBtn"),
+  outlineRevisionStatus: $("#outlineRevisionStatus"),
 };
 
 function escapeHtml(value) {
@@ -632,6 +651,156 @@ function renderGeneratedReport(payload) {
 
 function exportReportPdf() {
   if (state.lastReportPayload) window.print();
+}
+
+function renderGeneratedOutline(payload) {
+  const sources = payload.data_sources || {};
+  const sourceTags = [
+    "访谈大纲",
+    sources.interviewee_profile ? "已包含对象信息" : "未包含对象信息",
+    sources.attachment_count ? `附件 ${sources.attachment_count} 个` : "无附件",
+    sources.knowledge_library ? `已引用知识库 ${sources.market_knowledge_count || 0} 条` : "未引用知识库",
+  ];
+  return `
+    <article id="printableOutline" class="answer-card report-card">
+      <h3>${escapeHtml(payload.title || "访谈大纲")}</h3>
+      ${tags(sourceTags)}
+      ${payload.interview_topic ? `<p class="report-topic"><strong>访谈主题：</strong>${escapeHtml(payload.interview_topic)}</p>` : ""}
+      <div class="report-body">${renderMarkdownReport(payload.outline || "")}</div>
+    </article>
+  `;
+}
+
+async function readOutlineAttachments() {
+  const files = [...(els.outlineFileInput.files || [])];
+  const attachments = [];
+  for (const file of files) {
+    attachments.push({
+      name: file.name,
+      type: file.type || "text/plain",
+      size: file.size,
+      text: isReadableTextFile(file) ? await file.text() : "",
+    });
+  }
+  state.outlineAttachments = attachments;
+  return attachments;
+}
+
+async function generateOutlineRequest(overrides = {}) {
+  const interviewTopic = overrides.interview_topic || els.outlineTopic.value.trim();
+  const intervieweeProfile = els.outlineProfileText.value.trim();
+  if (!interviewTopic) {
+    els.outlineResult.innerHTML = `<p class="error-state">请先填写访谈主题。</p>`;
+    return;
+  }
+  const attachments = await readOutlineAttachments();
+  if (!intervieweeProfile && !attachments.some((item) => item.text)) {
+    els.outlineResult.innerHTML = `<p class="error-state">请填写访谈对象基本信息，或上传可读取的文本附件。</p>`;
+    return;
+  }
+  els.generateOutlineBtn.disabled = true;
+  els.reviseOutlineBtn.disabled = true;
+  els.exportOutlinePdfBtn.disabled = true;
+  els.exportOutlineWordBtn.disabled = true;
+  els.outlineStatus.textContent = overrides.revision_instruction ? "正在根据修改意见重新生成..." : "正在生成访谈大纲...";
+  els.outlineResult.innerHTML = `<p class="empty-state">正在读取对象信息、附件和知识库，并生成访谈大纲...</p>`;
+  try {
+    state.outlineIncludeKnowledge = els.includeOutlineKnowledge.checked;
+    const payload = await api("/api/generate-interview-outline", {
+      method: "POST",
+      body: JSON.stringify({
+        interview_topic: interviewTopic,
+        interviewee_profile: intervieweeProfile,
+        attachments,
+        include_knowledge: state.outlineIncludeKnowledge,
+        ...overrides,
+      }),
+    });
+    state.lastOutlinePayload = payload;
+    els.outlineResult.innerHTML = renderGeneratedOutline(payload);
+    els.reviseOutlineBtn.disabled = false;
+    els.exportOutlinePdfBtn.disabled = false;
+    els.exportOutlineWordBtn.disabled = false;
+    els.outlineStatus.textContent = `已生成：${payload.generated_at || ""}`;
+  } catch (error) {
+    state.lastOutlinePayload = null;
+    els.outlineStatus.textContent = "生成失败";
+    els.outlineResult.innerHTML = error.status === 428 && error.payload ? renderModelRequired(error.payload) : `<p class="error-state">${escapeHtml(error.message)}</p>`;
+  } finally {
+    els.generateOutlineBtn.disabled = false;
+  }
+}
+
+function generateOutline() {
+  return generateOutlineRequest();
+}
+
+function openOutlineRevisionDialog() {
+  if (!state.lastOutlinePayload) return;
+  els.outlineRevisionText.value = "";
+  els.outlineRevisionStatus.textContent = "";
+  els.outlineRevisionDialog.showModal();
+  els.outlineRevisionText.focus();
+}
+
+async function submitOutlineRevision(event) {
+  event.preventDefault();
+  const revisionInstruction = els.outlineRevisionText.value.trim();
+  if (!revisionInstruction) {
+    els.outlineRevisionStatus.textContent = "请先填写修改要求。";
+    return;
+  }
+  els.submitOutlineRevisionBtn.disabled = true;
+  els.outlineRevisionStatus.textContent = "正在重新生成...";
+  try {
+    els.outlineRevisionDialog.close();
+    await generateOutlineRequest({
+      previous_outline: state.lastOutlinePayload?.outline || "",
+      revision_instruction: revisionInstruction,
+    });
+  } finally {
+    els.submitOutlineRevisionBtn.disabled = false;
+    els.outlineRevisionStatus.textContent = "";
+  }
+}
+
+function exportOutlinePdf() {
+  if (state.lastOutlinePayload) window.print();
+}
+
+function safeFileName(value, fallback = "interview-outline") {
+  const cleaned = String(value || "")
+    .trim()
+    .replace(/[\\/:*?"<>|]+/g, "-")
+    .replace(/\s+/g, "-")
+    .slice(0, 80);
+  return cleaned || fallback;
+}
+
+function exportOutlineWord() {
+  const printable = $("#printableOutline");
+  if (!state.lastOutlinePayload || !printable) return;
+  const styles = `
+    body { font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif; color: #202420; line-height: 1.75; }
+    h3 { font-size: 22px; margin: 0 0 10px; }
+    h2 { font-size: 20px; margin: 22px 0 10px; }
+    h4 { font-size: 16px; margin: 16px 0 8px; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+    th, td { border: 1px solid #dfe5e0; padding: 8px 10px; vertical-align: top; }
+    th { background: #f4f7f5; }
+    blockquote { border-left: 4px solid #147d64; padding-left: 12px; color: #68726d; }
+    .tag-list { list-style: none; padding: 0; margin: 8px 0; }
+    .tag { display: inline-block; border: 1px solid #dfe5e0; border-radius: 12px; padding: 2px 8px; margin-right: 6px; color: #68726d; }
+  `;
+  const html = `<!doctype html><html><head><meta charset="utf-8"><style>${styles}</style></head><body>${printable.innerHTML}</body></html>`;
+  const blob = new Blob(["\ufeff", html], { type: "application/msword;charset=utf-8" });
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(blob);
+  link.download = `${safeFileName(state.lastOutlinePayload.interview_topic)}-访谈大纲.doc`;
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
 }
 
 async function convergeOriginUser() {
@@ -1214,6 +1383,12 @@ function bindEvents() {
   els.generateReportBtn.addEventListener("click", generateReport);
   els.exportReportPdfBtn.addEventListener("click", exportReportPdf);
   els.convergeOriginBtn.addEventListener("click", convergeOriginUser);
+  els.generateOutlineBtn.addEventListener("click", generateOutline);
+  els.reviseOutlineBtn.addEventListener("click", openOutlineRevisionDialog);
+  els.exportOutlinePdfBtn.addEventListener("click", exportOutlinePdf);
+  els.exportOutlineWordBtn.addEventListener("click", exportOutlineWord);
+  els.closeOutlineRevisionBtn.addEventListener("click", () => els.outlineRevisionDialog.close());
+  els.outlineRevisionForm.addEventListener("submit", submitOutlineRevision);
   els.userImportForm.addEventListener("submit", submitUserImport);
   els.projectForm.addEventListener("submit", submitProject);
   els.openKnowledgeDialogBtn.addEventListener("click", () => {

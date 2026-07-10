@@ -1072,7 +1072,7 @@ button:disabled {
   }
 
   .nav-list {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
   }
 
   .metric-grid,
@@ -1154,12 +1154,14 @@ button:disabled {
     max-width: none;
   }
 
-  .view:not(#reportsView),
-  #reportResult > *:not(#printableReport) {
+  .view:not(.active),
+  #reportResult > *:not(#printableReport),
+  #outlineResult > *:not(#printableOutline) {
     display: none !important;
   }
 
-  #printableReport {
+  #printableReport,
+  #printableOutline {
     border: 0;
     box-shadow: none;
     padding: 0;

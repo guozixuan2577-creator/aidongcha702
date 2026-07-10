@@ -20,6 +20,7 @@
           <button class="nav-item" type="button" data-view="management"><span>管理</span></button>
           <button class="nav-item" type="button" data-view="dialogue"><span>对话</span></button>
           <button class="nav-item" type="button" data-view="reports"><span>用户洞察报告</span></button>
+          <button class="nav-item" type="button" data-view="outline"><span>访谈大纲生成</span></button>
         </nav>
       </aside>
 
@@ -286,6 +287,54 @@
             <p class="empty-state">还没有生成报告。选择报告类型和数据源后，点击“生成报告”。</p>
           </div>
         </section>
+        <section id="outlineView" class="view" aria-labelledby="outlineTitle">
+          <div class="view-head">
+            <div>
+              <p class="eyebrow">Interview Guide</p>
+              <h2 id="outlineTitle">访谈大纲生成</h2>
+            </div>
+          </div>
+          <section class="report-builder form-surface">
+            <div class="section-head">
+              <div>
+                <h3>生成访谈大纲</h3>
+                <p class="section-note">上传访谈对象基本信息并填写访谈主题，系统会结合知识库生成可直接使用的访谈大纲。</p>
+              </div>
+              <div class="button-row">
+                <button id="exportOutlinePdfBtn" class="ghost-button" type="button" disabled>导出 PDF</button>
+                <button id="exportOutlineWordBtn" class="ghost-button" type="button" disabled>导出 Word</button>
+                <button id="reviseOutlineBtn" class="ghost-button" type="button" disabled>修改大纲</button>
+                <button id="generateOutlineBtn" class="primary-button" type="button">生成大纲</button>
+              </div>
+            </div>
+
+            <div class="form-grid report-form-grid">
+              <label class="field wide">
+                <span>访谈主题</span>
+                <input id="outlineTopic" type="text" placeholder="例如：HOT70 目标用户深访、NOTE 系列换机决策、CAMON 影像用户机会" />
+              </label>
+              <label class="check-row report-source-check">
+                <input id="includeOutlineKnowledge" type="checkbox" checked />
+                <span>引用知识库</span>
+              </label>
+            </div>
+
+            <label class="field">
+              <span>访谈对象基本信息</span>
+              <textarea id="outlineProfileText" rows="8" placeholder="粘贴访谈对象的年龄、职业、城市、手机型号、预算、使用场景、关键语录、已知痛点或招募信息。"></textarea>
+            </label>
+
+            <label class="field">
+              <span>访谈对象信息附件</span>
+              <input id="outlineFileInput" type="file" multiple accept=".txt,.md,.csv,.json,text/*,application/json" />
+            </label>
+            <p id="outlineStatus" class="status-text"></p>
+          </section>
+
+          <div id="outlineResult" class="answer-area">
+            <p class="empty-state">还没有生成访谈大纲。填写主题和对象信息后，点击“生成大纲”。</p>
+          </div>
+        </section>
       </main>
     </div>
 
@@ -357,6 +406,26 @@
         <div class="button-row">
           <button class="primary-button" type="submit">保存到知识库</button>
           <span id="knowledgeStatus" class="status-text"></span>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="outlineRevisionDialog" class="modal">
+      <form id="outlineRevisionForm" class="modal-body">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Revise Outline</p>
+            <h2>修改访谈大纲</h2>
+          </div>
+          <button id="closeOutlineRevisionBtn" class="ghost-button" type="button">关闭</button>
+        </div>
+        <label class="field">
+          <span>你希望怎么修改？</span>
+          <textarea id="outlineRevisionText" rows="6" placeholder="例如：更偏深访一点；增加开场破冰；减少产品功能问题；针对价格敏感用户增加追问。"></textarea>
+        </label>
+        <div class="button-row">
+          <button id="submitOutlineRevisionBtn" class="primary-button" type="submit">重新生成</button>
+          <span id="outlineRevisionStatus" class="status-text"></span>
         </div>
       </form>
     </dialog>
