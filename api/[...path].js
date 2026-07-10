@@ -2,10 +2,11 @@ import {
   askTown,
   authStatus,
   createResearchProject,
-  generateInterviewOutline,
+  deleteResidentFromKnowledge,
   generateInsightReport,
   getResidentProfile,
   hasDeepSeekKey,
+  importKnowledgeMaterial,
   importUserMaterial,
   loadTownState,
   publicResident,
@@ -19,7 +20,7 @@ import {
 
 function setCors(res) {
   res.setHeader("Access-Control-Allow-Origin", "*");
-  res.setHeader("Access-Control-Allow-Methods", "GET,POST,OPTIONS");
+  res.setHeader("Access-Control-Allow-Methods", "GET,POST,DELETE,OPTIONS");
   res.setHeader("Access-Control-Allow-Headers", "content-type,authorization,x-api-token");
 }
 
@@ -134,6 +135,12 @@ export default async function handler(req, res) {
       return send(res, result.status, result.body);
     }
 
+    if (req.method === "POST" && resource === "knowledge-import") {
+      const body = await readBody(req);
+      const result = await importKnowledgeMaterial(state, body);
+      return send(res, result.status, result.body);
+    }
+
     if (req.method === "GET" && resource === "survey-summary") {
       return send(res, 200, surveySummary(state));
     }
@@ -144,20 +151,27 @@ export default async function handler(req, res) {
       return send(res, result.status, result.body);
     }
 
-    if (req.method === "POST" && resource === "generate-interview-outline") {
-      const body = await readBody(req);
-      const result = await generateInterviewOutline({ state, input: body });
-      return send(res, result.status, result.body);
-    }
-
     if (req.method === "GET" && resource === "residents" && !id) {
       return send(res, 200, state.residents.map(publicResident));
     }
 
     if (req.method === "GET" && resource === "residents" && id) {
-      const profile = getResidentProfile(state, id);
+      const profile = getResidentProfile(state, decodeURIComponent(id));
       if (!profile) return send(res, 404, { error: "Resident not found." });
-      return send(res, 200, publicResidentDetail(profile));
+      try {
+        return send(res, 200, publicResidentDetail(profile));
+      } catch (error) {
+        return send(res, 500, {
+          error: "Resident detail serialization failed.",
+          message: error instanceof Error ? error.message : String(error),
+        });
+      }
+    }
+
+    if (req.method === "DELETE" && resource === "residents" && id) {
+      const body = await readBody(req);
+      const result = await deleteResidentFromKnowledge(state, decodeURIComponent(id), body);
+      return send(res, result.status, result.body);
     }
 
     if (req.method === "POST" && resource === "ask-resident") {

@@ -1,4 +1,4 @@
-﻿const state = {
+const state = {
   activeView: "dashboard",
   manageMode: "user",
   chatMode: "single",
@@ -11,8 +11,8 @@
   chatMessages: [],
   conversations: [],
   activeConversationId: "",
+  activeResidentId: "",
   lastReportPayload: null,
-  lastOutlinePayload: null,
 };
 
 const $ = (selector) => document.querySelector(selector);
@@ -58,24 +58,27 @@ const els = {
   projectNameInput: $("#projectNameInput"),
   projectDescriptionInput: $("#projectDescriptionInput"),
   projectStatus: $("#projectStatus"),
-  outlineTopic: $("#outlineTopic"),
-  outlineInfoFile: $("#outlineInfoFile"),
-  outlineIntervieweeInfo: $("#outlineIntervieweeInfo"),
-  generateOutlineBtn: $("#generateOutlineBtn"),
-  exportOutlinePdfBtn: $("#exportOutlinePdfBtn"),
-  exportOutlineWordBtn: $("#exportOutlineWordBtn"),
-  openOutlineRevisionBtn: $("#openOutlineRevisionBtn"),
-  outlineStatus: $("#outlineStatus"),
-  outlineResult: $("#outlineResult"),
-  outlineRevisionDialog: $("#outlineRevisionDialog"),
-  closeOutlineRevisionBtn: $("#closeOutlineRevisionBtn"),
-  outlineRevisionInput: $("#outlineRevisionInput"),
-  reviseOutlineBtn: $("#reviseOutlineBtn"),
-  outlineRevisionStatus: $("#outlineRevisionStatus"),
   residentDialog: $("#residentDialog"),
   closeDetailBtn: $("#closeDetailBtn"),
+  deleteResidentBtn: $("#deleteResidentBtn"),
   detailName: $("#detailName"),
   residentDetail: $("#residentDetail"),
+  deleteResidentDialog: $("#deleteResidentDialog"),
+  deleteResidentForm: $("#deleteResidentForm"),
+  closeDeleteResidentDialogBtn: $("#closeDeleteResidentDialogBtn"),
+  deleteResidentPrompt: $("#deleteResidentPrompt"),
+  deleteResidentConfirmInput: $("#deleteResidentConfirmInput"),
+  confirmDeleteResidentBtn: $("#confirmDeleteResidentBtn"),
+  deleteResidentStatus: $("#deleteResidentStatus"),
+  openKnowledgeDialogBtn: $("#openKnowledgeDialogBtn"),
+  knowledgeDialog: $("#knowledgeDialog"),
+  knowledgeForm: $("#knowledgeForm"),
+  closeKnowledgeDialogBtn: $("#closeKnowledgeDialogBtn"),
+  knowledgeTitleInput: $("#knowledgeTitleInput"),
+  knowledgeTagsInput: $("#knowledgeTagsInput"),
+  knowledgeTextInput: $("#knowledgeTextInput"),
+  knowledgeFileInput: $("#knowledgeFileInput"),
+  knowledgeStatus: $("#knowledgeStatus"),
   reportTopic: $("#reportTopic"),
   reportType: $("#reportType"),
   reportUserScope: $("#reportUserScope"),
@@ -99,22 +102,109 @@ function escapeHtml(value) {
     .replaceAll("'", "&#039;");
 }
 
+function renderInlineMarkdown(value) {
+  return escapeHtml(value)
+    .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+    .replace(/`([^`]+)`/g, "<code>$1</code>");
+}
+
+function isMarkdownTable(lines, index) {
+  return (
+    index + 1 < lines.length &&
+    /^\s*\|.+\|\s*$/.test(lines[index] || "") &&
+    /^\s*\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?\s*$/.test(lines[index + 1] || "")
+  );
+}
+
+function renderMarkdownTable(lines, startIndex) {
+  const rows = [];
+  let index = startIndex;
+  while (index < lines.length && /^\s*\|.+\|\s*$/.test(lines[index] || "")) {
+    rows.push(
+      lines[index]
+        .trim()
+        .replace(/^\|/, "")
+        .replace(/\|$/, "")
+        .split("|")
+        .map((cell) => cell.trim()),
+    );
+    index += 1;
+  }
+  const headers = rows[0] || [];
+  const bodyRows = rows.slice(2);
+  return {
+    nextIndex: index,
+    html: `
+      <div class="report-table-wrap">
+        <table class="report-table">
+          <thead><tr>${headers.map((cell) => `<th>${renderInlineMarkdown(cell)}</th>`).join("")}</tr></thead>
+          <tbody>
+            ${bodyRows
+              .map((row) => `<tr>${headers.map((_, cellIndex) => `<td>${renderInlineMarkdown(row[cellIndex] || "")}</td>`).join("")}</tr>`)
+              .join("")}
+          </tbody>
+        </table>
+      </div>
+    `,
+  };
+}
+
+function renderMarkdownReport(markdown) {
+  const lines = String(markdown || "").replace(/\r\n/g, "\n").split("\n");
+  const html = [];
+  let index = 0;
+  while (index < lines.length) {
+    const line = lines[index];
+    const trimmed = line.trim();
+    if (!trimmed) {
+      index += 1;
+      continue;
+    }
+    if (isMarkdownTable(lines, index)) {
+      const table = renderMarkdownTable(lines, index);
+      html.push(table.html);
+      index = table.nextIndex;
+      continue;
+    }
+    if (trimmed.startsWith("### ")) html.push(`<h4>${renderInlineMarkdown(trimmed.slice(4))}</h4>`);
+    else if (trimmed.startsWith("## ")) html.push(`<h3>${renderInlineMarkdown(trimmed.slice(3))}</h3>`);
+    else if (trimmed.startsWith("# ")) html.push(`<h2>${renderInlineMarkdown(trimmed.slice(2))}</h2>`);
+    else if (/^[-*]\s+/.test(trimmed)) {
+      const items = [];
+      while (index < lines.length && /^[-*]\s+/.test(lines[index].trim())) {
+        items.push(lines[index].trim().replace(/^[-*]\s+/, ""));
+        index += 1;
+      }
+      html.push(`<ul>${items.map((item) => `<li>${renderInlineMarkdown(item)}</li>`).join("")}</ul>`);
+      continue;
+    } else if (/^\d+\.\s+/.test(trimmed)) {
+      const items = [];
+      while (index < lines.length && /^\d+\.\s+/.test(lines[index].trim())) {
+        items.push(lines[index].trim().replace(/^\d+\.\s+/, ""));
+        index += 1;
+      }
+      html.push(`<ol>${items.map((item) => `<li>${renderInlineMarkdown(item)}</li>`).join("")}</ol>`);
+      continue;
+    } else if (trimmed.startsWith(">")) html.push(`<blockquote>${renderInlineMarkdown(trimmed.replace(/^>\s?/, ""))}</blockquote>`);
+    else html.push(`<p>${renderInlineMarkdown(trimmed)}</p>`);
+    index += 1;
+  }
+  return html.join("");
+}
+
 async function api(path, options = {}) {
   const method = (options.method || "GET").toUpperCase();
-  const headers =
-    method === "GET"
-      ? { ...(options.headers || {}) }
-      : {
-          "content-type": "application/json",
-          ...(options.headers || {}),
-        };
-  const response = await fetch(path, {
-    ...options,
-    headers,
-  });
-  const data = await response.json().catch(() => ({}));
+  const headers = method === "GET" ? { ...(options.headers || {}) } : { "content-type": "application/json", ...(options.headers || {}) };
+  const response = await fetch(path, { ...options, headers });
+  const rawText = await response.text();
+  let data = {};
+  try {
+    data = rawText ? JSON.parse(rawText) : {};
+  } catch {
+    data = { message: rawText.slice(0, 240) };
+  }
   if (!response.ok) {
-    const error = new Error(data.message || data.answer || data.error || "Request failed");
+    const error = new Error(data.message || data.answer || data.error || `Request failed (${response.status})`);
     error.status = response.status;
     error.payload = data;
     throw error;
@@ -122,7 +212,7 @@ async function api(path, options = {}) {
   return data;
 }
 
-function compactText(value, fallback = "鏆傛棤鏄庣‘璇佹嵁") {
+function compactText(value, fallback = "暂无明确证据") {
   if (Array.isArray(value)) return value.filter(Boolean).slice(0, 6).join(" / ") || fallback;
   return value || fallback;
 }
@@ -133,8 +223,8 @@ function tags(items, limit = 7) {
   return `<ul class="tag-list">${values.map((item) => `<li class="tag">${escapeHtml(item)}</li>`).join("")}</ul>`;
 }
 
-function renderMetric(value, label) {
-  return `<div class="metric"><strong>${escapeHtml(value)}</strong><span>${escapeHtml(label)}</span></div>`;
+function renderMetric(value, label, tone = "") {
+  return `<div class="metric ${tone}"><span>${escapeHtml(label)}</span><strong>${escapeHtml(value)}</strong></div>`;
 }
 
 function formatPercent(value) {
@@ -143,27 +233,72 @@ function formatPercent(value) {
   return `${Math.round(number * 100)}%`;
 }
 
-function distributionTags(items, limit = 6) {
-  return tags(
-    (items || []).slice(0, limit).map((item) => {
-      const percent = formatPercent(item.percent);
-      return `${item.label} ${item.count}${percent ? ` (${percent})` : ""}`;
-    }),
-    limit,
-  );
+function topDistributionItems(items, limit = 5) {
+  return (Array.isArray(items) ? items : [])
+    .filter((item) => item && item.label)
+    .slice(0, limit)
+    .map((item) => ({
+      label: String(item.label),
+      count: Number(item.count || 0),
+      percent: Number.isFinite(Number(item.percent)) ? Number(item.percent) : 0,
+    }));
+}
+
+function donutChart(items) {
+  const values = topDistributionItems(items, 5);
+  const total = values.reduce((sum, item) => sum + item.count, 0);
+  if (!values.length || !total) {
+    return `<div class="donut-empty">暂无数据</div>`;
+  }
+  let offset = 25;
+  const palette = ["#147d64", "#496f8f", "#b65f4a", "#a66a16", "#7a668f"];
+  const rings = values
+    .map((item, index) => {
+      const share = Math.max(0, (item.count / total) * 100);
+      const dash = `${share} ${100 - share}`;
+      const node = `<circle class="donut-segment" r="15.915" cx="20" cy="20" fill="transparent" stroke="${palette[index % palette.length]}" stroke-width="6" stroke-dasharray="${dash}" stroke-dashoffset="${offset}" />`;
+      offset -= share;
+      return node;
+    })
+    .join("");
+  return `
+    <div class="donut-wrap">
+      <svg class="donut" viewBox="0 0 40 40" role="img" aria-label="问卷分布饼图">
+        <circle r="15.915" cx="20" cy="20" fill="transparent" stroke="#e7ece8" stroke-width="6"></circle>
+        ${rings}
+      </svg>
+      <div class="donut-center"><strong>${total}</strong><span>样本</span></div>
+    </div>
+  `;
+}
+
+function distributionLegend(items) {
+  const values = topDistributionItems(items, 5);
+  if (!values.length) return `<p class="empty-mini">暂无分布</p>`;
+  const total = values.reduce((sum, item) => sum + item.count, 0);
+  return `
+    <ul class="chart-legend">
+      ${values
+        .map((item) => {
+          const percent = item.percent ? formatPercent(item.percent) : total ? `${Math.round((item.count / total) * 100)}%` : "";
+          return `<li><span>${escapeHtml(item.label)}</span><strong>${escapeHtml(item.count)}${percent ? ` · ${escapeHtml(percent)}` : ""}</strong></li>`;
+        })
+        .join("")}
+    </ul>
+  `;
 }
 
 function renderDashboard() {
   const overview = state.overview || {};
   els.overviewGrid.innerHTML = [
-    renderMetric(overview.deep_resident_count || 0, "娣辫灞呮皯"),
-    renderMetric(overview.survey_population_count || 0, "闂嵎浜哄彛"),
-    renderMetric(overview.research_project_count || 0, "璋冪爺椤圭洰"),
-    renderMetric(overview.valid_evidence_count || 0, "鍙敤娣辫璇佹嵁"),
-    renderMetric(overview.market_knowledge_count || 0, "甯傚満鐭ヨ瘑"),
+    renderMetric(overview.deep_resident_count || 0, "深访居民", "tone-green"),
+    renderMetric(overview.survey_population_count || 0, "问卷人口", "tone-blue"),
+    renderMetric(overview.research_project_count || 0, "调研项目", "tone-coral"),
+    renderMetric(overview.market_knowledge_count || 0, "知识库条目", "tone-amber"),
+    renderMetric(overview.valid_evidence_count || 0, "可用深访证据"),
     renderMetric(overview.material_totals?.qualitative || 0, "定性素材"),
-    renderMetric(overview.material_totals?.quantitative || 0, "瀹氶噺绱犳潗"),
-    renderMetric((overview.current_research_rounds || []).join(" / ") || "鏆傛棤", "褰撳墠杞"),
+    renderMetric(overview.material_totals?.quantitative || 0, "定量素材"),
+    renderMetric((overview.current_research_rounds || []).join(" / ") || "暂无", "当前轮次"),
   ].join("");
   renderProjects();
   renderSurveyInsights();
@@ -177,18 +312,14 @@ function renderProjects() {
       (project) => `
         <article class="project-card">
           <h3>${escapeHtml(project.project_name || project.project_id)}</h3>
-          <p>${escapeHtml(project.description || "鏆傛棤澶囨敞")}</p>
-          ${tags([
-            `瀹氭€?${project.qualitative_user_count || 0}`,
-            `瀹氶噺 ${project.quantitative_user_count || 0}`,
-            project.status || "active",
-          ])}
+          <p>${escapeHtml(project.description || "暂无备注")}</p>
+          ${tags([`定性 ${project.qualitative_user_count || 0}`, `定量 ${project.quantitative_user_count || 0}`, project.status || "active"])}
         </article>
       `,
     )
     .join("");
-  els.projectList.innerHTML = html || `<p class="empty-state">鏆傛棤璋冪爺椤圭洰</p>`;
-  els.managementProjectList.innerHTML = html || `<p class="empty-state">鏆傛棤璋冪爺椤圭洰</p>`;
+  els.projectList.innerHTML = html || `<p class="empty-state">暂无调研项目</p>`;
+  els.managementProjectList.innerHTML = html || `<p class="empty-state">暂无调研项目</p>`;
   els.importProjectId.innerHTML = projects
     .map((project) => `<option value="${escapeHtml(project.project_id)}">${escapeHtml(project.project_name || project.project_id)}</option>`)
     .join("");
@@ -197,20 +328,31 @@ function renderProjects() {
 function renderSurveyInsights() {
   const distributions = state.surveySummary?.distributions || state.overview?.survey_distributions || {};
   const blocks = [
-    ["鐜扮敤鍝佺墝", distributions.current_brand],
-    ["涓嬫棰勭畻", distributions.next_budget_band],
-    ["鑰冭檻鍝佺墝", distributions.considered_brands],
-    ["鍔熻兘鍋忓ソ", distributions.benefit_priorities],
-    ["褰撳墠鐥涚偣", distributions.pain_points],
-    ["浜虹兢鏍囩", distributions.segment_tags],
+    ["现用品牌", distributions.current_brand],
+    ["下次预算", distributions.next_budget_band],
+    ["考虑品牌", distributions.considered_brands],
+    ["功能偏好", distributions.benefit_priorities],
+    ["当前痛点", distributions.pain_points],
+    ["人群标签", distributions.segment_tags],
   ];
+  const hasAny = blocks.some(([, items]) => Array.isArray(items) && items.length);
+  if (!hasAny) {
+    els.surveyInsights.innerHTML = `<p class="empty-state">暂无问卷人口数据。新增定量用户后，这里会自动出现分布图。</p>`;
+    return;
+  }
   els.surveyInsights.innerHTML = blocks
     .map(
       ([title, items]) => `
-        <div class="insight-block">
-          <h3>${escapeHtml(title)}</h3>
-          ${distributionTags(items)}
-        </div>
+        <article class="chart-card">
+          <div class="chart-title">
+            <h3>${escapeHtml(title)}</h3>
+            <span>${escapeHtml(topDistributionItems(items, 5).length)} 类</span>
+          </div>
+          <div class="chart-body">
+            ${donutChart(items)}
+            ${distributionLegend(items)}
+          </div>
+        </article>
       `,
     )
     .join("");
@@ -271,23 +413,23 @@ function renderResidents() {
   els.residentSelect.innerHTML = state.residents
     .map((resident) => `<option value="${escapeHtml(resident.respondent_id)}">${escapeHtml(residentTitle(resident))}</option>`)
     .join("");
-
   els.residentList.innerHTML = state.residents
     .map((resident) => {
       const profile = resident.profile || {};
       const featureText = [
-        ...(profile.valued_features || []).slice(0, 3),
-        ...(profile.phone_usage_scenario || []).slice(0, 2),
+        ...(profile.tags || resident.tags || []).slice(0, 3),
+        ...(profile.valued_features || []).slice(0, 2),
+        ...(profile.phone_usage_scenario || []).slice(0, 1),
       ].join(" / ");
       return `
         <button class="resident-card" type="button" data-resident-id="${escapeHtml(resident.respondent_id)}">
           <h3>${escapeHtml(residentTitle(resident))}</h3>
-          <p>${escapeHtml(resident.current_phone_raw || "褰撳墠鎵嬫満鏈煡")}</p>
-          <p>${escapeHtml(featureText || "鏌ョ湅灞呮皯璇︽儏")}</p>
+          <p>${escapeHtml(resident.current_phone_raw || "当前手机未知")}</p>
+          <p>${escapeHtml(featureText || "查看居民详情")}</p>
           ${tags([
             profile.occupation_or_role,
             profile.city_or_area,
-            profile.price_sensitivity ? `浠锋牸: ${profile.price_sensitivity}` : "",
+            profile.price_sensitivity ? `价格: ${profile.price_sensitivity}` : "",
             `${resident.evidence_count || 0} 条证据`,
           ])}
         </button>
@@ -308,9 +450,9 @@ function renderSurveyContext(context) {
   if (!context?.highlights?.length) return "";
   return `
     <article class="answer-card">
-      <h3>瀹氶噺闂嵎浜哄彛灞?/h3>
+      <h3>定量问卷人口层</h3>
       <div class="answer-meta">
-        <span class="status-pill ready">${escapeHtml(context.population_count || 0)} 涓?survey-only 灞呮皯</span>
+        <span class="status-pill ready">${escapeHtml(context.population_count || 0)} 个 survey-only 居民</span>
         <span class="status-pill">${escapeHtml(context.evidence_level || "survey_only_aggregate")}</span>
       </div>
       ${renderBasis(context.highlights)}
@@ -321,9 +463,9 @@ function renderSurveyContext(context) {
 function renderSingleAnswer(payload) {
   return `
     <article class="answer-card">
-      <h3>${escapeHtml(payload.answer_title || "灞呮皯鍥炵瓟")}</h3>
+      <h3>${escapeHtml(payload.answer_title || "居民回答")}</h3>
       <div class="answer-meta">
-        <span class="status-pill ready">${escapeHtml(payload.display_name || payload.resident_id || "灞呮皯")}</span>
+        <span class="status-pill ready">${escapeHtml(payload.display_name || payload.resident_id || "居民")}</span>
         <span class="status-pill">decision: ${escapeHtml(payload.decision || "conditional")}</span>
         <span class="status-pill">relevance: ${escapeHtml(payload.relevance_score ?? "-")}</span>
         <span class="status-pill">confidence: ${escapeHtml(payload.confidence_label || "-")}</span>
@@ -339,9 +481,9 @@ function renderTownAnswer(payload) {
   const groups = payload.resident_groups || {};
   const groupCards = [
     ["更可能接受", groups.accepted],
-    ["鐘硅鲍鎴栨湁鏉′欢", groups.hesitant],
+    ["犹豫或有条件", groups.hesitant],
     ["更可能拒绝", groups.rejected],
-    ["璇佹嵁涓嶈冻", groups.insufficient],
+    ["证据不足", groups.insufficient],
   ]
     .map(
       ([title, names]) => `
@@ -355,12 +497,12 @@ function renderTownAnswer(payload) {
   return `
     ${renderSurveyContext(payload.survey_context)}
     <article class="answer-card">
-      <h3>灏忛晣璁胯皥鎽樿</h3>
+      <h3>小镇访谈摘要</h3>
       <div class="answer-meta">
-        <span class="status-pill">宸茶璋?${escapeHtml(payload.selected_resident_count ?? "-")} 涓繁璁垮眳姘?/span>
+        <span class="status-pill">已访谈 ${escapeHtml(payload.selected_resident_count ?? "-")} 个深访居民</span>
         <span class="status-pill">${payload.survey_included ? "已包含定量问卷" : "未包含定量问卷"}</span>
       </div>
-      <p>${escapeHtml(payload.summary_answer || "鏆傛棤鎽樿").replaceAll("\n", "<br />")}</p>
+      <p>${escapeHtml(payload.summary_answer || "暂无摘要").replaceAll("\n", "<br />")}</p>
       <div class="insight-grid">${groupCards}</div>
     </article>
     ${(payload.resident_answers || []).map(renderSingleAnswer).join("")}
@@ -370,7 +512,7 @@ function renderTownAnswer(payload) {
 function renderModelRequired(payload) {
   return `
     <article class="answer-card">
-      <h3>${escapeHtml(payload.answer_title || "闇€瑕侀厤缃ぇ妯″瀷")}</h3>
+      <h3>${escapeHtml(payload.answer_title || "需要配置大模型")}</h3>
       <p>${escapeHtml(payload.answer || "请配置大模型 API Key。")}</p>
       ${renderBasis(payload.supporting_basis)}
     </article>
@@ -379,12 +521,11 @@ function renderModelRequired(payload) {
 
 function createConversation(mode = state.chatMode) {
   const id = `chat_${Date.now()}_${Math.random().toString(16).slice(2)}`;
-  const dateText = new Date().toLocaleDateString("zh-CN");
   const conversation = {
     id,
     title: "新对话",
     mode,
-    created_at: dateText,
+    created_at: new Date().toLocaleDateString("zh-CN"),
     messages: [],
   };
   state.conversations.unshift(conversation);
@@ -404,14 +545,12 @@ function syncActiveConversation() {
   conversation.messages = state.chatMessages;
   conversation.mode = state.chatMode;
   const firstUserMessage = state.chatMessages.find((message) => message.role === "user")?.text || "";
-  if (firstUserMessage) {
-    conversation.title = firstUserMessage.length > 16 ? `${firstUserMessage.slice(0, 16)}...` : firstUserMessage;
-  }
+  if (firstUserMessage) conversation.title = firstUserMessage.length > 16 ? `${firstUserMessage.slice(0, 16)}...` : firstUserMessage;
 }
 
 function renderConversationList() {
   if (!state.conversations.length) {
-    els.conversationList.innerHTML = `<p class="empty-state">鏆傛棤瀵硅瘽</p>`;
+    els.conversationList.innerHTML = `<p class="empty-state">暂无对话</p>`;
     return;
   }
   els.conversationList.innerHTML = state.conversations
@@ -421,7 +560,7 @@ function renderConversationList() {
           <span class="conversation-icon">${conversation.mode === "town" ? "群" : "单"}</span>
           <span>
             <strong>${escapeHtml(conversation.title || "新对话")}</strong>
-            <small>${conversation.mode === "town" ? "缇よ亰" : "鍗曡亰"} 路 ${escapeHtml(conversation.created_at || "")}</small>
+            <small>${conversation.mode === "town" ? "群聊" : "单聊"} · ${escapeHtml(conversation.created_at || "")}</small>
           </span>
         </button>
       `,
@@ -443,11 +582,9 @@ function openConversation(conversationId) {
 
 function renderChatMessages() {
   const conversation = activeConversation();
-  if (els.activeConversationTitle) {
-    els.activeConversationTitle.textContent = conversation?.title || "新对话";
-  }
+  if (els.activeConversationTitle) els.activeConversationTitle.textContent = conversation?.title || "新对话";
   if (!state.chatMessages.length) {
-    els.answerArea.innerHTML = `<p class="empty-state">杩欐槸涓€涓彲杩炵画杩介棶鐨勫璇濇銆傝緭鍏ラ棶棰樺悗锛屽悗缁彁闂細鑷姩甯︿笂鍓嶆枃涓婁笅鏂囥€?/p>`;
+    els.answerArea.innerHTML = `<p class="empty-state">这是一个可连续追问的对话框。输入问题后，后续提问会自动带上前文上下文。</p>`;
     return;
   }
   els.answerArea.innerHTML = `
@@ -466,7 +603,6 @@ function renderChatMessages() {
   `;
   syncActiveConversation();
   renderConversationList();
-  els.answerArea.scrollTop = els.answerArea.scrollHeight;
 }
 
 function chatContextText() {
@@ -481,217 +617,60 @@ function renderGeneratedReport(payload) {
   const sourceTags = [
     payload.report_type_label || payload.report_type,
     sources.user_library ? `用户库 ${sources.selected_resident_count || 0} 人` : "未使用用户库",
-    sources.knowledge_library ? "宸查摼鎺ョ煡璇嗗簱" : "鏈摼鎺ョ煡璇嗗簱",
+    sources.knowledge_library ? "已链接知识库" : "未链接知识库",
     sources.survey_summary ? "包含问卷汇总" : "未包含问卷汇总",
   ];
   return `
     <article id="printableReport" class="answer-card report-card">
-      <h3>${escapeHtml(payload.title || "鐢ㄦ埛娲炲療鎶ュ憡")}</h3>
+      <h3>${escapeHtml(payload.title || "用户洞察报告")}</h3>
       ${tags(sourceTags)}
-      ${payload.research_topic ? `<p class="report-topic"><strong>璋冪爺涓婚锛?/strong>${escapeHtml(payload.research_topic)}</p>` : ""}
-      <p class="report-body">${escapeHtml(payload.report || "").replaceAll("\n", "<br />")}</p>
+      ${payload.research_topic ? `<p class="report-topic"><strong>调研主题：</strong>${escapeHtml(payload.research_topic)}</p>` : ""}
+      <div class="report-body">${renderMarkdownReport(payload.report || "")}</div>
     </article>
   `;
-}
-
-function renderGeneratedOutline(payload) {
-  return `
-    <article id="printableOutline" class="answer-card outline-card">
-      <h3>${escapeHtml(payload.title || "璁胯皥澶х翰")}</h3>
-      ${tags([
-        payload.interview_topic ? `主题：${payload.interview_topic}` : "",
-        payload.generated_at ? `生成时间：${new Date(payload.generated_at).toLocaleString("zh-CN")}` : "",
-        payload.revision_instruction ? "宸叉寜淇敼瑕佹眰鐢熸垚" : "鍒濈増澶х翰",
-      ])}
-      <p class="report-body">${escapeHtml(payload.outline || "").replaceAll("\n", "<br />")}</p>
-    </article>
-  `;
-}
-
-function outlineDocumentHtml(payload) {
-  const title = escapeHtml(payload.title || "璁胯皥澶х翰");
-  const topic = escapeHtml(payload.interview_topic || "");
-  const body = escapeHtml(payload.outline || "").replaceAll("\n", "<br />");
-  return `<!doctype html>
-<html>
-<head>
-  <meta charset="utf-8" />
-  <title>${title}</title>
-  <style>
-    body { font-family: "Microsoft YaHei", Arial, sans-serif; line-height: 1.75; color: #18201d; }
-    h1 { font-size: 24px; }
-    .meta { color: #626d68; margin-bottom: 20px; }
-  </style>
-</head>
-<body>
-  <h1>${title}</h1>
-  <p class="meta">访谈主题：${topic}</p>
-  <div>${body}</div>
-</body>
-</html>`;
-}
-
-function downloadBlob(filename, content, type) {
-  const blob = new Blob([content], { type });
-  const url = URL.createObjectURL(blob);
-  const link = document.createElement("a");
-  link.href = url;
-  link.download = filename;
-  document.body.appendChild(link);
-  link.click();
-  link.remove();
-  URL.revokeObjectURL(url);
-}
-
-function safeFilename(value, fallback) {
-  return (value || fallback).replace(/[\\/:*?"<>|]+/g, "_").slice(0, 64);
-}
-
-function exportOutlinePdf() {
-  if (!state.lastOutlinePayload) return;
-  window.print();
-}
-
-function exportOutlineWord() {
-  if (!state.lastOutlinePayload) return;
-  const filename = `${safeFilename(state.lastOutlinePayload.interview_topic, "璁胯皥澶х翰")}.doc`;
-  downloadBlob(filename, outlineDocumentHtml(state.lastOutlinePayload), "application/msword;charset=utf-8");
-}
-
-async function readOutlineFiles() {
-  const files = [...(els.outlineInfoFile.files || [])];
-  const chunks = [];
-  for (const file of files) {
-    chunks.push(`銆?{file.name}銆慭n${await file.text()}`);
-  }
-  return chunks.join("\n\n");
-}
-
-async function syncOutlineFileText() {
-  const fileText = await readOutlineFiles();
-  if (!fileText) return;
-  const currentText = els.outlineIntervieweeInfo.value.trim();
-  els.outlineIntervieweeInfo.value = [currentText, fileText].filter(Boolean).join("\n\n");
-}
-
-async function generateOutline(revisionInstruction = "") {
-  const interviewTopic = els.outlineTopic.value.trim();
-  const intervieweeInfo = els.outlineIntervieweeInfo.value.trim();
-  if (!interviewTopic) {
-    els.outlineResult.innerHTML = `<p class="error-state">璇峰厛濉啓璁胯皥涓婚銆?/p>`;
-    return;
-  }
-  if (!intervieweeInfo) {
-    els.outlineResult.innerHTML = `<p class="error-state">璇蜂笂浼犳垨绮樿创璁胯皥瀵硅薄鍩烘湰淇℃伅銆?/p>`;
-    return;
-  }
-  els.generateOutlineBtn.disabled = true;
-  els.reviseOutlineBtn.disabled = true;
-  els.outlineStatus.textContent = revisionInstruction ? "姝ｅ湪鎸変慨鏀硅姹傞噸鏂扮敓鎴?.." : "姝ｅ湪鐢熸垚璁胯皥澶х翰...";
-  els.outlineResult.innerHTML = `<p class="empty-state">姝ｅ湪璇诲彇瀵硅薄淇℃伅銆佽璋堜富棰樸€佹柟娉曡鍜岀煡璇嗗簱锛岀敓鎴愬彲鎵ц璁胯皥澶х翰...</p>`;
-  try {
-    const payload = await api("/api/generate-interview-outline", {
-      method: "POST",
-      body: JSON.stringify({
-        interview_topic: interviewTopic,
-        interviewee_info: intervieweeInfo,
-        revision_instruction: revisionInstruction,
-      }),
-    });
-    state.lastOutlinePayload = payload;
-    els.outlineResult.innerHTML = renderGeneratedOutline(payload);
-    els.exportOutlinePdfBtn.disabled = false;
-    els.exportOutlineWordBtn.disabled = false;
-    els.openOutlineRevisionBtn.disabled = false;
-    els.outlineStatus.textContent = `宸茬敓鎴愶細${payload.generated_at || ""}`;
-    if (els.outlineRevisionDialog.open) els.outlineRevisionDialog.close();
-  } catch (error) {
-    state.lastOutlinePayload = null;
-    els.exportOutlinePdfBtn.disabled = true;
-    els.exportOutlineWordBtn.disabled = true;
-    els.openOutlineRevisionBtn.disabled = true;
-    els.outlineStatus.textContent = "鐢熸垚澶辫触";
-    els.outlineResult.innerHTML =
-      error.status === 428 && error.payload
-        ? renderModelRequired(error.payload)
-        : `<p class="error-state">${escapeHtml(error.message)}</p>`;
-  } finally {
-    els.generateOutlineBtn.disabled = false;
-    els.reviseOutlineBtn.disabled = false;
-    els.outlineRevisionStatus.textContent = "";
-  }
 }
 
 function exportReportPdf() {
-  if (!state.lastReportPayload) return;
-  window.print();
+  if (state.lastReportPayload) window.print();
 }
 
 async function convergeOriginUser() {
   if (!state.lastReportPayload || state.lastReportPayload.report_type !== "target_convergence") {
-    els.reportResult.innerHTML += `<p class="error-state">璇峰厛鐢熸垚涓€浠界洰鏍囩敤鎴锋敹鏁涙姤鍛婏紝鍐嶆敹鏁涘師鐐圭敤鎴枫€?/p>`;
+    els.reportResult.innerHTML += `<p class="error-state">请先生成一份目标用户收敛报告，再收敛原点用户。</p>`;
     return;
   }
   const researchTopic = els.reportTopic.value.trim() || state.lastReportPayload.research_topic || "";
-  const includeUsers = els.reportUserScope.value !== "none";
-  const selectedIds = els.reportUserScope.value === "selected" ? selectedReportResidentIds() : [];
-  els.convergeOriginBtn.disabled = true;
-  els.generateReportBtn.disabled = true;
-  els.reportStatus.textContent = "姝ｅ湪鏀舵暃鍘熺偣鐢ㄦ埛...";
-  try {
-    const payload = await api("/api/generate-report", {
-      method: "POST",
-      body: JSON.stringify({
-        research_topic: researchTopic,
-        report_type: "origin_convergence",
-        source_report: state.lastReportPayload.report,
-        include_users: includeUsers,
-        selected_resident_ids: selectedIds,
-        include_knowledge: els.includeKnowledgeSource.checked,
-        include_survey: els.includeSurveySource.checked,
-      }),
-    });
-    state.lastReportPayload = payload;
-    els.reportResult.innerHTML = renderGeneratedReport(payload);
-    els.exportReportPdfBtn.disabled = false;
-    els.convergeOriginBtn.disabled = true;
-    els.reportStatus.textContent = `宸茬敓鎴愶細${payload.generated_at || ""}`;
-  } catch (error) {
-    els.reportStatus.textContent = "鏀舵暃澶辫触";
-    els.reportResult.innerHTML =
-      error.status === 428 && error.payload
-        ? renderModelRequired(error.payload)
-        : `<p class="error-state">${escapeHtml(error.message)}</p>`;
-    els.convergeOriginBtn.disabled = state.lastReportPayload?.report_type !== "target_convergence";
-  } finally {
-    els.generateReportBtn.disabled = false;
-  }
+  await generateReportRequest({
+    report_type: "origin_convergence",
+    research_topic: researchTopic,
+    source_report: state.lastReportPayload.report,
+  });
 }
 
 function selectedReportResidentIds() {
   return [...state.reportSelectedResidentIds];
 }
 
-async function generateReport() {
-  const researchTopic = els.reportTopic.value.trim();
+async function generateReportRequest(overrides = {}) {
+  const researchTopic = overrides.research_topic || els.reportTopic.value.trim();
   const includeUsers = els.reportUserScope.value !== "none";
   const selectedIds = els.reportUserScope.value === "selected" ? selectedReportResidentIds() : [];
   if (!researchTopic) {
-    els.reportResult.innerHTML = `<p class="error-state">璇峰厛濉啓璋冪爺涓婚锛屾姤鍛婁細鏍规嵁涓婚鍜屾姤鍛婄被鍨嬩竴璧风敓鎴愩€?/p>`;
+    els.reportResult.innerHTML = `<p class="error-state">请先填写调研主题。</p>`;
     return;
   }
   if (!includeUsers && !els.includeKnowledgeSource.checked && !els.includeSurveySource.checked) {
-    els.reportResult.innerHTML = `<p class="error-state">璇疯嚦灏戦€夋嫨涓€涓暟鎹簮锛氱敤鎴峰簱銆佺煡璇嗗簱鎴栭棶鍗锋眹鎬汇€?/p>`;
+    els.reportResult.innerHTML = `<p class="error-state">请至少选择一个数据源：用户库、知识库或问卷汇总。</p>`;
     return;
   }
   if (els.reportUserScope.value === "selected" && !selectedIds.length) {
-    els.reportResult.innerHTML = `<p class="error-state">璇烽€夋嫨鑷冲皯涓€涓敤鎴锋牱鏈紝鎴栨妸鐢ㄦ埛搴撹寖鍥存敼涓衡€滃叏閮ㄦ繁璁跨敤鎴封€濄€?/p>`;
+    els.reportResult.innerHTML = `<p class="error-state">请选择至少一个用户样本。</p>`;
     return;
   }
-
   els.generateReportBtn.disabled = true;
-  els.reportStatus.textContent = "姝ｅ湪鐢熸垚鎶ュ憡...";
-  els.reportResult.innerHTML = `<p class="empty-state">姝ｅ湪璇诲彇鐢ㄦ埛搴撱€佺煡璇嗗簱鍜岄棶鍗锋眹鎬伙紝骞剁敓鎴愭姤鍛?..</p>`;
+  els.convergeOriginBtn.disabled = true;
+  els.reportStatus.textContent = "正在生成报告...";
+  els.reportResult.innerHTML = `<p class="empty-state">正在读取用户库、知识库和问卷汇总，并生成报告...</p>`;
   try {
     const payload = await api("/api/generate-report", {
       method: "POST",
@@ -702,25 +681,27 @@ async function generateReport() {
         selected_resident_ids: selectedIds,
         include_knowledge: els.includeKnowledgeSource.checked,
         include_survey: els.includeSurveySource.checked,
+        ...overrides,
       }),
     });
     state.lastReportPayload = payload;
     els.reportResult.innerHTML = renderGeneratedReport(payload);
     els.exportReportPdfBtn.disabled = false;
     els.convergeOriginBtn.disabled = payload.report_type !== "target_convergence";
-    els.reportStatus.textContent = `宸茬敓鎴愶細${payload.generated_at || ""}`;
+    els.reportStatus.textContent = `已生成：${payload.generated_at || ""}`;
   } catch (error) {
     state.lastReportPayload = null;
     els.exportReportPdfBtn.disabled = true;
     els.convergeOriginBtn.disabled = true;
-    els.reportStatus.textContent = "鐢熸垚澶辫触";
-    els.reportResult.innerHTML =
-      error.status === 428 && error.payload
-        ? renderModelRequired(error.payload)
-        : `<p class="error-state">${escapeHtml(error.message)}</p>`;
+    els.reportStatus.textContent = "生成失败";
+    els.reportResult.innerHTML = error.status === 428 && error.payload ? renderModelRequired(error.payload) : `<p class="error-state">${escapeHtml(error.message)}</p>`;
   } finally {
     els.generateReportBtn.disabled = false;
   }
+}
+
+function generateReport() {
+  return generateReportRequest();
 }
 
 function selectedResidentIds() {
@@ -781,10 +762,7 @@ async function ask() {
     state.chatMessages.push({
       role: "assistant",
       text: error.payload?.answer || error.message,
-      html:
-        error.status === 428 && error.payload
-          ? renderModelRequired(error.payload)
-          : `<p class="error-state">${escapeHtml(error.message)}</p>`,
+      html: error.status === 428 && error.payload ? renderModelRequired(error.payload) : `<p class="error-state">${escapeHtml(error.message)}</p>`,
     });
     renderChatMessages();
   } finally {
@@ -793,30 +771,76 @@ async function ask() {
 }
 
 async function openResidentDetail(residentId) {
+  state.activeResidentId = residentId;
   els.detailName.textContent = "读取中";
-  els.residentDetail.innerHTML = `<p class="empty-state">姝ｅ湪璇诲彇灞呮皯璇︽儏...</p>`;
+  els.residentDetail.innerHTML = `<p class="empty-state">正在读取居民详情...</p>`;
   els.residentDialog.showModal();
   try {
     const detail = await api(`/api/residents/${encodeURIComponent(residentId)}`);
     els.detailName.textContent = detail.display_name || detail.respondent_id;
     els.residentDetail.innerHTML = renderResidentDetail(detail);
   } catch (error) {
-    const resident = state.residents.find((item) => item.respondent_id === residentId);
-    if (resident) {
-      els.detailName.textContent = residentTitle(resident);
-      els.residentDetail.innerHTML = renderResidentDetail({
-        respondent_id: resident.respondent_id,
-        display_name: resident.display_name,
-        current_phone_raw: resident.current_phone_raw,
-        base_profile: resident.profile || {},
-        life_context: resident.profile || {},
-        mobile_decision_model: resident.psychological_model || resident.profile || {},
-        representative_quotes: resident.representative_quotes || [],
-        evidence_coverage: resident.evidence_coverage || {},
-      });
+    const fallback = state.residents.find((resident) => resident.respondent_id === residentId);
+    if (fallback) {
+      els.detailName.textContent = fallback.display_name || fallback.respondent_id;
+      els.residentDetail.innerHTML = [
+        `<p class="error-state">详情接口暂时读取失败，先显示用户库摘要：${escapeHtml(error.message || "Request failed")}</p>`,
+        renderResidentDetail({
+          respondent_id: fallback.respondent_id,
+          display_name: fallback.display_name,
+          current_phone_raw: fallback.current_phone_raw,
+          base_profile: fallback.profile || {},
+          life_context: fallback.profile || {},
+          mobile_decision_model: fallback.psychological_model || {},
+          representative_quotes: fallback.representative_quotes || [],
+          evidence_coverage: fallback.evidence_coverage || {},
+          tags: fallback.tags || fallback.profile?.tags || [],
+          empathy_card: fallback.empathy_card || null,
+        }),
+      ].join("");
       return;
     }
-    els.residentDetail.innerHTML = `<p class="error-state">${escapeHtml(error.message || "灞呮皯璇︽儏璇诲彇澶辫触")}</p>`;
+    els.residentDetail.innerHTML = `<p class="error-state">${escapeHtml(error.message || "居民详情读取失败")}</p>`;
+  }
+}
+
+function openDeleteResidentDialog() {
+  const residentId = state.activeResidentId;
+  if (!residentId) return;
+  const resident = state.residents.find((item) => item.respondent_id === residentId);
+  const name = residentTitle(resident || { respondent_id: residentId });
+  els.deleteResidentPrompt.textContent = `将从知识库中永久删除“${name}”。删除后，对话、报告和用户列表都不会再使用该用户。`;
+  els.deleteResidentConfirmInput.value = "";
+  els.confirmDeleteResidentBtn.disabled = true;
+  els.deleteResidentStatus.textContent = "";
+  els.deleteResidentDialog.showModal();
+  els.deleteResidentConfirmInput.focus();
+}
+
+async function deleteActiveResident(event) {
+  event.preventDefault();
+  const residentId = state.activeResidentId;
+  if (!residentId) return;
+  if (els.deleteResidentConfirmInput.value.trim() !== "确认删除") {
+    els.deleteResidentStatus.textContent = "请输入：确认删除";
+    return;
+  }
+  els.confirmDeleteResidentBtn.disabled = true;
+  els.deleteResidentStatus.textContent = "正在删除...";
+  try {
+    await api(`/api/residents/${encodeURIComponent(residentId)}`, {
+      method: "DELETE",
+      body: JSON.stringify({ confirmation: "确认删除" }),
+    });
+    state.selectedResidentIds.delete(residentId);
+    state.reportSelectedResidentIds.delete(residentId);
+    state.activeResidentId = "";
+    els.deleteResidentDialog.close();
+    els.residentDialog.close();
+    await loadBasics();
+  } catch (error) {
+    els.deleteResidentStatus.textContent = error.message;
+    els.confirmDeleteResidentBtn.disabled = els.deleteResidentConfirmInput.value.trim() !== "确认删除";
   }
 }
 
@@ -829,97 +853,207 @@ function textBlock(title, value, full = false) {
   `;
 }
 
-function listText(items, fallback = "暂无明确证据") {
-  const values = Array.isArray(items) ? items.filter(Boolean).slice(0, 6) : items ? [items] : [];
-  return values.length ? values.join(" / ") : fallback;
+function renderResidentDetailLegacy(detail) {
+  const base = detail.base_profile || {};
+  const life = detail.life_context || {};
+  const decision = detail.mobile_decision_model || {};
+  const quotes = detail.representative_quotes || [];
+  return [
+    textBlock("基础画像", [base.occupation_or_role, base.city_or_area, detail.current_phone_raw].filter(Boolean).join(" / ")),
+    textBlock("生活背景", life.daily_routine || base.family_context || base.future_goal),
+    textBlock("购机判断", [
+      ...(decision.valued_features || []),
+      decision.price_sensitivity ? `价格敏感: ${decision.price_sensitivity}` : "",
+      ...(decision.trust_sources || []).map((item) => `信任来源: ${item}`),
+    ]),
+    textBlock("代表性证据", quotes.map((item) => item.quote_display_text || item.supporting_quote || item.quote || item).slice(0, 4), true),
+    textBlock("证据覆盖", JSON.stringify(detail.evidence_coverage || {}, null, 2), true),
+    textBlock("不要推断超过", decision.do_not_infer_beyond || base.do_not_infer_beyond, true),
+  ].join("");
 }
+
+function renderListBlock(title, values = []) {
+  const items = (values || []).filter(Boolean).slice(0, 8);
+  if (!items.length) return "";
+  return `
+    <div class="detail-block">
+      <h3>${escapeHtml(title)}</h3>
+      <ul class="empathy-list">${items.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>
+    </div>
+  `;
+}
+
+function renderEvaluationFactors(items = []) {
+  const rows = (items || []).filter(Boolean).slice(0, 8);
+  if (!rows.length) return "";
+  return `
+    <div class="detail-block full">
+      <h3>关注主题 / 诉求点 / 评估因子</h3>
+      <div class="empathy-table">
+        <div>关注主题</div><div>诉求点</div><div>评估因子</div>
+        ${rows
+          .map(
+            (item) => `
+              <div>${escapeHtml(item.topic || "")}</div>
+              <div>${escapeHtml(item.need || "")}</div>
+              <div>${escapeHtml(item.factor || "")}</div>
+            `,
+          )
+          .join("")}
+      </div>
+    </div>
+  `;
+}
+
+function renderEmpathyCard(card, detail) {
+  if (!card) return "";
+  const profile = card.basic_profile || {};
+  const views = card.views || {};
+  const journey = card.purchase_journey || {};
+  const decision = card.decision_mode || {};
+  const concerns = card.concerns || {};
+  return `
+    <section class="empathy-card detail-block full">
+      <div class="empathy-head">
+        <div>
+          <p class="eyebrow">Empathy Card</p>
+          <h3>${escapeHtml(card.snapshot?.one_sentence_summary || detail.display_name || "用户共情卡")}</h3>
+        </div>
+        ${tags([...(detail.tags || []).slice(0, 5), card.snapshot?.confidence ? `置信度: ${card.snapshot.confidence}` : ""])}
+      </div>
+      <p class="quote-line">${escapeHtml(card.snapshot?.classic_quote || "访谈未提及")}</p>
+    </section>
+    ${textBlock("共情基础画像", [
+      profile.birth_decade,
+      profile.growth_place,
+      profile.family_background,
+      profile.education,
+      profile.living_place,
+      profile.occupation_social_circle,
+      profile.income,
+      profile.elder_child_status,
+      profile.house_car_status,
+    ].filter(Boolean).join(" / "))}
+    ${textBlock("消费观 / 科技观 / 品牌观", [views.consumption_view, views.technology_view, views.brand_view].filter(Boolean).join("\n"))}
+    ${textBlock("购买路径关键触点", [
+      journey.learn ? `了解: ${journey.learn}` : "",
+      journey.attract ? `吸引: ${journey.attract}` : "",
+      journey.ask ? `询问: ${journey.ask}` : "",
+      journey.buy ? `购买: ${journey.buy}` : "",
+      journey.advocate ? `拥护: ${journey.advocate}` : "",
+    ].filter(Boolean).join("\n"), true)}
+    ${textBlock("购机决策模式", [
+      decision.dominant ? `主导模式: ${decision.dominant}` : "",
+      ...(decision.options || []).map((item) => `相关模式: ${item}`),
+      decision.explanation,
+    ].filter(Boolean).join("\n"))}
+    ${textBlock("手机意味着什么", card.phone_meaning)}
+    ${renderListBlock("关注主题", concerns.themes || [])}
+    ${renderListBlock("诉求点", concerns.needs || [])}
+    ${renderEvaluationFactors(concerns.evaluation_factors || [])}
+    ${textBlock("证据引用", (card.evidence_refs || []).map((item) => `${item.claim || "判断"}: ${item.evidence || ""}`).join("\n"), true)}
+  `;
+}
+
 function renderResidentDetail(detail) {
   const base = detail.base_profile || {};
   const life = detail.life_context || {};
   const decision = detail.mobile_decision_model || {};
   const quotes = detail.representative_quotes || [];
-  const identity = [
-    base.life_stage,
-    base.occupation_or_role,
-    base.city_or_area,
-    detail.current_phone_raw ? `当前手机：${detail.current_phone_raw}` : "",
-  ]
-    .filter(Boolean)
-    .join(" / ");
-  const quoteHtml = quotes
-    .slice(0, 3)
-    .map(
-      (item) => `
-        <blockquote>
-          ${escapeHtml(item.quote_display_text || item.supporting_quote || item.quote || item)}
-          <footer>${escapeHtml(item.citation_label || item.module || "")}</footer>
-        </blockquote>
-      `,
-    )
-    .join("");
-  return `
-    <section class="empathy-profile full">
-      <div class="empathy-hero">
-        <p class="eyebrow">Empathy Card</p>
-        <h3>${escapeHtml(detail.display_name || detail.respondent_id || "用户共情卡")}</h3>
-        <p>${escapeHtml(identity || "访谈中没有足够身份信息")}</p>
-      </div>
-      <div class="empathy-grid">
-        <div class="detail-block">
-          <h3>我是谁</h3>
-          <p>${escapeHtml(identity || "暂无明确身份信息")}</p>
-        </div>
-        <div class="detail-block">
-          <h3>我的生活现实</h3>
-          <p>${escapeHtml(life.daily_routine || base.family_context || base.future_goal || "暂无明确生活背景")}</p>
-        </div>
-        <div class="detail-block">
-          <h3>我怎么判断手机</h3>
-          <p>${escapeHtml(listText(decision.valued_features || base.valued_features))}</p>
-        </div>
-        <div class="detail-block">
-          <h3>我会被什么影响</h3>
-          <p>${escapeHtml(
-            [
-              decision.price_sensitivity ? `价格敏感：${decision.price_sensitivity}` : "",
-              listText(decision.trust_sources || base.trust_sources, ""),
-            ]
-              .filter(Boolean)
-              .join("；") || "暂无明确影响因素",
-          )}</p>
-        </div>
-      </div>
-      <div class="detail-block full">
-        <h3>代表原话</h3>
-        ${quoteHtml || `<p>暂无代表原话</p>`}
-      </div>
-      <div class="detail-block full">
-        <h3>证据边界</h3>
-        <p>${escapeHtml(decision.do_not_infer_beyond || base.do_not_infer_beyond || "只基于当前访谈材料判断，不外推未提及经历。")}</p>
-      </div>
-    </section>
-  `;
+  return [
+    renderEmpathyCard(detail.empathy_card, detail),
+    textBlock("基础画像", [base.occupation_or_role, base.city_or_area, detail.current_phone_raw].filter(Boolean).join(" / ")),
+    textBlock("生活背景", life.daily_routine || base.family_context || base.future_goal),
+    textBlock("购机判断", [
+      ...(decision.valued_features || []),
+      decision.price_sensitivity ? `价格敏感: ${decision.price_sensitivity}` : "",
+      ...(decision.trust_sources || []).map((item) => `信任来源: ${item}`),
+    ]),
+    textBlock("代表性证据", quotes.map((item) => item.quote_display_text || item.supporting_quote || item.quote || item).slice(0, 4), true),
+    textBlock("证据覆盖", JSON.stringify(detail.evidence_coverage || {}, null, 2), true),
+    textBlock("不要推断超过", decision.do_not_infer_beyond || base.do_not_infer_beyond, true),
+  ].filter(Boolean).join("");
 }
+
+function isReadableTextFile(file) {
+  const name = file.name.toLowerCase();
+  return (
+    file.type.startsWith("text/") ||
+    ["application/json", "application/csv"].includes(file.type) ||
+    [".txt", ".md", ".csv", ".json"].some((suffix) => name.endsWith(suffix))
+  );
+}
+
+function isAudioFile(file) {
+  const name = file.name.toLowerCase();
+  return file.type.startsWith("audio/") || file.type === "video/mp4" || [".mp3", ".m4a", ".wav", ".webm", ".ogg", ".mp4"].some((suffix) => name.endsWith(suffix));
+}
+
+function readFileAsDataUrl(file) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => resolve(String(reader.result || ""));
+    reader.onerror = () => reject(reader.error || new Error("File read failed"));
+    reader.readAsDataURL(file);
+  });
+}
+
 async function readSelectedFiles() {
   const files = [...(els.importFile.files || [])];
   const items = [];
   for (const [index, file] of files.entries()) {
     items.push({
-      display_name: file.name.replace(/\.[^.]+$/, "") || `鎵归噺绱犳潗 ${index + 1}`,
+      display_name: file.name.replace(/\.[^.]+$/, "") || `批量素材 ${index + 1}`,
       source_filename: file.name,
-      material_text: await file.text(),
+      material_text: isReadableTextFile(file) ? await file.text() : "",
     });
   }
   return items;
+}
+
+async function readSelectedFilesWithAudio() {
+  const files = [...(els.importFile.files || [])];
+  const items = [];
+  for (const [index, file] of files.entries()) {
+    const item = {
+      display_name: file.name.replace(/\.[^.]+$/, "") || `Imported material ${index + 1}`,
+      source_filename: file.name,
+      material_text: isReadableTextFile(file) ? await file.text() : "",
+    };
+    if (isAudioFile(file)) {
+      item.audio_attachment = {
+        name: file.name,
+        type: file.type || "application/octet-stream",
+        size: file.size,
+        data_url: await readFileAsDataUrl(file),
+      };
+    }
+    items.push(item);
+  }
+  return items;
+}
+
+async function readKnowledgeAttachments() {
+  const files = [...(els.knowledgeFileInput.files || [])];
+  const attachments = [];
+  for (const file of files) {
+    attachments.push({
+      name: file.name,
+      type: file.type || "application/octet-stream",
+      size: file.size,
+      text: isReadableTextFile(file) ? await file.text() : "",
+    });
+  }
+  return attachments;
 }
 
 async function submitUserImport(event) {
   event.preventDefault();
   els.importStatus.textContent = "正在批量导入并自动处理...";
   try {
-    const fileItems = await readSelectedFiles();
+    const fileItems = await readSelectedFilesWithAudio();
     const manualText = els.importMaterialText.value.trim();
-    const manualItems = manualText ? [{ display_name: els.importDisplayName.value || "鎵嬪姩杈撳叆绱犳潗", material_text: manualText }] : [];
+    const manualItems = manualText ? [{ display_name: els.importDisplayName.value || "手动输入素材", material_text: manualText }] : [];
     const items = [...fileItems, ...manualItems];
     if (!items.length) {
       els.importStatus.textContent = "请上传文件或粘贴素材文本。";
@@ -944,7 +1078,7 @@ async function submitUserImport(event) {
 
 async function submitProject(event) {
   event.preventDefault();
-  els.projectStatus.textContent = "姝ｅ湪鏂板...";
+  els.projectStatus.textContent = "正在新增...";
   try {
     const payload = await api("/api/research-projects", {
       method: "POST",
@@ -958,6 +1092,28 @@ async function submitProject(event) {
     await loadBasics();
   } catch (error) {
     els.projectStatus.textContent = error.message;
+  }
+}
+
+async function submitKnowledge(event) {
+  event.preventDefault();
+  els.knowledgeStatus.textContent = "正在保存到知识库...";
+  try {
+    const attachments = await readKnowledgeAttachments();
+    const payload = await api("/api/knowledge-import", {
+      method: "POST",
+      body: JSON.stringify({
+        title: els.knowledgeTitleInput.value,
+        text: els.knowledgeTextInput.value,
+        tags: els.knowledgeTagsInput.value,
+        attachments,
+      }),
+    });
+    els.knowledgeStatus.textContent = `已保存 ${payload.imported_count} 条知识`;
+    els.knowledgeForm.reset();
+    await loadBasics();
+  } catch (error) {
+    els.knowledgeStatus.textContent = error.message;
   }
 }
 
@@ -986,9 +1142,8 @@ function setChatMode(mode) {
 
 async function loadBasics() {
   const health = await fetch("/api/health").then((response) => response.json());
-  els.healthBadge.textContent = health.has_deepseek_key ? "澶фā鍨嬪凡鎺ュ叆" : "澶фā鍨嬫湭鎺ュ叆";
+  els.healthBadge.textContent = health.has_deepseek_key ? "大模型已接入" : "大模型未接入";
   els.healthBadge.className = `status-pill ${health.has_deepseek_key ? "ready" : "warn"}`;
-
   const [overview, residents, projects, survey] = await Promise.all([
     api("/api/town-overview"),
     api("/api/residents"),
@@ -1012,9 +1167,7 @@ function showLoadError(error) {
 }
 
 function bindEvents() {
-  els.sidebarToggle.addEventListener("click", () => {
-    els.appShell.classList.toggle("sidebar-collapsed");
-  });
+  els.sidebarToggle.addEventListener("click", () => els.appShell.classList.toggle("sidebar-collapsed"));
   $$(".nav-item").forEach((button) => button.addEventListener("click", () => setView(button.dataset.view)));
   $$("[data-manage-mode]").forEach((button) => button.addEventListener("click", () => setManageMode(button.dataset.manageMode)));
   $$("[data-mode]").forEach((button) => button.addEventListener("click", () => setChatMode(button.dataset.mode)));
@@ -1032,22 +1185,18 @@ function bindEvents() {
     renderChatMessages();
   });
   els.sampleBtn.addEventListener("click", () => {
-    els.questionInput.value = "濡傛灉 HOT70 娑ㄤ环 5000 PKR锛屽嬀閫夌殑娣辫灞呮皯杩樹細涔板悧锛熷畾閲忛棶鍗蜂汉鍙ｅ眰鑳芥彁渚涗粈涔堟敮鎸侊紵";
+    els.questionInput.value = "如果 HOT70 涨价 5000 PKR，勾选的深访居民还会买吗？定量问卷人口层能提供什么支持？";
     els.questionInput.focus();
   });
   els.subjectivityLevel.addEventListener("input", () => {
     els.subjectivityValue.textContent = els.subjectivityLevel.value;
   });
   els.selectAllResidents.addEventListener("change", () => {
-    state.selectedResidentIds = els.selectAllResidents.checked
-      ? new Set(state.residents.map((resident) => resident.respondent_id))
-      : new Set();
+    state.selectedResidentIds = els.selectAllResidents.checked ? new Set(state.residents.map((resident) => resident.respondent_id)) : new Set();
     renderParticipantList();
   });
   els.selectAllReportResidents.addEventListener("change", () => {
-    state.reportSelectedResidentIds = els.selectAllReportResidents.checked
-      ? new Set(state.residents.map((resident) => resident.respondent_id))
-      : new Set();
+    state.reportSelectedResidentIds = els.selectAllReportResidents.checked ? new Set(state.residents.map((resident) => resident.respondent_id)) : new Set();
     renderReportResidentList();
   });
   els.participantList.addEventListener("change", (event) => {
@@ -1065,30 +1214,21 @@ function bindEvents() {
   els.generateReportBtn.addEventListener("click", generateReport);
   els.exportReportPdfBtn.addEventListener("click", exportReportPdf);
   els.convergeOriginBtn.addEventListener("click", convergeOriginUser);
-  els.outlineInfoFile.addEventListener("change", () => syncOutlineFileText().catch((error) => {
-    els.outlineStatus.textContent = error.message || "鏂囦欢璇诲彇澶辫触";
-  }));
-  els.generateOutlineBtn.addEventListener("click", () => generateOutline());
-  els.exportOutlinePdfBtn.addEventListener("click", exportOutlinePdf);
-  els.exportOutlineWordBtn.addEventListener("click", exportOutlineWord);
-  els.openOutlineRevisionBtn.addEventListener("click", () => {
-    els.outlineRevisionInput.value = "";
-    els.outlineRevisionStatus.textContent = "";
-    els.outlineRevisionDialog.showModal();
-    els.outlineRevisionInput.focus();
-  });
-  els.closeOutlineRevisionBtn.addEventListener("click", () => els.outlineRevisionDialog.close());
-  els.reviseOutlineBtn.addEventListener("click", () => {
-    const revision = els.outlineRevisionInput.value.trim();
-    if (!revision) {
-      els.outlineRevisionStatus.textContent = "请写下希望怎么修改。";
-      return;
-    }
-    generateOutline(revision);
-  });
   els.userImportForm.addEventListener("submit", submitUserImport);
   els.projectForm.addEventListener("submit", submitProject);
+  els.openKnowledgeDialogBtn.addEventListener("click", () => {
+    els.knowledgeStatus.textContent = "";
+    els.knowledgeDialog.showModal();
+  });
+  els.closeKnowledgeDialogBtn.addEventListener("click", () => els.knowledgeDialog.close());
+  els.knowledgeForm.addEventListener("submit", submitKnowledge);
   els.closeDetailBtn.addEventListener("click", () => els.residentDialog.close());
+  els.deleteResidentBtn.addEventListener("click", openDeleteResidentDialog);
+  els.closeDeleteResidentDialogBtn.addEventListener("click", () => els.deleteResidentDialog.close());
+  els.deleteResidentConfirmInput.addEventListener("input", () => {
+    els.confirmDeleteResidentBtn.disabled = els.deleteResidentConfirmInput.value.trim() !== "确认删除";
+  });
+  els.deleteResidentForm.addEventListener("submit", deleteActiveResident);
   els.residentList.addEventListener("click", (event) => {
     const card = event.target.closest("[data-resident-id]");
     if (card) openResidentDetail(card.dataset.residentId);
@@ -1101,12 +1241,3 @@ setManageMode("user");
 setChatMode("single");
 createConversation("single");
 loadBasics().catch(showLoadError);
-
-
-
-
-
-
-
-
-

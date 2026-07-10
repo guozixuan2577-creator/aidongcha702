@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>AI 洞察小镇 aidongcha2-1</title>
+    <title>AI 洞察小镇</title>
     <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
@@ -11,14 +11,13 @@
       <aside class="sidebar" aria-label="主导航">
         <button id="sidebarToggle" class="sidebar-toggle" type="button" title="收起或展开侧边栏">‹</button>
         <div class="brand-block">
-          <p class="eyebrow">aidongcha2-1</p>
+          <p class="eyebrow">AI Insights Town</p>
           <h1>用户小镇</h1>
-          <span id="healthBadge" class="status-pill">大模型检测中</span>
+          <span id="healthBadge" class="status-pill">模型检测中</span>
         </div>
         <nav class="nav-list">
           <button class="nav-item active" type="button" data-view="dashboard"><span>看板</span></button>
           <button class="nav-item" type="button" data-view="management"><span>管理</span></button>
-          <button class="nav-item" type="button" data-view="outline"><span>访谈大纲</span></button>
           <button class="nav-item" type="button" data-view="dialogue"><span>对话</span></button>
           <button class="nav-item" type="button" data-view="reports"><span>用户洞察报告</span></button>
         </nav>
@@ -34,7 +33,7 @@
             <button id="refreshBtn" class="ghost-button" type="button">刷新</button>
           </div>
           <div id="overviewGrid" class="metric-grid"></div>
-          <section class="section-band">
+          <section class="section-band projects-section">
             <div class="section-head">
               <h3>调研项目</h3>
               <span id="projectCount" class="status-pill">0 项</span>
@@ -43,10 +42,13 @@
           </section>
           <section class="section-band">
             <div class="section-head">
-              <h3>问卷人口概况</h3>
+              <div>
+                <h3>问卷人口概况</h3>
+                <p class="section-note">新增定量用户后会自动刷新。</p>
+              </div>
               <span class="status-pill">聚合展示</span>
             </div>
-            <div id="surveyInsights" class="insight-grid"></div>
+            <div id="surveyInsights" class="survey-chart-grid"></div>
           </section>
         </section>
 
@@ -60,6 +62,7 @@
           <div class="segmented" role="tablist" aria-label="管理类型">
             <button class="segment active" data-manage-mode="user" type="button">新增用户</button>
             <button class="segment" data-manage-mode="project" type="button">新增调研项目</button>
+            <button id="openKnowledgeDialogBtn" class="segment" type="button">新增知识库</button>
           </div>
 
           <form id="userImportForm" class="form-surface">
@@ -81,7 +84,7 @@
               </label>
               <label class="field">
                 <span>批量素材文件</span>
-                <input id="importFile" type="file" multiple />
+                <input id="importFile" type="file" multiple accept=".txt,.md,.csv,.json,.mp3,.m4a,.wav,.webm,.ogg,.mp4,text/*,audio/*,video/mp4" />
               </label>
             </div>
             <label class="field">
@@ -118,43 +121,6 @@
             </div>
             <div id="managementProjectList" class="project-grid"></div>
           </section>
-        </section>
-
-        <section id="outlineView" class="view" aria-labelledby="outlineTitle">
-          <div class="view-head">
-            <div>
-              <p class="eyebrow">Interview Guide</p>
-              <h2 id="outlineTitle">访谈大纲生成</h2>
-            </div>
-            <div class="button-row">
-              <button id="exportOutlinePdfBtn" class="ghost-button" type="button" disabled>导出 PDF</button>
-              <button id="exportOutlineWordBtn" class="ghost-button" type="button" disabled>导出 Word</button>
-              <button id="openOutlineRevisionBtn" class="ghost-button" type="button" disabled>修改要求</button>
-              <button id="generateOutlineBtn" class="primary-button" type="button">生成大纲</button>
-            </div>
-          </div>
-
-          <section class="outline-builder form-surface">
-            <div class="form-grid outline-form-grid">
-              <label class="field wide">
-                <span>访谈主题</span>
-                <input id="outlineTopic" type="text" placeholder="例如：HOT70 目标用户收敛、涨价接受度、年轻潮流用户机会" />
-              </label>
-              <label class="field">
-                <span>访谈对象信息文件</span>
-                <input id="outlineInfoFile" type="file" multiple />
-              </label>
-            </div>
-            <label class="field">
-              <span>访谈对象基本信息</span>
-              <textarea id="outlineIntervieweeInfo" rows="9" placeholder="可粘贴姓名、年龄、城市、职业/学生身份、当前手机、预算、家庭/社交/娱乐/购买背景、已有访谈摘录等。也可以上传 txt/md/json/csv 文件后自动合并到这里。"></textarea>
-            </label>
-            <p id="outlineStatus" class="status-text"></p>
-          </section>
-
-          <div id="outlineResult" class="answer-area">
-            <p class="empty-state">上传或粘贴访谈对象信息，填写访谈主题后，点击“生成大纲”。</p>
-          </div>
         </section>
 
         <section id="dialogueView" class="view" aria-labelledby="dialogueTitle">
@@ -239,7 +205,7 @@
                 <textarea id="questionInput" rows="1" placeholder="输入消息，或上传文档..."></textarea>
                 <button id="askBtn" class="primary-button send-button" type="button">发送</button>
               </div>
-              <p class="section-note">支持连续追问；系统会结合当前对话上下文、用户库、知识库和问卷汇总回答。</p>
+              <p class="section-note">系统会结合当前对话上下文、用户库、知识库和问卷汇总回答。</p>
             </section>
           </section>
 
@@ -275,12 +241,13 @@
             <div class="form-grid report-form-grid">
               <label class="field wide">
                 <span>调研主题</span>
-                <input id="reportTopic" type="text" placeholder="例如：HOT70 目标用户收敛、涨价接受度、年轻潮流用户机会" />
+                <input id="reportTopic" type="text" placeholder="例如：HOT70 目标用户收敛、NOTE 系列升级人群、CAMON 影像用户机会" />
               </label>
               <label class="field">
                 <span>报告类型</span>
                 <select id="reportType">
                   <option value="target_convergence">目标用户收敛报告</option>
+                  <option value="origin_convergence">原点用户收敛报告</option>
                   <option value="divergent_summary">发散结论报告</option>
                 </select>
               </label>
@@ -329,30 +296,69 @@
             <p class="eyebrow">Resident Detail</p>
             <h2 id="detailName">居民详情</h2>
           </div>
-          <button id="closeDetailBtn" class="ghost-button" type="button">关闭</button>
+          <div class="button-row">
+            <button id="deleteResidentBtn" class="danger-button" type="button">永久删除</button>
+            <button id="closeDetailBtn" class="ghost-button" type="button">关闭</button>
+          </div>
         </div>
         <div id="residentDetail" class="detail-grid"></div>
       </div>
     </dialog>
 
-    <dialog id="outlineRevisionDialog" class="modal">
-      <div class="modal-body">
+    <dialog id="deleteResidentDialog" class="modal">
+      <form id="deleteResidentForm" class="modal-body">
         <div class="section-head">
           <div>
-            <p class="eyebrow">Revise Guide</p>
-            <h2>怎么修改这份大纲</h2>
+            <p class="eyebrow">Delete Resident</p>
+            <h2>永久删除用户</h2>
           </div>
-          <button id="closeOutlineRevisionBtn" class="ghost-button" type="button">关闭</button>
+          <button id="closeDeleteResidentDialogBtn" class="ghost-button" type="button">关闭</button>
+        </div>
+        <p id="deleteResidentPrompt" class="section-note"></p>
+        <label class="field">
+          <span>请输入 确认删除</span>
+          <input id="deleteResidentConfirmInput" type="text" autocomplete="off" />
+        </label>
+        <div class="button-row">
+          <button id="confirmDeleteResidentBtn" class="danger-button" type="submit" disabled>确认永久删除</button>
+          <span id="deleteResidentStatus" class="status-text"></span>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="knowledgeDialog" class="modal">
+      <form id="knowledgeForm" class="modal-body">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Knowledge Base</p>
+            <h2>新增知识库</h2>
+          </div>
+          <button id="closeKnowledgeDialogBtn" class="ghost-button" type="button">关闭</button>
+        </div>
+        <div class="form-grid knowledge-form-grid">
+          <label class="field wide">
+            <span>知识标题</span>
+            <input id="knowledgeTitleInput" type="text" required placeholder="例如：NOTE70 渠道反馈、竞品门店观察" />
+          </label>
+          <label class="field">
+            <span>标签</span>
+            <input id="knowledgeTagsInput" type="text" placeholder="用逗号分隔，例如 渠道, 竞品, HOT70" />
+          </label>
         </div>
         <label class="field">
-          <span>修改要求</span>
-          <textarea id="outlineRevisionInput" rows="8" placeholder="例如：更聚焦价格敏感和涨价接受度；减少品牌问题；增加对家庭影响和线下渠道的追问；把问题写得更口语化。"></textarea>
+          <span>知识文本 / 对话内容</span>
+          <textarea id="knowledgeTextInput" rows="8" placeholder="粘贴对话、会议纪要、市场观察或对附件的说明。"></textarea>
         </label>
-        <div class="button-row modal-actions">
-          <button id="reviseOutlineBtn" class="primary-button" type="button">按要求重新生成</button>
-          <span id="outlineRevisionStatus" class="status-text"></span>
+        <label class="field">
+          <span>附件</span>
+          <input id="knowledgeFileInput" type="file" multiple accept=".txt,.md,.csv,.json,.pdf,.doc,.docx,image/*" />
+        </label>
+        <p class="section-note">文本类文件会读取正文；图片、PDF、Word 会先作为附件元信息进入知识库。</p>
+        <div class="button-row">
+          <button class="primary-button" type="submit">保存到知识库</button>
+          <span id="knowledgeStatus" class="status-text"></span>
         </div>
-      </div>
+      </form>
     </dialog>
 
     <script src="/app.js" type="module"></script>

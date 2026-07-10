@@ -22,30 +22,3 @@
 [2026-07-09T11:03:45.779Z] starting server
 [2026-07-09T11:03:45.999Z] server module imported
 [2026-07-09T11:03:46.018Z] Pakistan mobile user town running at http://127.0.0.1:5181
-[2026-07-10T04:58:00.873Z] starting server
-[2026-07-10T04:58:01.865Z] server module imported
-[2026-07-10T04:58:01.889Z] Pakistan mobile user town running at http://127.0.0.1:5201
-[2026-07-10T05:06:58.335Z] starting server
-[2026-07-10T05:06:58.397Z] uncaughtException: file:///C:/Users/zixuan.guo/Documents/AI%E6%B4%9E%E5%AF%9F/aidongcha702-github-upload/api/%5B...path%5D.js:5
-  generateInterviewOutline,
-  ^^^^^^^^^^^^^^^^^^^^^^^^
-SyntaxError: The requested module '../lib/town-core.js' does not provide an export named 'generateInterviewOutline'
-    at #asyncInstantiate (node:internal/modules/esm/module_job:319:21)
-    at async ModuleJob.run (node:internal/modules/esm/module_job:422:5)
-    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:661:26)
-    at async file:///C:/Users/zixuan.guo/Documents/AI%E6%B4%9E%E5%AF%9F/aidongcha702-github-upload/server/run.js:27:1
-[2026-07-10T05:07:27.251Z] starting server
-[2026-07-10T05:07:27.377Z] uncaughtException: file:///C:/Users/zixuan.guo/Documents/AI%E6%B4%9E%E5%AF%9F/aidongcha702-github-upload/api/%5B...path%5D.js:5
-  generateInterviewOutline,
-  ^^^^^^^^^^^^^^^^^^^^^^^^
-SyntaxError: The requested module '../lib/town-core.js' does not provide an export named 'generateInterviewOutline'
-    at #asyncInstantiate (node:internal/modules/esm/module_job:319:21)
-    at async ModuleJob.run (node:internal/modules/esm/module_job:422:5)
-    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:661:26)
-    at async file:///C:/Users/zixuan.guo/Documents/AI%E6%B4%9E%E5%AF%9F/aidongcha702-github-upload/server/run.js:27:1
-[2026-07-10T05:09:12.328Z] starting server
-[2026-07-10T05:09:12.462Z] server module imported
-[2026-07-10T05:09:12.488Z] Pakistan mobile user town running at http://127.0.0.1:5203
-[2026-07-10T05:46:42.482Z] starting server
-[2026-07-10T05:46:42.567Z] server module imported
-[2026-07-10T05:46:42.577Z] Pakistan mobile user town running at http://127.0.0.1:5204
