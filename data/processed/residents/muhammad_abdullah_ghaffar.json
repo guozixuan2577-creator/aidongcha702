@@ -1,0 +1,268 @@
+{
+  "respondent_id": "muhammad_abdullah_ghaffar",
+  "display_name": "Muhammad Abdullah Ghaffar",
+  "current_phone_raw": "",
+  "base_profile": {
+    "source": "interview_extraction",
+    "life_stage": "学生",
+    "occupation_or_role": "student",
+    "city_or_area": "Lahore",
+    "family_context": "My name is Muhammad Abdullah, and I am 21 years old. I am a CA student and have an elder brother. I belong to Sargodha. Currently, I live in Lahore and study in an MBBS environmen...",
+    "future_goal": "Sargodha did not offer many networking opportunities, whereas Lahore is a much larger city with greater potential for building professional and social connections. In Lahore, you get the chance to meet people from diver...",
+    "evidence_ids": [
+      "IDI_MUHAMMAD_ABDULLAH__0001",
+      "IDI_MUHAMMAD_ABDULLAH__0004",
+      "IDI_MUHAMMAD_ABDULLAH__0005",
+      "IDI_MUHAMMAD_ABDULLAH__0006",
+      "IDI_MUHAMMAD_ABDULLAH__0010",
+      "IDI_MUHAMMAD_ABDULLAH__0011",
+      "IDI_MUHAMMAD_ABDULLAH__0012",
+      "IDI_MUHAMMAD_ABDULLAH__0013",
+      "IDI_MUHAMMAD_ABDULLAH__0014",
+      "IDI_MUHAMMAD_ABDULLAH__0015",
+      "IDI_MUHAMMAD_ABDULLAH__0018",
+      "IDI_MUHAMMAD_ABDULLAH__0027",
+      "IDI_MUHAMMAD_ABDULLAH__0028",
+      "IDI_MUHAMMAD_ABDULLAH__0029",
+      "IDI_MUHAMMAD_ABDULLAH__0032",
+      "IDI_MUHAMMAD_ABDULLAH__0073"
+    ]
+  },
+  "life_context": {
+    "daily_routine": "Sargodha did not offer many networking opportunities, whereas Lahore is a much larger city with greater potential for building professional and social connections. In Lahore, you get the chance to meet people from diver...",
+    "social_context": [
+      "family",
+      "friends",
+      "own experience"
+    ],
+    "phone_usage_scenario": [
+      "学习",
+      "家庭沟通",
+      "社交",
+      "工作",
+      "通话",
+      "视频",
+      "游戏",
+      "拍照",
+      "直播/内容创作",
+      "支付"
+    ],
+    "income_budget_signal": "price_sensitive",
+    "evidence_ids": [
+      "IDI_MUHAMMAD_ABDULLAH__0001",
+      "IDI_MUHAMMAD_ABDULLAH__0004",
+      "IDI_MUHAMMAD_ABDULLAH__0005",
+      "IDI_MUHAMMAD_ABDULLAH__0006",
+      "IDI_MUHAMMAD_ABDULLAH__0010",
+      "IDI_MUHAMMAD_ABDULLAH__0011",
+      "IDI_MUHAMMAD_ABDULLAH__0012",
+      "IDI_MUHAMMAD_ABDULLAH__0013",
+      "IDI_MUHAMMAD_ABDULLAH__0014",
+      "IDI_MUHAMMAD_ABDULLAH__0015",
+      "IDI_MUHAMMAD_ABDULLAH__0018",
+      "IDI_MUHAMMAD_ABDULLAH__0027",
+      "IDI_MUHAMMAD_ABDULLAH__0028",
+      "IDI_MUHAMMAD_ABDULLAH__0029",
+      "IDI_MUHAMMAD_ABDULLAH__0032",
+      "IDI_MUHAMMAD_ABDULLAH__0073"
+    ]
+  },
+  "mobile_decision_model": {
+    "valued_features": [
+      "price",
+      "storage",
+      "battery",
+      "design",
+      "performance",
+      "camera",
+      "durability",
+      "service",
+      "display"
+    ],
+    "pain_points": [
+      "storage",
+      "battery",
+      "performance",
+      "service",
+      "display"
+    ],
+    "mentioned_brands": [
+      "iPhone",
+      "Vivo",
+      "Infinix",
+      "Samsung",
+      "Apple",
+      "OPPO",
+      "Realme",
+      "Redmi",
+      "TECNO",
+      "Xiaomi"
+    ],
+    "price_sensitivity": "high",
+    "trust_sources": [
+      "family",
+      "friends",
+      "own experience"
+    ],
+    "motivations": [
+      "Sargodha did not offer many networking opportunities, whereas Lahore is a much larger city with greater potential for building professional and social connections. In Lahore, you...",
+      "I plan to go abroad in the future, and one of my main goals is to complete my studies as quickly as possible so that I can gain practical experience and start my professional care...",
+      "Many people from Generation Z are not easily satisfied and are always looking for new opportunities and experiences. They often want to achieve multiple goals during their studies...",
+      "It depends on the situation. If I am with lawyers and CMA students, and they are discussing topics like democracy or case studies, I also join the discussion. Similarly, I partici...",
+      "If there is a discount, the gift should not be less than 5k. It should include Soundcore or Soundpeats earbuds, and it should also come with a charger if accessories are included....",
+      "First impression of mobile :\nIt should be slim and attractive, with a unique color. I prefer a slim and lightweight phone. I also like having an action button, especially for gami..."
+    ],
+    "tradeoff_logic": "",
+    "risk_aversion": "",
+    "do_not_infer_beyond": "Do not assume unmentioned apps, gaming habits, purchase channels, income, or brand opinions.",
+    "evidence_ids": [
+      "IDI_MUHAMMAD_ABDULLAH__0001",
+      "IDI_MUHAMMAD_ABDULLAH__0004",
+      "IDI_MUHAMMAD_ABDULLAH__0005",
+      "IDI_MUHAMMAD_ABDULLAH__0006",
+      "IDI_MUHAMMAD_ABDULLAH__0010",
+      "IDI_MUHAMMAD_ABDULLAH__0011",
+      "IDI_MUHAMMAD_ABDULLAH__0012",
+      "IDI_MUHAMMAD_ABDULLAH__0013",
+      "IDI_MUHAMMAD_ABDULLAH__0014",
+      "IDI_MUHAMMAD_ABDULLAH__0015",
+      "IDI_MUHAMMAD_ABDULLAH__0018",
+      "IDI_MUHAMMAD_ABDULLAH__0027",
+      "IDI_MUHAMMAD_ABDULLAH__0028",
+      "IDI_MUHAMMAD_ABDULLAH__0029",
+      "IDI_MUHAMMAD_ABDULLAH__0032",
+      "IDI_MUHAMMAD_ABDULLAH__0073"
+    ]
+  },
+  "pakistan_context_overlay": [
+    {
+      "dimension": "purchasing_power",
+      "reason": "This resident has price or budget sensitivity signals.",
+      "market_refs": []
+    },
+    {
+      "dimension": "currency_inflation",
+      "reason": "Phone retail prices are affected by PKR depreciation and import-cost pressure.",
+      "market_refs": []
+    },
+    {
+      "dimension": "regulation",
+      "reason": "PTA/SKD/FBR shape phone availability, legality, and retail pricing.",
+      "market_refs": []
+    },
+    {
+      "dimension": "seasonality",
+      "reason": "Eid and school/work cycles can affect buying timing.",
+      "market_refs": []
+    },
+    {
+      "dimension": "channel_reality",
+      "reason": "Trust sources and buying channels influence final decisions.",
+      "market_refs": []
+    },
+    {
+      "dimension": "brand_market_context",
+      "reason": "The resident mentioned or uses brands that compete in Pakistan.",
+      "market_refs": []
+    },
+    {
+      "dimension": "youth_life_pressure",
+      "reason": "Student, young professional, family, and career goals shape phone value judgment.",
+      "market_refs": []
+    },
+    {
+      "dimension": "usage_environment",
+      "reason": "Daily usage scenarios shape which phone features matter.",
+      "market_refs": []
+    }
+  ],
+  "evidence_boundary": {
+    "direct_interview_evidence_ids": [
+      "IDI_MUHAMMAD_ABDULLAH__0001",
+      "IDI_MUHAMMAD_ABDULLAH__0004",
+      "IDI_MUHAMMAD_ABDULLAH__0005",
+      "IDI_MUHAMMAD_ABDULLAH__0006",
+      "IDI_MUHAMMAD_ABDULLAH__0010",
+      "IDI_MUHAMMAD_ABDULLAH__0011",
+      "IDI_MUHAMMAD_ABDULLAH__0012",
+      "IDI_MUHAMMAD_ABDULLAH__0013",
+      "IDI_MUHAMMAD_ABDULLAH__0014",
+      "IDI_MUHAMMAD_ABDULLAH__0015",
+      "IDI_MUHAMMAD_ABDULLAH__0018",
+      "IDI_MUHAMMAD_ABDULLAH__0027",
+      "IDI_MUHAMMAD_ABDULLAH__0028",
+      "IDI_MUHAMMAD_ABDULLAH__0029",
+      "IDI_MUHAMMAD_ABDULLAH__0031",
+      "IDI_MUHAMMAD_ABDULLAH__0032",
+      "IDI_MUHAMMAD_ABDULLAH__0073"
+    ],
+    "strong_evidence_ids": [
+      "IDI_MUHAMMAD_ABDULLAH__0001",
+      "IDI_MUHAMMAD_ABDULLAH__0004",
+      "IDI_MUHAMMAD_ABDULLAH__0005",
+      "IDI_MUHAMMAD_ABDULLAH__0006",
+      "IDI_MUHAMMAD_ABDULLAH__0010",
+      "IDI_MUHAMMAD_ABDULLAH__0011",
+      "IDI_MUHAMMAD_ABDULLAH__0012",
+      "IDI_MUHAMMAD_ABDULLAH__0013",
+      "IDI_MUHAMMAD_ABDULLAH__0014",
+      "IDI_MUHAMMAD_ABDULLAH__0015",
+      "IDI_MUHAMMAD_ABDULLAH__0018",
+      "IDI_MUHAMMAD_ABDULLAH__0027",
+      "IDI_MUHAMMAD_ABDULLAH__0028",
+      "IDI_MUHAMMAD_ABDULLAH__0029",
+      "IDI_MUHAMMAD_ABDULLAH__0032",
+      "IDI_MUHAMMAD_ABDULLAH__0073"
+    ],
+    "inference_rule": "Use Pakistan context as living conditions and decision pressure; never invent personal experiences not found in interview evidence."
+  },
+  "representative_quotes": [
+    {
+      "evidence_id": "IDI_MUHAMMAD_ABDULLAH__0006",
+      "module": "daily life",
+      "quote": "Many people from Generation Z are not easily satisfied and are always looking for new opportunities and experiences. They often want to achieve multiple goals during their studies, pursue their interests, and make the most of their time. I also have a strong passion for traveling. I believe that if your interests and hobbies are positive and contribute to y...",
+      "citation_label": "Muhammad Abdullah Ghaffar / daily life / Row 9"
+    },
+    {
+      "evidence_id": "IDI_MUHAMMAD_ABDULLAH__0032",
+      "module": "purchase journey",
+      "quote": "First impression of mobile :\nIt should be slim and attractive, with a unique color. I prefer a slim and lightweight phone. I also like having an action button, especially for gaming.\nIt should have a large display, but I don’t want an edge display because it is not durable. A flat screen is better for me. Camera quality should be good, but it depends on the...",
+      "citation_label": "Muhammad Abdullah Ghaffar / purchase journey / Row 40"
+    },
+    {
+      "evidence_id": "IDI_MUHAMMAD_ABDULLAH__0004",
+      "module": "daily life",
+      "quote": "Sargodha did not offer many networking opportunities, whereas Lahore is a much larger city with greater potential for building professional and social connections. In Lahore, you get the chance to meet people from diverse backgrounds and different regions.\nI enjoy making decisions independently and meeting new people. I had two options for further studies a...",
+      "citation_label": "Muhammad Abdullah Ghaffar / daily life / Row 7"
+    },
+    {
+      "evidence_id": "IDI_MUHAMMAD_ABDULLAH__0010",
+      "module": "purchase journey",
+      "quote": "I usually go shopping with friends, and whenever I like something, I buy it. With my friends, I can finish shopping in about 15 minutes. But if I go with my parents, I take more time because I like to explore all the brands and options properly before making a decision.\nI usually follow trends and buy things that I personally like. I also get influenced by...",
+      "citation_label": "Muhammad Abdullah Ghaffar / purchase journey / Row 15"
+    },
+    {
+      "evidence_id": "IDI_MUHAMMAD_ABDULLAH__0073",
+      "module": "daily life",
+      "quote": "There is a concert vibe in this phone, with a hip-hop and modern aesthetic. Nowadays, in Gen Z culture, this type of concert-style theme is very popular.\nIf I organize a gathering, people would enjoy music, and this phone highlights that lifestyle. It is designed to capture music-related experiences in a better way, which makes it attractive for music lover...",
+      "citation_label": "Muhammad Abdullah Ghaffar / daily life / Row 91"
+    },
+    {
+      "evidence_id": "IDI_MUHAMMAD_ABDULLAH__0005",
+      "module": "warm-up",
+      "quote": "I plan to go abroad in the future, and one of my main goals is to complete my studies as quickly as possible so that I can gain practical experience and start my professional career.\nI see myself working as an auditor, as auditing is my primary area of interest within the accounting profession. During my studies, I also need to complete internships, which w...",
+      "citation_label": "Muhammad Abdullah Ghaffar / warm-up / Row 8"
+    }
+  ],
+  "evidence_coverage": {
+    "life_stage": true,
+    "occupation_or_role": true,
+    "city_or_area": true,
+    "family_context": true,
+    "future_goal": true,
+    "daily_routine": true,
+    "phone_usage_scenario": true,
+    "brand_attitude": true,
+    "price_sensitivity": true
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "respondent_id": "saad",
+  "display_name": "Saad",
+  "current_phone_raw": "",
+  "base_profile": {
+    "source": "interview_extraction",
+    "life_stage": "学生",
+    "occupation_or_role": "student",
+    "city_or_area": "Lahore",
+    "family_context": "My name is Saad. I am originally from Lodhran. I completed my studies through the O-Level and A-Level system at Sadiq Public School. I was awarded a gold medal in both O-Levels an...",
+    "future_goal": "My name is Saad. I am originally from Lodhran. I completed my studies through the O-Level and A-Level system at Sadiq Public School. I was awarded a gold medal in both O-Levels and A-Levels for my academic performance....",
+    "evidence_ids": [
+      "IDI_SAAD_0001",
+      "IDI_SAAD_0004",
+      "IDI_SAAD_0005",
+      "IDI_SAAD_0006",
+      "IDI_SAAD_0008",
+      "IDI_SAAD_0009",
+      "IDI_SAAD_0010",
+      "IDI_SAAD_0011",
+      "IDI_SAAD_0012",
+      "IDI_SAAD_0013",
+      "IDI_SAAD_0014",
+      "IDI_SAAD_0015",
+      "IDI_SAAD_0018",
+      "IDI_SAAD_0027",
+      "IDI_SAAD_0028",
+      "IDI_SAAD_0029",
+      "IDI_SAAD_0032",
+      "IDI_SAAD_0033",
+      "IDI_SAAD_0073"
+    ]
+  },
+  "life_context": {
+    "daily_routine": "Life is about continuous improvement, and it is important not to forget that we should also enjoy life. The goal is to make today better than yesterday. Alhamdulillah, my life is currently quite relaxed. I have school f...",
+    "social_context": [
+      "family",
+      "friends",
+      "own experience"
+    ],
+    "phone_usage_scenario": [
+      "学习",
+      "家庭沟通",
+      "工作",
+      "通话",
+      "社交",
+      "游戏",
+      "直播/内容创作",
+      "拍照",
+      "视频",
+      "支付"
+    ],
+    "income_budget_signal": "price_sensitive",
+    "evidence_ids": [
+      "IDI_SAAD_0001",
+      "IDI_SAAD_0004",
+      "IDI_SAAD_0005",
+      "IDI_SAAD_0006",
+      "IDI_SAAD_0008",
+      "IDI_SAAD_0009",
+      "IDI_SAAD_0010",
+      "IDI_SAAD_0011",
+      "IDI_SAAD_0012",
+      "IDI_SAAD_0013",
+      "IDI_SAAD_0014",
+      "IDI_SAAD_0015",
+      "IDI_SAAD_0018",
+      "IDI_SAAD_0027",
+      "IDI_SAAD_0028",
+      "IDI_SAAD_0029",
+      "IDI_SAAD_0032",
+      "IDI_SAAD_0033",
+      "IDI_SAAD_0073"
+    ]
+  },
+  "mobile_decision_model": {
+    "valued_features": [
+      "price",
+      "storage",
+      "battery",
+      "design",
+      "performance",
+      "camera",
+      "durability",
+      "display",
+      "service"
+    ],
+    "pain_points": [
+      "storage",
+      "battery",
+      "performance",
+      "display",
+      "service"
+    ],
+    "mentioned_brands": [
+      "iPhone",
+      "Vivo",
+      "Infinix",
+      "OPPO",
+      "Samsung",
+      "TECNO",
+      "Apple",
+      "Realme",
+      "Redmi",
+      "Xiaomi"
+    ],
+    "price_sensitivity": "high",
+    "trust_sources": [
+      "family",
+      "friends",
+      "own experience"
+    ],
+    "motivations": [
+      "My name is Saad. I am originally from Lodhran. I completed my studies through the O-Level and A-Level system at Sadiq Public School. I was awarded a gold medal in both O-Levels an...",
+      "Recently, I worked at IBEX for approximately three to four months, starting around September. I did not initially inform my family about the job. However, I eventually decided to...",
+      "At the moment, I am preparing for my CA examinations. As part of the CA qualification, mandatory professional training is required. My goal is to complete this training with one o...",
+      "Life is about continuous improvement, and it is important not to forget that we should also enjoy life. The goal is to make today better than yesterday. Alhamdulillah, my life is...",
+      "My routine is that I usually wake up at 8 AM, and I have classes from Monday to Friday.\nWhen I want to study, I sometimes go to the Chughtai Library, which is my preferred place f...",
+      "I am not very good at managing my spending. Whenever I need money, I ask my parents and they usually send it to me. Most of my major expenses are covered through my pocket money....",
+      "I often go out with my friends to places like CBTL, TLT, malls, Uptown LA, Raya, and CBD.\nIn my friend group, I usually take a leading role. I like bringing everyone together beca...",
+      "A mobile phone creates an impression because people today are very materialistic. A person’s social image is often affected by the type of phone they use. For example, if someone...",
+      "first impression:\nIt looks like an iPhone, and I liked the overall appearance. The theme and interface also look good to me. The thickness feels decent, and when I held it, it gav..."
+    ],
+    "tradeoff_logic": "",
+    "risk_aversion": "",
+    "do_not_infer_beyond": "Do not assume unmentioned apps, gaming habits, purchase channels, income, or brand opinions.",
+    "evidence_ids": [
+      "IDI_SAAD_0001",
+      "IDI_SAAD_0004",
+      "IDI_SAAD_0005",
+      "IDI_SAAD_0006",
+      "IDI_SAAD_0008",
+      "IDI_SAAD_0009",
+      "IDI_SAAD_0010",
+      "IDI_SAAD_0011",
+      "IDI_SAAD_0012",
+      "IDI_SAAD_0013",
+      "IDI_SAAD_0014",
+      "IDI_SAAD_0015",
+      "IDI_SAAD_0018",
+      "IDI_SAAD_0027",
+      "IDI_SAAD_0028",
+      "IDI_SAAD_0029",
+      "IDI_SAAD_0032",
+      "IDI_SAAD_0033",
+      "IDI_SAAD_0073"
+    ]
+  },
+  "pakistan_context_overlay": [
+    {
+      "dimension": "purchasing_power",
+      "reason": "This resident has price or budget sensitivity signals.",
+      "market_refs": []
+    },
+    {
+      "dimension": "currency_inflation",
+      "reason": "Phone retail prices are affected by PKR depreciation and import-cost pressure.",
+      "market_refs": []
+    },
+    {
+      "dimension": "regulation",
+      "reason": "PTA/SKD/FBR shape phone availability, legality, and retail pricing.",
+      "market_refs": []
+    },
+    {
+      "dimension": "seasonality",
+      "reason": "Eid and school/work cycles can affect buying timing.",
+      "market_refs": []
+    },
+    {
+      "dimension": "channel_reality",
+      "reason": "Trust sources and buying channels influence final decisions.",
+      "market_refs": []
+    },
+    {
+      "dimension": "brand_market_context",
+      "reason": "The resident mentioned or uses brands that compete in Pakistan.",
+      "market_refs": []
+    },
+    {
+      "dimension": "youth_life_pressure",
+      "reason": "Student, young professional, family, and career goals shape phone value judgment.",
+      "market_refs": []
+    },
+    {
+      "dimension": "usage_environment",
+      "reason": "Daily usage scenarios shape which phone features matter.",
+      "market_refs": []
+    }
+  ],
+  "evidence_boundary": {
+    "direct_interview_evidence_ids": [
+      "IDI_SAAD_0001",
+      "IDI_SAAD_0004",
+      "IDI_SAAD_0005",
+      "IDI_SAAD_0006",
+      "IDI_SAAD_0008",
+      "IDI_SAAD_0009",
+      "IDI_SAAD_0010",
+      "IDI_SAAD_0011",
+      "IDI_SAAD_0012",
+      "IDI_SAAD_0013",
+      "IDI_SAAD_0014",
+      "IDI_SAAD_0015",
+      "IDI_SAAD_0018",
+      "IDI_SAAD_0027",
+      "IDI_SAAD_0028",
+      "IDI_SAAD_0029",
+      "IDI_SAAD_0031",
+      "IDI_SAAD_0032",
+      "IDI_SAAD_0033",
+      "IDI_SAAD_0073"
+    ],
+    "strong_evidence_ids": [
+      "IDI_SAAD_0001",
+      "IDI_SAAD_0004",
+      "IDI_SAAD_0005",
+      "IDI_SAAD_0006",
+      "IDI_SAAD_0008",
+      "IDI_SAAD_0009",
+      "IDI_SAAD_0010",
+      "IDI_SAAD_0011",
+      "IDI_SAAD_0012",
+      "IDI_SAAD_0013",
+      "IDI_SAAD_0014",
+      "IDI_SAAD_0015",
+      "IDI_SAAD_0018",
+      "IDI_SAAD_0027",
+      "IDI_SAAD_0028",
+      "IDI_SAAD_0029",
+      "IDI_SAAD_0032",
+      "IDI_SAAD_0033",
+      "IDI_SAAD_0073"
+    ],
+    "inference_rule": "Use Pakistan context as living conditions and decision pressure; never invent personal experiences not found in interview evidence."
+  },
+  "representative_quotes": [
+    {
+      "evidence_id": "IDI_SAAD_0032",
+      "module": "purchase journey",
+      "quote": "first impression:\nIt looks like an iPhone, and I liked the overall appearance. The theme and interface also look good to me. The thickness feels decent, and when I held it, it gave an iPhone 17-like vibe.\nThe camera is average. When I take a picture, the initial result doesn’t look very good, but it improves after processing. The battery is currently at 9%,...",
+      "citation_label": "Saad / purchase journey / Row 40"
+    },
+    {
+      "evidence_id": "IDI_SAAD_0006",
+      "module": "daily life",
+      "quote": "Life is about continuous improvement, and it is important not to forget that we should also enjoy life. The goal is to make today better than yesterday. Alhamdulillah, my life is currently quite relaxed. I have school friends with whom I share a very strong bond, and we have a very good group. We often spend time together, which makes life enjoyable.\nFor ex...",
+      "citation_label": "Saad / daily life / Row 9"
+    },
+    {
+      "evidence_id": "IDI_SAAD_0001",
+      "module": "warm-up",
+      "quote": "My name is Saad. I am originally from Lodhran. I completed my studies through the O-Level and A-Level system at Sadiq Public School. I was awarded a gold medal in both O-Levels and A-Levels for my academic performance.\nI developed an interest in pursuing Chartered Accountancy (CA) and also have a strong interest in parliamentary debates. My motivation to pu...",
+      "citation_label": "Saad / warm-up / Row 4"
+    },
+    {
+      "evidence_id": "IDI_SAAD_0009",
+      "module": "daily life",
+      "quote": "I use Instagram regularly. I have a personal account, a spam account, and I also use TikTok. On Instagram, I maintain both a public and a private account. On my private account, I mainly share content with close friends.\nThere are some people and creators I follow and like. For example, Tabeer Chaudhry is a female creator, and I also follow Minahil Taimoor...",
+      "citation_label": "Saad / daily life / Row 14"
+    },
+    {
+      "evidence_id": "IDI_SAAD_0005",
+      "module": "warm-up",
+      "quote": "At the moment, I am preparing for my CA examinations. As part of the CA qualification, mandatory professional training is required. My goal is to complete this training with one of the top accounting firms, such as EVA or PWC, because I believe it will provide valuable experience and strengthen my professional profile.\nIn the long term, I would like to gain...",
+      "citation_label": "Saad / warm-up / Row 8"
+    },
+    {
+      "evidence_id": "IDI_SAAD_0027",
+      "module": "daily life",
+      "quote": "Earlier, I used Instagram, WhatsApp, and Discord regularly. My phone had become quite slow overall because I had dropped it, and later I got the panel replaced.\n For entertainment, I used to watch Netflix and football. Now I mostly use Tapmad and Tamasha for watching content.\n For study and work-related purposes, I use websites like Skans and other learning...",
+      "citation_label": "Saad / daily life / Row 33"
+    }
+  ],
+  "evidence_coverage": {
+    "life_stage": true,
+    "occupation_or_role": true,
+    "city_or_area": true,
+    "family_context": true,
+    "future_goal": true,
+    "daily_routine": true,
+    "phone_usage_scenario": true,
+    "brand_attitude": true,
+    "price_sensitivity": true
+  }
+}

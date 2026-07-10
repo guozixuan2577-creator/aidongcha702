@@ -1,0 +1,288 @@
+{
+  "respondent_id": "abdul_ahad",
+  "display_name": "Abdul ahad",
+  "current_phone_raw": "",
+  "base_profile": {
+    "source": "interview_extraction",
+    "life_stage": "个体/销售",
+    "occupation_or_role": "sales worker",
+    "city_or_area": "Lahore",
+    "family_context": "My name is Abdul Ahad, and I am 23 years old. I live in Lahore and am currently pursuing a Bachelor's degree in Fashion and Textile Design. At the same time, I work at a telesales...",
+    "future_goal": "My university expenses and tuition fees were shared between my family and me. My family paid half of the expenses, and I covered the remaining half myself. I was able to support my share because I also worked as an onli...",
+    "evidence_ids": [
+      "IDI_ABDUL_AHAD_0001",
+      "IDI_ABDUL_AHAD_0004",
+      "IDI_ABDUL_AHAD_0005",
+      "IDI_ABDUL_AHAD_0006",
+      "IDI_ABDUL_AHAD_0007",
+      "IDI_ABDUL_AHAD_0008",
+      "IDI_ABDUL_AHAD_0009",
+      "IDI_ABDUL_AHAD_0010",
+      "IDI_ABDUL_AHAD_0011",
+      "IDI_ABDUL_AHAD_0012",
+      "IDI_ABDUL_AHAD_0013",
+      "IDI_ABDUL_AHAD_0014",
+      "IDI_ABDUL_AHAD_0015",
+      "IDI_ABDUL_AHAD_0018",
+      "IDI_ABDUL_AHAD_0027",
+      "IDI_ABDUL_AHAD_0028",
+      "IDI_ABDUL_AHAD_0029",
+      "IDI_ABDUL_AHAD_0031",
+      "IDI_ABDUL_AHAD_0032",
+      "IDI_ABDUL_AHAD_0033"
+    ]
+  },
+  "life_context": {
+    "daily_routine": "weekdays :I wake up at 1pm After offering my Zuhr prayer, I have my breakfast and spend some time with my family. Then I work at a travel agency. Earlier, my shift was from 7 AM to 11 AM, but now I work from 3 PM to 7 P...",
+    "social_context": [
+      "family",
+      "friends",
+      "own experience"
+    ],
+    "phone_usage_scenario": [
+      "工作",
+      "视频",
+      "家庭沟通",
+      "学习",
+      "通话",
+      "社交",
+      "拍照",
+      "游戏",
+      "直播/内容创作",
+      "支付"
+    ],
+    "income_budget_signal": "price_sensitive",
+    "evidence_ids": [
+      "IDI_ABDUL_AHAD_0001",
+      "IDI_ABDUL_AHAD_0004",
+      "IDI_ABDUL_AHAD_0005",
+      "IDI_ABDUL_AHAD_0006",
+      "IDI_ABDUL_AHAD_0007",
+      "IDI_ABDUL_AHAD_0008",
+      "IDI_ABDUL_AHAD_0009",
+      "IDI_ABDUL_AHAD_0010",
+      "IDI_ABDUL_AHAD_0011",
+      "IDI_ABDUL_AHAD_0012",
+      "IDI_ABDUL_AHAD_0013",
+      "IDI_ABDUL_AHAD_0014",
+      "IDI_ABDUL_AHAD_0015",
+      "IDI_ABDUL_AHAD_0018",
+      "IDI_ABDUL_AHAD_0027",
+      "IDI_ABDUL_AHAD_0028",
+      "IDI_ABDUL_AHAD_0029",
+      "IDI_ABDUL_AHAD_0031",
+      "IDI_ABDUL_AHAD_0032",
+      "IDI_ABDUL_AHAD_0033"
+    ]
+  },
+  "mobile_decision_model": {
+    "valued_features": [
+      "price",
+      "storage",
+      "design",
+      "service",
+      "battery",
+      "camera",
+      "performance",
+      "durability",
+      "display"
+    ],
+    "pain_points": [
+      "storage",
+      "service",
+      "battery",
+      "performance",
+      "display"
+    ],
+    "mentioned_brands": [
+      "Apple",
+      "Infinix",
+      "Samsung",
+      "iPhone",
+      "Realme",
+      "Redmi",
+      "OPPO",
+      "TECNO",
+      "Vivo",
+      "Xiaomi"
+    ],
+    "price_sensitivity": "high",
+    "trust_sources": [
+      "family",
+      "friends",
+      "own experience"
+    ],
+    "motivations": [
+      "My university expenses and tuition fees were shared between my family and me. My family paid half of the expenses, and I covered the remaining half myself. I was able to support m...",
+      "Right now, I am looking for a job related to my field so I can earn better in the future. At the moment, I have limited resources and opportunities due to my current circumstances...",
+      "weekdays :I wake up at 1pm After offering my Zuhr prayer, I have my breakfast and spend some time with my family. Then I work at a travel agency. Earlier, my shift was from 7 AM t...",
+      "Most of my purchases are unplanned. For example, last time I went to Packages Mall, I did not plan to buy anything, but I ended up purchasing shoes from Hush Puppies.\nSimilarly, I...",
+      "My close friends are mostly my school friends. We usually spend time together in areas like Gulberg and Shadman. In Gulberg, we often visit places such as Second Cup, Burger O’Clo...",
+      "First Impression (Before Explaining Any Features):\nI have noticed that the latest mobile models come with an iPhone-like display, which I really liked. I also liked the back colou..."
+    ],
+    "tradeoff_logic": "",
+    "risk_aversion": "",
+    "do_not_infer_beyond": "Do not assume unmentioned apps, gaming habits, purchase channels, income, or brand opinions.",
+    "evidence_ids": [
+      "IDI_ABDUL_AHAD_0001",
+      "IDI_ABDUL_AHAD_0004",
+      "IDI_ABDUL_AHAD_0005",
+      "IDI_ABDUL_AHAD_0006",
+      "IDI_ABDUL_AHAD_0007",
+      "IDI_ABDUL_AHAD_0008",
+      "IDI_ABDUL_AHAD_0009",
+      "IDI_ABDUL_AHAD_0010",
+      "IDI_ABDUL_AHAD_0011",
+      "IDI_ABDUL_AHAD_0012",
+      "IDI_ABDUL_AHAD_0013",
+      "IDI_ABDUL_AHAD_0014",
+      "IDI_ABDUL_AHAD_0015",
+      "IDI_ABDUL_AHAD_0018",
+      "IDI_ABDUL_AHAD_0027",
+      "IDI_ABDUL_AHAD_0028",
+      "IDI_ABDUL_AHAD_0029",
+      "IDI_ABDUL_AHAD_0031",
+      "IDI_ABDUL_AHAD_0032",
+      "IDI_ABDUL_AHAD_0033"
+    ]
+  },
+  "pakistan_context_overlay": [
+    {
+      "dimension": "purchasing_power",
+      "reason": "This resident has price or budget sensitivity signals.",
+      "market_refs": []
+    },
+    {
+      "dimension": "currency_inflation",
+      "reason": "Phone retail prices are affected by PKR depreciation and import-cost pressure.",
+      "market_refs": []
+    },
+    {
+      "dimension": "regulation",
+      "reason": "PTA/SKD/FBR shape phone availability, legality, and retail pricing.",
+      "market_refs": []
+    },
+    {
+      "dimension": "seasonality",
+      "reason": "Eid and school/work cycles can affect buying timing.",
+      "market_refs": []
+    },
+    {
+      "dimension": "channel_reality",
+      "reason": "Trust sources and buying channels influence final decisions.",
+      "market_refs": []
+    },
+    {
+      "dimension": "brand_market_context",
+      "reason": "The resident mentioned or uses brands that compete in Pakistan.",
+      "market_refs": []
+    },
+    {
+      "dimension": "youth_life_pressure",
+      "reason": "Student, young professional, family, and career goals shape phone value judgment.",
+      "market_refs": []
+    },
+    {
+      "dimension": "usage_environment",
+      "reason": "Daily usage scenarios shape which phone features matter.",
+      "market_refs": []
+    }
+  ],
+  "evidence_boundary": {
+    "direct_interview_evidence_ids": [
+      "IDI_ABDUL_AHAD_0001",
+      "IDI_ABDUL_AHAD_0004",
+      "IDI_ABDUL_AHAD_0005",
+      "IDI_ABDUL_AHAD_0006",
+      "IDI_ABDUL_AHAD_0007",
+      "IDI_ABDUL_AHAD_0008",
+      "IDI_ABDUL_AHAD_0009",
+      "IDI_ABDUL_AHAD_0010",
+      "IDI_ABDUL_AHAD_0011",
+      "IDI_ABDUL_AHAD_0012",
+      "IDI_ABDUL_AHAD_0013",
+      "IDI_ABDUL_AHAD_0014",
+      "IDI_ABDUL_AHAD_0015",
+      "IDI_ABDUL_AHAD_0018",
+      "IDI_ABDUL_AHAD_0027",
+      "IDI_ABDUL_AHAD_0028",
+      "IDI_ABDUL_AHAD_0029",
+      "IDI_ABDUL_AHAD_0031",
+      "IDI_ABDUL_AHAD_0032",
+      "IDI_ABDUL_AHAD_0033",
+      "IDI_ABDUL_AHAD_0073"
+    ],
+    "strong_evidence_ids": [
+      "IDI_ABDUL_AHAD_0001",
+      "IDI_ABDUL_AHAD_0004",
+      "IDI_ABDUL_AHAD_0005",
+      "IDI_ABDUL_AHAD_0006",
+      "IDI_ABDUL_AHAD_0007",
+      "IDI_ABDUL_AHAD_0008",
+      "IDI_ABDUL_AHAD_0009",
+      "IDI_ABDUL_AHAD_0010",
+      "IDI_ABDUL_AHAD_0011",
+      "IDI_ABDUL_AHAD_0012",
+      "IDI_ABDUL_AHAD_0013",
+      "IDI_ABDUL_AHAD_0014",
+      "IDI_ABDUL_AHAD_0015",
+      "IDI_ABDUL_AHAD_0018",
+      "IDI_ABDUL_AHAD_0027",
+      "IDI_ABDUL_AHAD_0028",
+      "IDI_ABDUL_AHAD_0029",
+      "IDI_ABDUL_AHAD_0031",
+      "IDI_ABDUL_AHAD_0032",
+      "IDI_ABDUL_AHAD_0033"
+    ],
+    "inference_rule": "Use Pakistan context as living conditions and decision pressure; never invent personal experiences not found in interview evidence."
+  },
+  "representative_quotes": [
+    {
+      "evidence_id": "IDI_ABDUL_AHAD_0027",
+      "module": "daily life",
+      "quote": "For communication, I mainly use Instagram, Messenger, and WhatsApp. I mostly prefer voice notes and calling, and I also use regular SIM calls. I generally do not face issues with apps, but sometimes I do have internet-related problems.\nFor entertainment, I use YouTube and TikTok. On TikTok, I watch a variety of content, including movie scenes and funny vide...",
+      "citation_label": "Abdul ahad / daily life / Row 33"
+    },
+    {
+      "evidence_id": "IDI_ABDUL_AHAD_0007",
+      "module": "daily life",
+      "quote": "weekdays :I wake up at 1pm After offering my Zuhr prayer, I have my breakfast and spend some time with my family. Then I work at a travel agency. Earlier, my shift was from 7 AM to 11 AM, but now I work from 3 PM to 7 PM.\nAfter that, I go to my call center job, where my working hours are from 7 PM to 4 AM. I usually sleep around 5 AM and wake up around 1 PM...",
+      "citation_label": "Abdul ahad / daily life / Row 12"
+    },
+    {
+      "evidence_id": "IDI_ABDUL_AHAD_0012",
+      "module": "daily life",
+      "quote": "My close friends are mostly my school friends. We usually spend time together in areas like Gulberg and Shadman. In Gulberg, we often visit places such as Second Cup, Burger O’Clock, Pizza Hut, KFC, and Pepperoni.\nWe also plan trips to northern areas every 2–3 months, sometimes with friends and sometimes with family. We travel to places like Kashmir, Hunza,...",
+      "citation_label": "Abdul ahad / daily life / Row 17"
+    },
+    {
+      "evidence_id": "IDI_ABDUL_AHAD_0009",
+      "module": "daily life",
+      "quote": "I like listening to Sufi and classical music. My favorite artists include Atif Aslam, Ali Zafar, Abida Parveen, and Asim Azhar. I also listen to rap music when I am in the mood, especially Talha Anjum. I also listen to some Indian singers as well.\nI am interested in painting and photography. I often capture different moments whenever I find something visual...",
+      "citation_label": "Abdul ahad / daily life / Row 14"
+    },
+    {
+      "evidence_id": "IDI_ABDUL_AHAD_0013",
+      "module": "daily life",
+      "quote": "In society, people often perceive differences based on appearance and choices. For example, someone who wears light colours is often seen as soft-spoken, calm, polite, and well-mannered. On the other hand, someone wearing darker colours may sometimes be perceived as more serious or even arrogant, although this is not always accurate.\nPeople also judge other...",
+      "citation_label": "Abdul ahad / daily life / Row 18"
+    },
+    {
+      "evidence_id": "IDI_ABDUL_AHAD_0032",
+      "module": "purchase journey",
+      "quote": "First Impression (Before Explaining Any Features):\nI have noticed that the latest mobile models come with an iPhone-like display, which I really liked. I also liked the back colour of the phone, as well as the camera shape and size. The phone feels well-balanced in hand; it is not too heavy and does not feel overly thick. Overall, I really like its design....",
+      "citation_label": "Abdul ahad / purchase journey / Row 40"
+    }
+  ],
+  "evidence_coverage": {
+    "life_stage": true,
+    "occupation_or_role": true,
+    "city_or_area": true,
+    "family_context": true,
+    "future_goal": true,
+    "daily_routine": true,
+    "phone_usage_scenario": true,
+    "brand_attitude": true,
+    "price_sensitivity": true
+  }
+}

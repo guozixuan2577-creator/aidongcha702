@@ -1,26 +1,25 @@
 import {
+  promises as fs,
+} from "node:fs";
+import os from "node:os";
+import path from "node:path";
+
+import {
   askTown,
   authStatus,
-  createResearchProject,
-  deleteResidentFromKnowledge,
-  generateInsightReport,
   getResidentProfile,
   hasDeepSeekKey,
-  importKnowledgeMaterial,
-  importUserMaterial,
   loadTownState,
   publicResident,
   publicResidentDetail,
   requireBrainAuth,
   residentBrain,
-  researchProjects,
-  surveySummary,
   townOverview,
 } from "../lib/town-core.js";
 
 function setCors(res) {
   res.setHeader("Access-Control-Allow-Origin", "*");
-  res.setHeader("Access-Control-Allow-Methods", "GET,POST,DELETE,OPTIONS");
+  res.setHeader("Access-Control-Allow-Methods", "GET,POST,OPTIONS");
   res.setHeader("Access-Control-Allow-Headers", "content-type,authorization,x-api-token");
 }
 
@@ -62,6 +61,63 @@ function methodNotAllowed(res) {
 
 function badRequest(res, message) {
   return send(res, 400, { error: "Bad request", message });
+}
+
+function parseMultipart(buffer, contentType = "") {
+  const boundary = contentType.match(/boundary=([^;]+)/i)?.[1]?.replace(/^"|"$/g, "");
+  if (!boundary) return [];
+  const body = buffer.toString("binary");
+  const marker = `--${boundary}`;
+  return body
+    .split(marker)
+    .slice(1, -1)
+    .map((part) => {
+      const [rawHeaders, rawBody = ""] = part.split("\r\n\r\n");
+      const disposition = rawHeaders.match(/content-disposition:([^\r\n]+)/i)?.[1] || "";
+      const name = disposition.match(/name="([^"]+)"/i)?.[1] || "";
+      const filename = disposition.match(/filename="([^"]*)"/i)?.[1] || "";
+      const contentType = rawHeaders.match(/content-type:([^\r\n]+)/i)?.[1]?.trim() || "";
+      const content = rawBody.replace(/\r\n$/, "");
+      return { name, filename, contentType, buffer: Buffer.from(content, "binary") };
+    });
+}
+
+async function readBuffer(req) {
+  if (Buffer.isBuffer(req.body)) return req.body;
+  if (typeof req.body === "string") return Buffer.from(req.body, "binary");
+  const chunks = [];
+  for await (const chunk of req) chunks.push(chunk);
+  return Buffer.concat(chunks);
+}
+
+function safeUploadName(filename) {
+  const ext = path.extname(filename || "").toLowerCase();
+  const allowed = new Set([".doc", ".docx", ".xls", ".xlsx", ".pdf"]);
+  if (!allowed.has(ext)) return "";
+  const base = path.basename(filename, ext).replace(/[^\w\u4e00-\u9fff.-]+/g, "_").slice(0, 80) || "upload";
+  return `${Date.now()}_${base}${ext}`;
+}
+
+async function handleUpload(req, res) {
+  const contentType = req.headers["content-type"] || "";
+  if (!String(contentType).includes("multipart/form-data")) {
+    return badRequest(res, "Please upload with multipart/form-data.");
+  }
+  const files = parseMultipart(await readBuffer(req), String(contentType)).filter((part) => part.name === "files" && part.filename);
+  if (!files.length) return badRequest(res, "No files uploaded.");
+  const uploadDir = path.join(os.tmpdir(), "ai-insight-uploads");
+  await fs.mkdir(uploadDir, { recursive: true });
+  const saved = [];
+  for (const file of files) {
+    const safeName = safeUploadName(file.filename);
+    if (!safeName) {
+      saved.push({ original_name: file.filename, status: "rejected", reason: "Only Word, Excel, and PDF files are supported." });
+      continue;
+    }
+    await fs.writeFile(path.join(uploadDir, safeName), file.buffer);
+    saved.push({ original_name: file.filename, stored_name: safeName, content_type: file.contentType, size: file.buffer.length, status: "saved" });
+  }
+  return send(res, 200, { ok: true, files: saved });
 }
 
 export default async function handler(req, res) {
@@ -119,59 +175,18 @@ export default async function handler(req, res) {
       return send(res, 200, townOverview(state));
     }
 
-    if (req.method === "GET" && resource === "research-projects") {
-      return send(res, 200, researchProjects(state));
-    }
-
-    if (req.method === "POST" && resource === "research-projects") {
-      const body = await readBody(req);
-      const result = await createResearchProject(state, body);
-      return send(res, result.status, result.body);
-    }
-
-    if (req.method === "POST" && resource === "import-user") {
-      const body = await readBody(req);
-      const result = await importUserMaterial(state, body);
-      return send(res, result.status, result.body);
-    }
-
-    if (req.method === "POST" && resource === "knowledge-import") {
-      const body = await readBody(req);
-      const result = await importKnowledgeMaterial(state, body);
-      return send(res, result.status, result.body);
-    }
-
-    if (req.method === "GET" && resource === "survey-summary") {
-      return send(res, 200, surveySummary(state));
-    }
-
-    if (req.method === "POST" && resource === "generate-report") {
-      const body = await readBody(req);
-      const result = await generateInsightReport({ state, input: body });
-      return send(res, result.status, result.body);
-    }
-
     if (req.method === "GET" && resource === "residents" && !id) {
       return send(res, 200, state.residents.map(publicResident));
     }
 
     if (req.method === "GET" && resource === "residents" && id) {
-      const profile = getResidentProfile(state, decodeURIComponent(id));
+      const profile = getResidentProfile(state, id);
       if (!profile) return send(res, 404, { error: "Resident not found." });
-      try {
-        return send(res, 200, publicResidentDetail(profile));
-      } catch (error) {
-        return send(res, 500, {
-          error: "Resident detail serialization failed.",
-          message: error instanceof Error ? error.message : String(error),
-        });
-      }
+      return send(res, 200, publicResidentDetail(profile));
     }
 
-    if (req.method === "DELETE" && resource === "residents" && id) {
-      const body = await readBody(req);
-      const result = await deleteResidentFromKnowledge(state, decodeURIComponent(id), body);
-      return send(res, result.status, result.body);
+    if (req.method === "POST" && resource === "uploads") {
+      return handleUpload(req, res);
     }
 
     if (req.method === "POST" && resource === "ask-resident") {
@@ -198,12 +213,9 @@ export default async function handler(req, res) {
       const result = await askTown({
         state,
         question: body.question,
-        context: body.context || "",
         outputLanguage: body.output_language || "zh",
         coverageMode: body.coverage_mode || "broad",
         subjectivityLevel: body.subjectivity_level ?? 50,
-        selectedResidentIds: body.selected_resident_ids || body.selectedResidentIds || [],
-        includeSurvey: body.include_survey !== false && body.includeSurvey !== false,
         debug: Boolean(body.debug),
       });
       return send(res, result.status, result.body);

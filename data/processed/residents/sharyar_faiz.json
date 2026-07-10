@@ -1,0 +1,272 @@
+{
+  "respondent_id": "sharyar_faiz",
+  "display_name": "Sharyar Faiz",
+  "current_phone_raw": "",
+  "base_profile": {
+    "source": "interview_extraction",
+    "life_stage": "学生",
+    "occupation_or_role": "student",
+    "city_or_area": "Lahore, Punjab",
+    "family_context": "My name is Sharyar Faiz, and I am currently pursuing a BS in Management from the University of the Punjab. I am 23 years old. The main reason I chose this field is that my family...",
+    "future_goal": "My name is Sharyar Faiz, and I am currently pursuing a BS in Management from the University of the Punjab. I am 23 years old. The main reason I chose this field is that my family owns agricultural land and businesses in...",
+    "evidence_ids": [
+      "IDI_SHARYAR_FAIZ_0001",
+      "IDI_SHARYAR_FAIZ_0004",
+      "IDI_SHARYAR_FAIZ_0005",
+      "IDI_SHARYAR_FAIZ_0007",
+      "IDI_SHARYAR_FAIZ_0009",
+      "IDI_SHARYAR_FAIZ_0010",
+      "IDI_SHARYAR_FAIZ_0011",
+      "IDI_SHARYAR_FAIZ_0012",
+      "IDI_SHARYAR_FAIZ_0013",
+      "IDI_SHARYAR_FAIZ_0014",
+      "IDI_SHARYAR_FAIZ_0015",
+      "IDI_SHARYAR_FAIZ_0018",
+      "IDI_SHARYAR_FAIZ_0027",
+      "IDI_SHARYAR_FAIZ_0028",
+      "IDI_SHARYAR_FAIZ_0029",
+      "IDI_SHARYAR_FAIZ_0032",
+      "IDI_SHARYAR_FAIZ_0033"
+    ]
+  },
+  "life_context": {
+    "daily_routine": "My name is Sharyar Faiz, and I am currently pursuing a BS in Management from the University of the Punjab. I am 23 years old. The main reason I chose this field is that my family owns agricultural land and businesses in...",
+    "social_context": [
+      "family",
+      "own experience",
+      "friends"
+    ],
+    "phone_usage_scenario": [
+      "学习",
+      "工作",
+      "家庭沟通",
+      "通话",
+      "社交",
+      "视频",
+      "拍照",
+      "直播/内容创作",
+      "游戏",
+      "支付"
+    ],
+    "income_budget_signal": "price_sensitive",
+    "evidence_ids": [
+      "IDI_SHARYAR_FAIZ_0001",
+      "IDI_SHARYAR_FAIZ_0004",
+      "IDI_SHARYAR_FAIZ_0005",
+      "IDI_SHARYAR_FAIZ_0007",
+      "IDI_SHARYAR_FAIZ_0009",
+      "IDI_SHARYAR_FAIZ_0010",
+      "IDI_SHARYAR_FAIZ_0011",
+      "IDI_SHARYAR_FAIZ_0012",
+      "IDI_SHARYAR_FAIZ_0013",
+      "IDI_SHARYAR_FAIZ_0014",
+      "IDI_SHARYAR_FAIZ_0015",
+      "IDI_SHARYAR_FAIZ_0018",
+      "IDI_SHARYAR_FAIZ_0027",
+      "IDI_SHARYAR_FAIZ_0028",
+      "IDI_SHARYAR_FAIZ_0029",
+      "IDI_SHARYAR_FAIZ_0032",
+      "IDI_SHARYAR_FAIZ_0033"
+    ]
+  },
+  "mobile_decision_model": {
+    "valued_features": [
+      "price",
+      "performance",
+      "storage",
+      "design",
+      "display",
+      "camera",
+      "durability",
+      "service",
+      "battery"
+    ],
+    "pain_points": [
+      "performance",
+      "storage",
+      "display",
+      "service",
+      "battery"
+    ],
+    "mentioned_brands": [
+      "TECNO",
+      "Vivo",
+      "Apple",
+      "Samsung",
+      "iPhone",
+      "Infinix",
+      "OPPO",
+      "Realme",
+      "Redmi",
+      "Xiaomi"
+    ],
+    "price_sensitivity": "high",
+    "trust_sources": [
+      "family",
+      "own experience",
+      "friends"
+    ],
+    "motivations": [
+      "My name is Sharyar Faiz, and I am currently pursuing a BS in Management from the University of the Punjab. I am 23 years old. The main reason I chose this field is that my family...",
+      "I chose my university and degree program based on my own interest and preference. I am genuinely interested in the field of management. At the moment, most of my routine revolves...",
+      "In the future, I want to actively contribute to the business, help it grow, and expand it further. I am particularly interested in entering the import and export sector and explor...",
+      "On weekends, I usually spend time with my friends. Sometimes I go to a farmhouse, but most of the time I hang out with friends at restaurants and food spots.\nWe often visit places...",
+      "I usually allocate my pocket money in different categories. Around 20% goes to phones and gadgets. Utilities are also part of my expenses. After running or exercise, I sometimes n...",
+      "My friend circle is limited and mostly close friends. I also know all of my Instagram in 150 people . I don’t interact deeply with most of them, but we do greet each other occasio..."
+    ],
+    "tradeoff_logic": "",
+    "risk_aversion": "",
+    "do_not_infer_beyond": "Do not assume unmentioned apps, gaming habits, purchase channels, income, or brand opinions.",
+    "evidence_ids": [
+      "IDI_SHARYAR_FAIZ_0001",
+      "IDI_SHARYAR_FAIZ_0004",
+      "IDI_SHARYAR_FAIZ_0005",
+      "IDI_SHARYAR_FAIZ_0007",
+      "IDI_SHARYAR_FAIZ_0009",
+      "IDI_SHARYAR_FAIZ_0010",
+      "IDI_SHARYAR_FAIZ_0011",
+      "IDI_SHARYAR_FAIZ_0012",
+      "IDI_SHARYAR_FAIZ_0013",
+      "IDI_SHARYAR_FAIZ_0014",
+      "IDI_SHARYAR_FAIZ_0015",
+      "IDI_SHARYAR_FAIZ_0018",
+      "IDI_SHARYAR_FAIZ_0027",
+      "IDI_SHARYAR_FAIZ_0028",
+      "IDI_SHARYAR_FAIZ_0029",
+      "IDI_SHARYAR_FAIZ_0032",
+      "IDI_SHARYAR_FAIZ_0033"
+    ]
+  },
+  "pakistan_context_overlay": [
+    {
+      "dimension": "purchasing_power",
+      "reason": "This resident has price or budget sensitivity signals.",
+      "market_refs": []
+    },
+    {
+      "dimension": "currency_inflation",
+      "reason": "Phone retail prices are affected by PKR depreciation and import-cost pressure.",
+      "market_refs": []
+    },
+    {
+      "dimension": "regulation",
+      "reason": "PTA/SKD/FBR shape phone availability, legality, and retail pricing.",
+      "market_refs": []
+    },
+    {
+      "dimension": "seasonality",
+      "reason": "Eid and school/work cycles can affect buying timing.",
+      "market_refs": []
+    },
+    {
+      "dimension": "channel_reality",
+      "reason": "Trust sources and buying channels influence final decisions.",
+      "market_refs": []
+    },
+    {
+      "dimension": "brand_market_context",
+      "reason": "The resident mentioned or uses brands that compete in Pakistan.",
+      "market_refs": []
+    },
+    {
+      "dimension": "youth_life_pressure",
+      "reason": "Student, young professional, family, and career goals shape phone value judgment.",
+      "market_refs": []
+    },
+    {
+      "dimension": "usage_environment",
+      "reason": "Daily usage scenarios shape which phone features matter.",
+      "market_refs": []
+    }
+  ],
+  "evidence_boundary": {
+    "direct_interview_evidence_ids": [
+      "IDI_SHARYAR_FAIZ_0001",
+      "IDI_SHARYAR_FAIZ_0004",
+      "IDI_SHARYAR_FAIZ_0005",
+      "IDI_SHARYAR_FAIZ_0007",
+      "IDI_SHARYAR_FAIZ_0009",
+      "IDI_SHARYAR_FAIZ_0010",
+      "IDI_SHARYAR_FAIZ_0011",
+      "IDI_SHARYAR_FAIZ_0012",
+      "IDI_SHARYAR_FAIZ_0013",
+      "IDI_SHARYAR_FAIZ_0014",
+      "IDI_SHARYAR_FAIZ_0015",
+      "IDI_SHARYAR_FAIZ_0018",
+      "IDI_SHARYAR_FAIZ_0027",
+      "IDI_SHARYAR_FAIZ_0028",
+      "IDI_SHARYAR_FAIZ_0029",
+      "IDI_SHARYAR_FAIZ_0032",
+      "IDI_SHARYAR_FAIZ_0033"
+    ],
+    "strong_evidence_ids": [
+      "IDI_SHARYAR_FAIZ_0001",
+      "IDI_SHARYAR_FAIZ_0004",
+      "IDI_SHARYAR_FAIZ_0005",
+      "IDI_SHARYAR_FAIZ_0007",
+      "IDI_SHARYAR_FAIZ_0009",
+      "IDI_SHARYAR_FAIZ_0010",
+      "IDI_SHARYAR_FAIZ_0011",
+      "IDI_SHARYAR_FAIZ_0012",
+      "IDI_SHARYAR_FAIZ_0013",
+      "IDI_SHARYAR_FAIZ_0014",
+      "IDI_SHARYAR_FAIZ_0015",
+      "IDI_SHARYAR_FAIZ_0018",
+      "IDI_SHARYAR_FAIZ_0027",
+      "IDI_SHARYAR_FAIZ_0028",
+      "IDI_SHARYAR_FAIZ_0029",
+      "IDI_SHARYAR_FAIZ_0032",
+      "IDI_SHARYAR_FAIZ_0033"
+    ],
+    "inference_rule": "Use Pakistan context as living conditions and decision pressure; never invent personal experiences not found in interview evidence."
+  },
+  "representative_quotes": [
+    {
+      "evidence_id": "IDI_SHARYAR_FAIZ_0009",
+      "module": "daily life",
+      "quote": "On weekends, I usually spend time with my friends. Sometimes I go to a farmhouse, but most of the time I hang out with friends at restaurants and food spots.\nWe often visit places such as Second Cup, Villa The Grand Buffet, Spice Bazaar, KFC ,Mcdonald and Cheezious The choice usually depends on our budget. If we have a limited budget, we prefer places like...",
+      "citation_label": "Sharyar Faiz / daily life / Row 14"
+    },
+    {
+      "evidence_id": "IDI_SHARYAR_FAIZ_0012",
+      "module": "daily life",
+      "quote": "My friend circle is limited and mostly close friends. I also know all of my Instagram in 150 people . I don’t interact deeply with most of them, but we do greet each other occasionally. I recognize them personally by face.\nUsually, when we gather, we go out to eat good food. If the budget is low, we go to simple roadside eateries (dhabas). If we have a good...",
+      "citation_label": "Sharyar Faiz / daily life / Row 17"
+    },
+    {
+      "evidence_id": "IDI_SHARYAR_FAIZ_0014",
+      "module": "purchase journey",
+      "quote": "If I think about collaborations with mobile phones and gadgets, brands like Apple iPhone, Samsung, and other tech companies are strong options because they represent premium lifestyle and status.\nFor fashion and clothing collaborations, brands like Outfitters, LAMA, Diners, Cougar, Engine, and Breakout are suitable. These brands can offer vouchers, discount...",
+      "citation_label": "Sharyar Faiz / purchase journey / Row 19"
+    },
+    {
+      "evidence_id": "IDI_SHARYAR_FAIZ_0027",
+      "module": "daily life",
+      "quote": "I also use banking and payment apps like JazzCash, Nayapay, and Easypaisa. However, I faced issues with Easypaisa, such as PIN errors and fingerprint verification problems.\nIn photography, I have not faced any major issues. The main problem usually happens when there is no internet connection during lectures. Also, Chrome sometimes does not work properly in...",
+      "citation_label": "Sharyar Faiz / daily life / Row 33"
+    },
+    {
+      "evidence_id": "IDI_SHARYAR_FAIZ_0032",
+      "module": "purchase journey",
+      "quote": "First impression :\nThe display is good, and the camera lens design is not very attractive because the bezels around the lenses look a bit unbalanced and it feels very big However, overall the phone is lightweight.\nThe display is large, especially in width, but it does not feel very handy or easy to use with one hand. Still, the screen quality is good.\nThe t...",
+      "citation_label": "Sharyar Faiz / purchase journey / Row 40"
+    },
+    {
+      "evidence_id": "IDI_SHARYAR_FAIZ_0001",
+      "module": "warm-up",
+      "quote": "My name is Sharyar Faiz, and I am currently pursuing a BS in Management from the University of the Punjab. I am 23 years old. The main reason I chose this field is that my family owns agricultural land and businesses in our village, and I plan to manage and continue those operations in the future.\nI belong to Lahore. My family consists of my mother, father,...",
+      "citation_label": "Sharyar Faiz / warm-up / Row 4"
+    }
+  ],
+  "evidence_coverage": {
+    "life_stage": true,
+    "occupation_or_role": true,
+    "city_or_area": true,
+    "family_context": true,
+    "future_goal": true,
+    "daily_routine": true,
+    "phone_usage_scenario": true,
+    "brand_attitude": true,
+    "price_sensitivity": true
+  }
+}

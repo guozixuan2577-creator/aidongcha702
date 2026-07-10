@@ -480,5 +480,122 @@
     "residents/*.json",
     "market_knowledge.json",
     "raw_import_report.json"
+  ],
+  "latest_import": {
+    "source_file": "C:\\Users\\zixuan.guo\\Desktop\\ai洞察\\用户库\\定性\\2 Discussion Guide & Notes For HOT 70 Pro -IDIs (1).xlsx",
+    "source_sheet": "Notes & DG Phase 2 - IDIs",
+    "source_sheet_path": "xl/worksheets/sheet1.xml",
+    "import_batch_id": "batch_20260709_175020",
+    "imported_at": "2026-07-09T17:50:21",
+    "respondent_count": 8,
+    "respondents": [
+      "Ammar Abdul Rehman\nInfinix Note 11",
+      "Abuzar Haider\nTecno Spark 20C",
+      "`Hassan Raza",
+      "Sharyar Faiz",
+      "Abdul ahad",
+      "Abdullah",
+      "Saad",
+      "Muhammad Abdullah Ghaffar"
+    ],
+    "question_rows": 73,
+    "evidence_count": 584,
+    "empty_answers": 422,
+    "anomalous_rows": [
+      {
+        "row": 10,
+        "issue": "missing_question"
+      },
+      {
+        "row": 11,
+        "issue": "missing_question"
+      },
+      {
+        "row": 20,
+        "issue": "missing_question"
+      },
+      {
+        "row": 38,
+        "issue": "missing_question"
+      },
+      {
+        "row": 39,
+        "issue": "missing_question"
+      },
+      {
+        "row": 43,
+        "issue": "missing_question"
+      },
+      {
+        "row": 45,
+        "issue": "missing_question"
+      },
+      {
+        "row": 46,
+        "issue": "missing_question"
+      },
+      {
+        "row": 47,
+        "issue": "missing_question"
+      },
+      {
+        "row": 48,
+        "issue": "missing_question"
+      },
+      {
+        "row": 49,
+        "issue": "missing_question"
+      },
+      {
+        "row": 66,
+        "issue": "missing_question"
+      },
+      {
+        "row": 72,
+        "issue": "missing_question"
+      },
+      {
+        "row": 73,
+        "issue": "missing_question"
+      },
+      {
+        "row": 74,
+        "issue": "missing_question"
+      },
+      {
+        "row": 92,
+        "issue": "missing_question"
+      },
+      {
+        "row": 93,
+        "issue": "missing_question"
+      },
+      {
+        "row": 188,
+        "issue": "missing_question"
+      }
+    ],
+    "resident_profile_count": 8,
+    "market_chunk_count": 0,
+    "generated_files": [
+      "interview_evidence.json",
+      "residents.json",
+      "residents/*.json",
+      "market_knowledge.json",
+      "raw_import_report.json"
+    ]
+  },
+  "merged_at": "2026-07-09T17:50:21",
+  "total_resident_count": 16,
+  "total_evidence_count": 1144,
+  "hot70_phase2_added_residents": [
+    "abdul_ahad",
+    "abdullah",
+    "abuzar_haider_tecno_spark_20c",
+    "ammar_abdul_rehman_infinix_note_11",
+    "hassan_raza",
+    "muhammad_abdullah_ghaffar",
+    "saad",
+    "sharyar_faiz"
   ]
 }

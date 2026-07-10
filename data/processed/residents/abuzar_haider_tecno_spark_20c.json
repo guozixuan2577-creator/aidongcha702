@@ -1,0 +1,289 @@
+{
+  "respondent_id": "abuzar_haider_tecno_spark_20c",
+  "display_name": "Abuzar Haider\nTecno Spark 20C",
+  "current_phone_raw": "Spark 20C",
+  "base_profile": {
+    "source": "interview_extraction",
+    "life_stage": "学生",
+    "occupation_or_role": "student",
+    "city_or_area": "Punjab",
+    "family_context": "\"My name is Abuzar. I basically belong to Sargodha. I am 25 years old and currently doing a degree in Computer Science after completing F.Sc. I am more interested in interactive a...",
+    "future_goal": "I want to develop an IT-related software house in the next 5 years. My top priority is my parents. In terms of work, I am most interested in coding.\nI want to develop more interest in new technologies as much as possibl...",
+    "evidence_ids": [
+      "IDI_ABUZAR_HAIDER_TECN_0001",
+      "IDI_ABUZAR_HAIDER_TECN_0002",
+      "IDI_ABUZAR_HAIDER_TECN_0003",
+      "IDI_ABUZAR_HAIDER_TECN_0004",
+      "IDI_ABUZAR_HAIDER_TECN_0006",
+      "IDI_ABUZAR_HAIDER_TECN_0007",
+      "IDI_ABUZAR_HAIDER_TECN_0008",
+      "IDI_ABUZAR_HAIDER_TECN_0010",
+      "IDI_ABUZAR_HAIDER_TECN_0011",
+      "IDI_ABUZAR_HAIDER_TECN_0012",
+      "IDI_ABUZAR_HAIDER_TECN_0013",
+      "IDI_ABUZAR_HAIDER_TECN_0014",
+      "IDI_ABUZAR_HAIDER_TECN_0015",
+      "IDI_ABUZAR_HAIDER_TECN_0018",
+      "IDI_ABUZAR_HAIDER_TECN_0027",
+      "IDI_ABUZAR_HAIDER_TECN_0028",
+      "IDI_ABUZAR_HAIDER_TECN_0029",
+      "IDI_ABUZAR_HAIDER_TECN_0032",
+      "IDI_ABUZAR_HAIDER_TECN_0033",
+      "IDI_ABUZAR_HAIDER_TECN_0034"
+    ]
+  },
+  "life_context": {
+    "daily_routine": "\"I work on small projects on Fiverr and Upwork, and I have been doing this for about 1.5 to 2 years. My university is in the final semester, and only 15 credit hours are left.\nI learn things quickly, and I can remember...",
+    "social_context": [
+      "family",
+      "friends"
+    ],
+    "phone_usage_scenario": [
+      "学习",
+      "通话",
+      "家庭沟通",
+      "工作",
+      "直播/内容创作",
+      "社交",
+      "视频",
+      "游戏",
+      "支付",
+      "拍照",
+      "导航"
+    ],
+    "income_budget_signal": "price_sensitive",
+    "evidence_ids": [
+      "IDI_ABUZAR_HAIDER_TECN_0001",
+      "IDI_ABUZAR_HAIDER_TECN_0002",
+      "IDI_ABUZAR_HAIDER_TECN_0003",
+      "IDI_ABUZAR_HAIDER_TECN_0004",
+      "IDI_ABUZAR_HAIDER_TECN_0006",
+      "IDI_ABUZAR_HAIDER_TECN_0007",
+      "IDI_ABUZAR_HAIDER_TECN_0008",
+      "IDI_ABUZAR_HAIDER_TECN_0010",
+      "IDI_ABUZAR_HAIDER_TECN_0011",
+      "IDI_ABUZAR_HAIDER_TECN_0012",
+      "IDI_ABUZAR_HAIDER_TECN_0013",
+      "IDI_ABUZAR_HAIDER_TECN_0014",
+      "IDI_ABUZAR_HAIDER_TECN_0015",
+      "IDI_ABUZAR_HAIDER_TECN_0018",
+      "IDI_ABUZAR_HAIDER_TECN_0027",
+      "IDI_ABUZAR_HAIDER_TECN_0028",
+      "IDI_ABUZAR_HAIDER_TECN_0029",
+      "IDI_ABUZAR_HAIDER_TECN_0032",
+      "IDI_ABUZAR_HAIDER_TECN_0033",
+      "IDI_ABUZAR_HAIDER_TECN_0034"
+    ]
+  },
+  "mobile_decision_model": {
+    "valued_features": [
+      "price",
+      "storage",
+      "battery",
+      "design",
+      "performance",
+      "camera",
+      "durability",
+      "service",
+      "display"
+    ],
+    "pain_points": [
+      "storage",
+      "battery",
+      "performance",
+      "service",
+      "display"
+    ],
+    "mentioned_brands": [
+      "TECNO",
+      "Samsung",
+      "iPhone",
+      "Infinix",
+      "OPPO",
+      "Vivo",
+      "Itel",
+      "Apple",
+      "Realme",
+      "Redmi",
+      "Xiaomi"
+    ],
+    "price_sensitivity": "high",
+    "trust_sources": [
+      "family",
+      "friends"
+    ],
+    "motivations": [
+      "\"My name is Abuzar. I basically belong to Sargodha. I am 25 years old and currently doing a degree in Computer Science after completing F.Sc. I am more interested in interactive a...",
+      "I want to develop an IT-related software house in the next 5 years. My top priority is my parents. In terms of work, I am most interested in coding.\nI want to develop more interes...",
+      "I have been doing social work for about 4 to 5 years. There are some people who are unable to study properly and don’t even get a proper meal once a day, so I decided to start soc...",
+      "I would describe my life right now as busy. Most things in my life are planned, but there is still a sense of excitement and anticipation about what comes next.\nA typical week rev...",
+      "On weekends, sometimes I spend time with friends and also visit my family. With friends, we first make a plan about which place to go. Since it is summer right now, we usually go...",
+      "Whenever I have to make a purchase, I do proper research about it. I compare different options and then make a buying decision.\nFor tech-related things, I watch YouTube reviews an...",
+      "\"I have many friends, including some who are involved in farming. Some of my friends live abroad, some are active on social media, and others are local friends.\nWhenever they need...",
+      "\"If I talk about the camera, it is good. Vivo phones are very durable—I have seen phones that have fallen from rooftops multiple times and still worked, so their build quality is..."
+    ],
+    "tradeoff_logic": "",
+    "risk_aversion": "",
+    "do_not_infer_beyond": "Do not assume unmentioned apps, gaming habits, purchase channels, income, or brand opinions.",
+    "evidence_ids": [
+      "IDI_ABUZAR_HAIDER_TECN_0001",
+      "IDI_ABUZAR_HAIDER_TECN_0002",
+      "IDI_ABUZAR_HAIDER_TECN_0003",
+      "IDI_ABUZAR_HAIDER_TECN_0004",
+      "IDI_ABUZAR_HAIDER_TECN_0006",
+      "IDI_ABUZAR_HAIDER_TECN_0007",
+      "IDI_ABUZAR_HAIDER_TECN_0008",
+      "IDI_ABUZAR_HAIDER_TECN_0010",
+      "IDI_ABUZAR_HAIDER_TECN_0011",
+      "IDI_ABUZAR_HAIDER_TECN_0012",
+      "IDI_ABUZAR_HAIDER_TECN_0013",
+      "IDI_ABUZAR_HAIDER_TECN_0014",
+      "IDI_ABUZAR_HAIDER_TECN_0015",
+      "IDI_ABUZAR_HAIDER_TECN_0018",
+      "IDI_ABUZAR_HAIDER_TECN_0027",
+      "IDI_ABUZAR_HAIDER_TECN_0028",
+      "IDI_ABUZAR_HAIDER_TECN_0029",
+      "IDI_ABUZAR_HAIDER_TECN_0032",
+      "IDI_ABUZAR_HAIDER_TECN_0033",
+      "IDI_ABUZAR_HAIDER_TECN_0034"
+    ]
+  },
+  "pakistan_context_overlay": [
+    {
+      "dimension": "purchasing_power",
+      "reason": "This resident has price or budget sensitivity signals.",
+      "market_refs": []
+    },
+    {
+      "dimension": "currency_inflation",
+      "reason": "Phone retail prices are affected by PKR depreciation and import-cost pressure.",
+      "market_refs": []
+    },
+    {
+      "dimension": "regulation",
+      "reason": "PTA/SKD/FBR shape phone availability, legality, and retail pricing.",
+      "market_refs": []
+    },
+    {
+      "dimension": "seasonality",
+      "reason": "Eid and school/work cycles can affect buying timing.",
+      "market_refs": []
+    },
+    {
+      "dimension": "channel_reality",
+      "reason": "Trust sources and buying channels influence final decisions.",
+      "market_refs": []
+    },
+    {
+      "dimension": "brand_market_context",
+      "reason": "The resident mentioned or uses brands that compete in Pakistan.",
+      "market_refs": []
+    },
+    {
+      "dimension": "youth_life_pressure",
+      "reason": "Student, young professional, family, and career goals shape phone value judgment.",
+      "market_refs": []
+    },
+    {
+      "dimension": "usage_environment",
+      "reason": "Daily usage scenarios shape which phone features matter.",
+      "market_refs": []
+    }
+  ],
+  "evidence_boundary": {
+    "direct_interview_evidence_ids": [
+      "IDI_ABUZAR_HAIDER_TECN_0001",
+      "IDI_ABUZAR_HAIDER_TECN_0002",
+      "IDI_ABUZAR_HAIDER_TECN_0003",
+      "IDI_ABUZAR_HAIDER_TECN_0004",
+      "IDI_ABUZAR_HAIDER_TECN_0006",
+      "IDI_ABUZAR_HAIDER_TECN_0007",
+      "IDI_ABUZAR_HAIDER_TECN_0008",
+      "IDI_ABUZAR_HAIDER_TECN_0010",
+      "IDI_ABUZAR_HAIDER_TECN_0011",
+      "IDI_ABUZAR_HAIDER_TECN_0012",
+      "IDI_ABUZAR_HAIDER_TECN_0013",
+      "IDI_ABUZAR_HAIDER_TECN_0014",
+      "IDI_ABUZAR_HAIDER_TECN_0015",
+      "IDI_ABUZAR_HAIDER_TECN_0018",
+      "IDI_ABUZAR_HAIDER_TECN_0027",
+      "IDI_ABUZAR_HAIDER_TECN_0028",
+      "IDI_ABUZAR_HAIDER_TECN_0029",
+      "IDI_ABUZAR_HAIDER_TECN_0031",
+      "IDI_ABUZAR_HAIDER_TECN_0032",
+      "IDI_ABUZAR_HAIDER_TECN_0033",
+      "IDI_ABUZAR_HAIDER_TECN_0034"
+    ],
+    "strong_evidence_ids": [
+      "IDI_ABUZAR_HAIDER_TECN_0001",
+      "IDI_ABUZAR_HAIDER_TECN_0002",
+      "IDI_ABUZAR_HAIDER_TECN_0003",
+      "IDI_ABUZAR_HAIDER_TECN_0004",
+      "IDI_ABUZAR_HAIDER_TECN_0006",
+      "IDI_ABUZAR_HAIDER_TECN_0007",
+      "IDI_ABUZAR_HAIDER_TECN_0008",
+      "IDI_ABUZAR_HAIDER_TECN_0010",
+      "IDI_ABUZAR_HAIDER_TECN_0012",
+      "IDI_ABUZAR_HAIDER_TECN_0013",
+      "IDI_ABUZAR_HAIDER_TECN_0014",
+      "IDI_ABUZAR_HAIDER_TECN_0015",
+      "IDI_ABUZAR_HAIDER_TECN_0018",
+      "IDI_ABUZAR_HAIDER_TECN_0027",
+      "IDI_ABUZAR_HAIDER_TECN_0028",
+      "IDI_ABUZAR_HAIDER_TECN_0029",
+      "IDI_ABUZAR_HAIDER_TECN_0032",
+      "IDI_ABUZAR_HAIDER_TECN_0033",
+      "IDI_ABUZAR_HAIDER_TECN_0034"
+    ],
+    "inference_rule": "Use Pakistan context as living conditions and decision pressure; never invent personal experiences not found in interview evidence."
+  },
+  "representative_quotes": [
+    {
+      "evidence_id": "IDI_ABUZAR_HAIDER_TECN_0010",
+      "module": "purchase journey",
+      "quote": "Whenever I have to make a purchase, I do proper research about it. I compare different options and then make a buying decision.\nFor tech-related things, I watch YouTube reviews and shortlist options. I also use ChatGPT to compare products. If there are 4–5 mobile phones, I compare them within my budget and then decide.\nMy decisions are based on cost-effecti...",
+      "citation_label": "Abuzar Haider\nTecno Spark 20C / purchase journey / Row 15"
+    },
+    {
+      "evidence_id": "IDI_ABUZAR_HAIDER_TECN_0032",
+      "module": "purchase journey",
+      "quote": "Before considering the brand USP explained:\nI have not heard about the NFC transfer feature, and I have also not heard about the sugar cube display. The color-related fashion sense feature feels like an extra feature.\nTop 3 features:\n 5G processor on top \n Battery \n in the last sony camera\n \nTop 3 exciting or unique features:\n AI cloud 2TB package (useful f...",
+      "citation_label": "Abuzar Haider\nTecno Spark 20C / purchase journey / Row 40"
+    },
+    {
+      "evidence_id": "IDI_ABUZAR_HAIDER_TECN_0014",
+      "module": "purchase journey",
+      "quote": "\"If I talk about the camera, it is good. Vivo phones are very durable—I have seen phones that have fallen from rooftops multiple times and still worked, so their build quality is very good.\nSamsung’s touch response is very sensitive and smooth. iPhones are excellent overall in terms of performance and user experience.\nI think Infinix should compete more clo...",
+      "citation_label": "Abuzar Haider\nTecno Spark 20C / purchase journey / Row 19"
+    },
+    {
+      "evidence_id": "IDI_ABUZAR_HAIDER_TECN_0006",
+      "module": "daily life",
+      "quote": "I would describe my life right now as busy. Most things in my life are planned, but there is still a sense of excitement and anticipation about what comes next.\nA typical week revolves around my studies, personal goals, and daily responsibilities. My routine is generally structured and planned, which helps me stay focused on what I want to achieve.\nThe bigg...",
+      "citation_label": "Abuzar Haider\nTecno Spark 20C / daily life / Row 9"
+    },
+    {
+      "evidence_id": "IDI_ABUZAR_HAIDER_TECN_0033",
+      "module": "purchase journey",
+      "quote": "First look:\nIt is handy and also looks good. Its build structure and weight are light, and the display also looks good. The side bezels are nice as well.\nHowever, I don’t like this phone’s color. If the color was silver, black, or white, it would look much better.\nIt has a triple camera setup, and the camera lenses look fine and good. The design also looks...",
+      "citation_label": "Abuzar Haider\nTecno Spark 20C / purchase journey / Row 41"
+    },
+    {
+      "evidence_id": "IDI_ABUZAR_HAIDER_TECN_0012",
+      "module": "daily life",
+      "quote": "\"I have many friends, including some who are involved in farming. Some of my friends live abroad, some are active on social media, and others are local friends.\nWhenever they need advice, around 90% of them ask me for suggestions. If they want to buy something or make an important decision, they often consult me first.\nI am not personally interested in gami...",
+      "citation_label": "Abuzar Haider\nTecno Spark 20C / daily life / Row 17"
+    }
+  ],
+  "evidence_coverage": {
+    "life_stage": true,
+    "occupation_or_role": true,
+    "city_or_area": true,
+    "family_context": true,
+    "future_goal": true,
+    "daily_routine": true,
+    "phone_usage_scenario": true,
+    "brand_attitude": true,
+    "price_sensitivity": true
+  }
+}
